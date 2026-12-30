@@ -1,0 +1,1312 @@
+{
+  "45.437145,12.324445": {
+    "place": "Calle Larga de le Chiovere",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle Larga de le Chiovere, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.428008,12.380292": {
+    "place": "Piazzale San Nicolò",
+    "sestiere_isla": "Lido-Pellestrina",
+    "display_name": "Piazzale San Nicolò, Lido-Pellestrina, Lido, Venezia, Veneto, 30132, Italia"
+  },
+  "45.435217,12.320216": {
+    "place": "Corte San Marco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte San Marco, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.455861,12.413321": {
+    "place": "Via dei Spironi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Via dei Spironi, Venezia-Murano-Burano, Sant'Erasmo, Venezia, Veneto, 30142, Italia"
+  },
+  "45.440242,12.326518": {
+    "place": "Ruga Vechia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ruga Vechia, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.437562,12.329842": {
+    "place": "Campo San Polo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Polo, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.430550,12.326097": {
+    "place": "Campo San Trovaso",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "1092, Campo San Trovaso, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430884,12.326376": {
+    "place": "Campo San Trovaso",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "1092, Campo San Trovaso, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.435160,12.342599": {
+    "place": "Campo San Provolo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "4702, Campo San Provolo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.435819,12.345117": {
+    "place": "Campiello de la Fraterna",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello de la Fraterna, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437090,12.343322": {
+    "place": "Borgoloco San Lorenzo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Borgoloco San Lorenzo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437095,12.343622": {
+    "place": "Borgoloco San Lorenzo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Borgoloco San Lorenzo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438356,12.343293": {
+    "place": "Calle del Primo Brusà",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle del Primo Brusà, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438806,12.341537": {
+    "place": "Corte Bressana",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Bressana, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.442418,12.340015": {
+    "place": "Campo del Tiziano",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo del Tiziano, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441139,12.340020": {
+    "place": "Campiello del Pestrin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "5423 Castello, Campiello del Pestrin, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.438798,12.337831": {
+    "place": "Corte Seconda del Milion",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Bacaro all'Imbuto, 5856, Corte Seconda del Milion, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.435929,12.338449": {
+    "place": "Campiello San Zulian",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Osteria N. 1, 598, Campiello San Zulian, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436051,12.338060": {
+    "place": "Corte Lucatello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Lucatello, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435840,12.342911": {
+    "place": "Corte Rota",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Rota, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.310250,12.310251": {
+    "place": "Calle Agnello",
+    "sestiere_isla": "Lido-Pellestrina",
+    "display_name": "Calle Agnello, Lido-Pellestrina, San Pietro in Volta, Venezia, Veneto, Italia"
+  },
+  "45.434981,12.340162": {
+    "place": "San Marco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "319, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.433273,12.332606": {
+    "place": "Campiello dei Calegheri",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2568, Campiello dei Calegheri, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.495902,12.417083": {
+    "place": null,
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "8a, Isola Torcello, Venezia-Murano-Burano, Burano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438714,12.339154": {
+    "place": "Campiello Santa Marina",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Santa Marina, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438345,12.338491": {
+    "place": "Corte Spechiera",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "6014, Corte Spechiera, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.439430,12.333548": {
+    "place": "Campo de le Becarie",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de le Becarie, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.439542,12.331964": {
+    "place": "Campo San Cassan",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Cassan, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.434405,12.323770": {
+    "place": "Campo Santa Margherita",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Osteria cicchetteria Al Bocon Divino, 2978, Campo Santa Margherita, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.434730,12.323971": {
+    "place": "Campo Santa Margherita",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2997, Campo Santa Margherita, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.433834,12.326205": {
+    "place": "Calle Bernardo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Memei, 3212, Calle Bernardo, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.435651,12.333149": {
+    "place": "Corte Sant'Andrea",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Sant'Andrea, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.434272,12.328594": {
+    "place": "Corte Lezze",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Lezze, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436397,12.325753": {
+    "place": "Campiello San Rocco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello San Rocco, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.442197,12.335216": {
+    "place": "Campo de le Erbe",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de le Erbe, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.438633,12.337724": {
+    "place": "Corte Morosina",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Kayak Rental - Venice by Water, 5823, Corte Morosina, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.437112,12.338949": {
+    "place": "Corte Perini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Osteria Ae Sconte, 5533, Corte Perini, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.437733,12.322562": {
+    "place": "Chiostro dei Tolentini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiostro dei Tolentini, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.439151,12.323766": {
+    "place": "Corte Canal",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Canal, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.438455,12.347872": {
+    "place": "Campo San Francesco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Convento S. Francesco della Vigna, Campo San Francesco, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438589,12.347575": {
+    "place": "Campo San Francesco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Convento S. Francesco della Vigna, Campo San Francesco, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.441579,12.333663": {
+    "place": "Strada Nova",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Lush, 3822a, Strada Nova, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.435636,12.341342": {
+    "place": "Calle Rimpeto la Sacrestia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giovanni Nuovo, Calle Rimpeto la Sacrestia, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.435125,12.344644": {
+    "place": "Corte Querini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Querini, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.432521,12.353061": {
+    "place": "Calle Nuova",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2050, Calle Nuova, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.433320,12.350500": {
+    "place": "Campo de la Tana",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "La Biennale di Venezia - Arsenale, 2169s, Campo de la Tana, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.442506,12.337801": {
+    "place": "Corte Nova",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Nova, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.438641,12.326509": {
+    "place": "Corte del Calderer",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Calderer, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.436652,12.327846": {
+    "place": "San Polo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2705a, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.439691,12.330464": {
+    "place": "Campo Santa Maria Mater Domini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santa Maria Mater Domini, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.439509,12.328530": {
+    "place": "Campo San Boldo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Boldo, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.438243,12.331556": {
+    "place": "Calle Tamossi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle Tamossi, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.437064,12.332602": {
+    "place": "Corte Barzizza",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Barzizza, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.437411,12.333073": {
+    "place": "Campo de San Silvestro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de San Silvestro, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.438378,12.334839": {
+    "place": "Campo Rialto Novo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Rialto Novo, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.441461,12.326279": {
+    "place": "Campiello Zen",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Zen, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.432414,12.335524": {
+    "place": "Corte Barozzi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Barozzi Venice Suites, 2155, Corte Barozzi, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436612,12.329764": {
+    "place": "Corte del Remer",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Remer, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.436888,12.331133": {
+    "place": "Corte Petriana",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Petriana, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.438125,12.332200": {
+    "place": "Corte dei Preti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte dei Preti, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.439116,12.322936": {
+    "place": "Campiello de le Muneghe",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello de le Muneghe, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.438538,12.321774": {
+    "place": "Corte del Tagiapiera",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Tagiapiera, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.433938,12.325063": {
+    "place": "Corte de la Madonna",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte de la Madonna, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.439381,12.324151": {
+    "place": "Corte Canal",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Canal, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.435822,12.332743": {
+    "place": "Sotoportego Corte Contarini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Sotoportego Corte Contarini, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.434968,12.332185": {
+    "place": "Corte Barbarigo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Barbarigo, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435401,12.335552": {
+    "place": "Corte del Forno Vecio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Hotel Al Codega, 4435, Corte del Forno Vecio, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.434971,12.335039": {
+    "place": "Corte Coppo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Coppo, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435743,12.323377": {
+    "place": "Corte Seconda Barbo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Seconda Barbo, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.433013,12.325041": {
+    "place": "Campo San Barnaba",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Barnaba, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430949,12.322886": {
+    "place": "Corte Canal",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Palazzo Veneziano, 1413, Corte Canal, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.443756,12.335061": {
+    "place": "Campo de l'Abazia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de l'Abazia, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443081,12.333950": {
+    "place": "Corte Trapolin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Trapolin, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.432312,12.350980": {
+    "place": "Corte Formenti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Formenti, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.432697,12.326222": {
+    "place": "Calle dei Cerchieri",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle dei Cerchieri, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430533,12.325665": {
+    "place": "Campo San Trovaso",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Trovaso, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.432798,12.352984": {
+    "place": "Calle Nuova",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2057 A, Calle Nuova, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434351,12.336362": {
+    "place": "Corte de la Polvere",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte de la Polvere, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.431321,12.353502": {
+    "place": "Corte de le Colone",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "1426, Corte de le Colone, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.484565,12.418929": {
+    "place": "Piazza Baldassare Galuppi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Piazza Baldassare Galuppi, San Martino Destra, Venezia-Murano-Burano, Burano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.473470,12.417188": {
+    "place": "Via de le Motte",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa San Francesco del Deserto, Via de le Motte, Venezia-Murano-Burano, Burano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.473326,12.417196": {
+    "place": null,
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "1, Isola San Francesco del Deserto, Venezia-Murano-Burano, Burano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.440948,12.342556": {
+    "place": "Fondamenta dei Mendicanti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Fondamenta dei Mendicanti, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.441394,12.342861": {
+    "place": "Fondamenta dei Mendicanti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Fondamenta dei Mendicanti, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.435333,12.344669": {
+    "place": "Calle dei Greci",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giorgio dei Greci, Calle dei Greci, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.433062,12.357725": {
+    "place": "Corte del Bianco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Locanda Sant'Anna, 269, Corte del Bianco, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.438462,12.339495": {
+    "place": "Campo Santa Marina",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santa Marina, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.457181,12.386507": {
+    "place": "Via de le Motte",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "vera da pozzo, Via de le Motte, Venezia-Murano-Burano, Sant'Erasmo, Venezia, Veneto, 30142, Italia"
+  },
+  "45.412307,12.361273": {
+    "place": "Via Lorenzo Marcello",
+    "sestiere_isla": "Lido-Pellestrina",
+    "display_name": "San Lazzaro, Via Lorenzo Marcello, Lido-Pellestrina, Lido, Venezia, Veneto, 30132, Italia"
+  },
+  "45.412259,12.360604": {
+    "place": "Via Lorenzo Marcello",
+    "sestiere_isla": "Lido-Pellestrina",
+    "display_name": "Lord Byron, Via Lorenzo Marcello, Lido-Pellestrina, Lido, Venezia, Veneto, 30132, Italia"
+  },
+  "45.435962,12.342835": {
+    "place": "Campiello del Tagliapietra",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "4939, Campiello del Tagliapietra, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.433789,12.333185": {
+    "place": "Corte del Tagiapiera",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Tagiapiera, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435096,12.341516": {
+    "place": "Campo Santi Filippo e Giacomo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santi Filippo e Giacomo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.439936,12.338512": {
+    "place": "Campiello Bruno Crovato",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Bruno Crovato, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.458343,12.353084": {
+    "place": "Calle Brussa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2, Calle Brussa, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.429727,12.328731": {
+    "place": "Piscina Sant'Agnese",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Piscina Sant'Agnese, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.489875,12.225775": {
+    "place": null,
+    "sestiere_isla": "Piraghetto",
+    "display_name": "Piraghetto, Mestre-Carpenedo, Marghera, Venezia, Veneto, 30170, Italia"
+  },
+  "45.489676,12.225431": {
+    "place": "Via Miranese",
+    "sestiere_isla": "Piraghetto",
+    "display_name": "Via Miranese, Piraghetto, Mestre-Carpenedo, Marghera, Venezia, Veneto, 30171, Italia"
+  },
+  "45.440896,12.339855": {
+    "place": "Calle del Pestrin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle del Pestrin, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.435526,12.344701": {
+    "place": "Calle dei Greci",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giorgio dei Greci, Calle dei Greci, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.492068,12.239972": {
+    "place": "Calle Giovanni Legrenzi",
+    "sestiere_isla": "Quattro Cantoni",
+    "display_name": "Calle Giovanni Legrenzi, Quattro Cantoni, Mestre-Carpenedo, Mestre, Venezia, Veneto, 30170, Italia"
+  },
+  "45.214821,12.276654": {
+    "place": "Campo Guglielmo Marconi",
+    "sestiere_isla": "Sottomarina",
+    "display_name": "BCCS - Biblioteca Civica \"Cristoforo Sabbadino\", 108, Campo Guglielmo Marconi, Tombola, Saloni, Sottomarina, Chioggia, Venezia, Veneto, 30015, Italia"
+  },
+  "45.437485,12.341817": {
+    "place": "Corte dei Orbi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte dei Orbi, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434094,12.340168": {
+    "place": "Piazzetta San Marco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Palazzo Ducale, Piazzetta San Marco, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.433938,12.340229": {
+    "place": "Scala dei Giganti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Palazzo Ducale, Scala dei Giganti, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.439092,12.341616": {
+    "place": "Campo Santi Giovanni e Paolo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santi Giovanni e Paolo, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.432828,12.331542": {
+    "place": "Campo San Maurizio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2674, Campo San Maurizio, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.432998,12.330501": {
+    "place": "Campo Santo Stefano",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Cicchettin, 2953, Campo Santo Stefano, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.433467,12.330761": {
+    "place": "Campo Santo Stefano",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Aperol terrazza, 2776, Campo Santo Stefano, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.432115,12.329715": {
+    "place": "Campo San Vidal",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Angolo Fiorito, 2847/A, Campo San Vidal, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.433885,12.331341": {
+    "place": "Campo Santo Stefano",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di Santo Stefano, Campo Santo Stefano, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.434326,12.332215": {
+    "place": "Campo Sant'Anzolo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Linda, 3818, Campo Sant'Anzolo, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.434458,12.332022": {
+    "place": "Campo Sant'Anzolo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Linda, 3818, Campo Sant'Anzolo, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.432321,12.332912": {
+    "place": "Campo Santa Maria del Giglio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Tarnowska's american bar, 2497, Campo Santa Maria del Giglio, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.430164,12.356890": {
+    "place": "Campo San Giuseppe",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Giuseppe, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.430298,12.357527": {
+    "place": "Fondamenta Sant'Isepo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giuseppe di Castello, Fondamenta Sant'Isepo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.430400,12.357927": {
+    "place": "Rio Terrà Sant'Isepo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Polo Tecnico Professionale, Rio Terrà Sant'Isepo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434688,12.356443": {
+    "place": "Calle del Figareto",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle del Figareto, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.435024,12.356136": {
+    "place": "Calle San Zuane in Riello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle San Zuane in Riello, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437978,12.346248": {
+    "place": "Campo Santa Giustina",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santa Giustina, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437882,12.347519": {
+    "place": "Campo de la Chiesa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de la Chiesa, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437781,12.347857": {
+    "place": "Sotoportego de la Borsa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Sotoportego de la Borsa, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437837,12.343829": {
+    "place": "Castello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "6393, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.438774,12.342127": {
+    "place": "Castello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "6293, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.438311,12.343472": {
+    "place": "Castello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "6396, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.442719,12.328660": {
+    "place": "Campo San Marcuola",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Marcuola, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.436523,12.336166": {
+    "place": "Campo San Salvador",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Salvador, Campo San Salvador, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436303,12.336509": {
+    "place": "Marzaria del Capitello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Marzaria del Capitello, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.432257,12.329348": {
+    "place": "Campo San Vidal",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Angolo Fiorito, 2847/A, Campo San Vidal, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.430662,12.333530": {
+    "place": "Campo San Gregorio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Gregorio, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430884,12.333965": {
+    "place": "Sotoportego dell'Abbazia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Sotoportego dell'Abbazia, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430962,12.335323": {
+    "place": "Campo de la Salute",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "1, Campo de la Salute, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430576,12.335483": {
+    "place": "Campo de la Salute",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "1, Campo de la Salute, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430724,12.335920": {
+    "place": "Campo de la Salute",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Punta della Dogana, Campo de la Salute, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.429985,12.331169": {
+    "place": "Corte del Sabion",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Sabion, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.429609,12.328004": {
+    "place": "Campo Sant'Agnese",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Sant'Agnese, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.429866,12.327528": {
+    "place": "Fondamenta Zattere ai Gesuati",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Santa Maria del Rosario (Gesuati), Fondamenta Zattere ai Gesuati, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.437519,12.325704": {
+    "place": "Fondamenta Contarini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ex Convento dei Frari, Fondamenta Contarini, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.443174,12.331060": {
+    "place": "Campo de la Maddalena",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Suites alla Maddalena, 2205, Campo de la Maddalena, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.437421,12.340900": {
+    "place": "Campo Santa Maria Formosa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santa Maria Formosa, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437085,12.341327": {
+    "place": "Campo Santa Maria Formosa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di Santa Maria Formosa, Campo Santa Maria Formosa, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.430851,12.333612": {
+    "place": "Campo San Gregorio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Gregorio, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430303,12.335458": {
+    "place": "Fondamenta Zattere ai Saloni",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Fondamenta Zattere ai Saloni, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.429984,12.334148": {
+    "place": "Rio Terà dei Catecumeni",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giovanni Battista ai Catecumeni, Rio Terà dei Catecumeni, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430693,12.330152": {
+    "place": "Campo San Vio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Al Vecio Forner, 671/A, Campo San Vio, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.430981,12.328274": {
+    "place": "Rio Terà Antonio Foscarini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "881, Rio Terà Antonio Foscarini, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.431213,12.328104": {
+    "place": "Campo de la Carità",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Gallerie dell'Accademia, 1050, Campo de la Carità, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.431677,12.327969": {
+    "place": "Campo de la Carità",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Galeries Bartoux Venice, 1052, Campo de la Carità, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.433040,12.328105": {
+    "place": "Calle del Teatro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ca' del Duca, Calle del Teatro, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.433612,12.328002": {
+    "place": "Campo San Samuele",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Samuele, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.433536,12.328420": {
+    "place": "Calle Malipiero",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Samuele, Calle Malipiero, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.437036,12.335649": {
+    "place": "San Marco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "4809, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.438165,12.337317": {
+    "place": "Sotoportego del Tintor",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Sotoportego del Tintor, San Marco, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30124, Italia"
+  },
+  "45.439284,12.337210": {
+    "place": "Campo San Giovanni Grisostomo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Views on Venice, 2, Campo San Giovanni Grisostomo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.440289,12.336670": {
+    "place": "Campo Santi Apostoli",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santi Apostoli, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.440652,12.334747": {
+    "place": "Campo Santa Sofia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Foscari Palace, 4200, Campo Santa Sofia, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30131, Italia"
+  },
+  "45.440902,12.334026": {
+    "place": "Calle Ca' D'Oro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ca' d'Oro, Calle Ca' D'Oro, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441394,12.333926": {
+    "place": "Corte dei Pali",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte dei Pali, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441072,12.334038": {
+    "place": "Calle Ca' D'Oro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ca' d'Oro, Calle Ca' D'Oro, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442766,12.332331": {
+    "place": "Campiello de la Chiesa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello de la Chiesa, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443734,12.332759": {
+    "place": "Campo San Marziale",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Marziale, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.444404,12.331037": {
+    "place": "Fondamenta de la Misericordia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Bar all' Angolo, 2575, Fondamenta de la Misericordia, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442531,12.330073": {
+    "place": "Corte Erizzo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2123, Corte Erizzo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443020,12.328408": {
+    "place": "Campiello Drio Cà Memo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Drio Cà Memo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442804,12.329876": {
+    "place": "Campiello Vendramin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Vendramin, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.444708,12.325710": {
+    "place": "Campiello de la Scuola",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello de la Scuola, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441777,12.328599": {
+    "place": "Fondamenta del Megio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Museo di Storia Naturale di Venezia, Fondamenta del Megio, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.441552,12.328464": {
+    "place": "Fondamenta del Megio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Museo di Storia Naturale di Venezia, Fondamenta del Megio, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.441459,12.327735": {
+    "place": "Campo San Zan Degolà",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Zan Degolà, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.445515,12.332106": {
+    "place": "Campo dei Mori",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo dei Mori, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.446353,12.332871": {
+    "place": "Campo Madonna dell'Orto",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Madonna dell'Orto, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.448066,12.326760": {
+    "place": "Fondamenta dei Riformati",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Bonaventura, Fondamenta dei Riformati, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.448236,12.327740": {
+    "place": "Calle del Capitelo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle del Capitelo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443569,12.326818": {
+    "place": "Campo San Leonardo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Leonardo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443873,12.330147": {
+    "place": "Campiello Volto Santo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Volto Santo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.446877,12.319393": {
+    "place": "Fondamenta De Cannaregio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di Santa Maria delle Penitenti, Fondamenta De Cannaregio, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.447189,12.319709": {
+    "place": "Calle Longa de le Penitenti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle Longa de le Penitenti, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441003,12.324206": {
+    "place": "Campo San Simon Grando",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Simon Grando, Santa Croce, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30135, Italia"
+  },
+  "45.433945,12.341215": {
+    "place": "Castello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "4209, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.435886,12.347016": {
+    "place": "Castello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "3271, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.435585,12.348137": {
+    "place": "Corte Soranzo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Soranzo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.436132,12.348575": {
+    "place": "Campo Do Pozzi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Do Pozzi, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.435899,12.348933": {
+    "place": "Corte Pescheria",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Pescheria, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.435550,12.349146": {
+    "place": "Campo de le Gorne",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de le Gorne, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437280,12.348728": {
+    "place": "Campo Santa Ternita",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Santa Ternita, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438373,12.345267": {
+    "place": "Campo de Santa Giustina detto de Barbaria",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de Santa Giustina detto de Barbaria, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.438393,12.346135": {
+    "place": "Fondamenta di Santa Giustina",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Fondamenta di Santa Giustina, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437596,12.345441": {
+    "place": "Castello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "5070, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.439648,12.342023": {
+    "place": "Campo Santi Giovanni e Paolo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Museo della farmacia, Campo Santi Giovanni e Paolo, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.439661,12.338610": {
+    "place": "Campiello Santa Maria Nova",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Santa Maria Nova, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.439915,12.338605": {
+    "place": "Campiello Bruno Crovato",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Bruno Crovato, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.440229,12.338352": {
+    "place": "Campo San Canzian",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Canzian, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.440513,12.337101": {
+    "place": "Campo drio la Chiesa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo drio la Chiesa, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441774,12.336172": {
+    "place": "Ruga Do Pozzi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ruga Do Pozzi, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441906,12.336267": {
+    "place": "Ruga Do Pozzi",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ruga Do Pozzi, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442236,12.335243": {
+    "place": "Campo de le Erbe",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de le Erbe, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443594,12.336547": {
+    "place": "Cannaregio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Convitto Liceo \"Marco Foscarini\", 4941, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443170,12.337903": {
+    "place": "Corte de le Candele",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte de le Candele, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443103,12.339050": {
+    "place": "Campo dei Gesuiti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di Santa Maria Assunta, Campo dei Gesuiti, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442864,12.338944": {
+    "place": "Campo dei Gesuiti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ogio, 4858, Campo dei Gesuiti, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442838,12.338444": {
+    "place": "Campo dei Gesuiti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "4876a, Campo dei Gesuiti, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.445423,12.326823": {
+    "place": "Campo de Gheto Novo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Rimon Place-Kosher, 2874, Campo de Gheto Novo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.445304,12.327039": {
+    "place": "Campo de Gheto Novo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "David's Shop, 2895, Campo de Gheto Novo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.445213,12.326823": {
+    "place": "Campo de Gheto Novo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "David's Shop, 2895, Campo de Gheto Novo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443059,12.325034": {
+    "place": "Campo San Geremia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa dei Santi Geremia e Lucia, 334, Campo San Geremia, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443150,12.324806": {
+    "place": "Campo San Geremia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa dei Santi Geremia e Lucia, 334, Campo San Geremia, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442919,12.324832": {
+    "place": "Campo San Geremia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa dei Santi Geremia e Lucia, 334, Campo San Geremia, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.442846,12.325068": {
+    "place": "Campo San Geremia",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa dei Santi Geremia e Lucia, 334, Campo San Geremia, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.443940,12.323464": {
+    "place": "Calle Rielo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle Rielo, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.444677,12.321843": {
+    "place": "Calle Bosello",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle Bosello, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.444948,12.321010": {
+    "place": "Fondamenta San Giobbe",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Oratorio della Madre di Dio, Fondamenta San Giobbe, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.444915,12.320122": {
+    "place": "Campo San Giobbe",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giobbe, Campo San Giobbe, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.445476,12.319691": {
+    "place": "Campiello Cà Pesaro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello Cà Pesaro, Cannaregio, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30121, Italia"
+  },
+  "45.440024,12.327732": {
+    "place": "Campo San Giacomo dall'Orio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "La Vida, 1507, Campo San Giacomo dall'Orio, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.440309,12.327578": {
+    "place": "Campiello del Piovan",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello del Piovan, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.439439,12.326201": {
+    "place": "Campo de le Strope",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo de le Strope, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.439856,12.327368": {
+    "place": "Campo San Giacomo dall'Orio",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "La Vida, 1507, Campo San Giacomo dall'Orio, Santa Croce, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30135, Italia"
+  },
+  "45.438792,12.328399": {
+    "place": "Campo Sant'Agostin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Sant'Agostin, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.437974,12.326911": {
+    "place": "Campo San Stin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Stin, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.437168,12.326176": {
+    "place": "Rio Terà San Tomà",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "San Pietro, Rio Terà San Tomà, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  },
+  "45.436890,12.327019": {
+    "place": "Campo dei Frari",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo dei Frari, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.436039,12.327391": {
+    "place": "Campo San Tomà",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Tomà, San Polo, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30125, Italia"
+  },
+  "45.433762,12.357200": {
+    "place": "Campo Ruga",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Ruga, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.433070,12.357896": {
+    "place": "Corte del Bianco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Locanda Sant'Anna, 269, Corte del Bianco, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.432299,12.358219": {
+    "place": "Campo Sant'Anna",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo Sant'Anna, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.435043,12.330642": {
+    "place": "Corte dell'Albero",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte dell'Albero, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435387,12.331732": {
+    "place": "San Marco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "3922, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435466,12.332372": {
+    "place": "Campo San Beneto",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Museo Fortuny, San Marco 3958, Campo San Beneto, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30134, Italia"
+  },
+  "45.435536,12.333989": {
+    "place": "San Marco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "4038, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.435752,12.332261": {
+    "place": "Campo San Beneto",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Beneto, Campo San Beneto, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436045,12.333550": {
+    "place": "Calle del Volto",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle del Volto, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436428,12.334866": {
+    "place": "Corte del Teatro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Teatro, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.439410,12.336363": {
+    "place": "Campiello del Remer",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello del Remer, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.440586,12.339508": {
+    "place": "Ponte Pasqualigo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ponte Pasqualigo, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.441455,12.338531": {
+    "place": "Rio Terà Barba Frutariol",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ca' de la Fonte, 4749, Rio Terà Barba Frutariol, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.432032,12.334046": {
+    "place": "Ramo Secondo Minotto",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ramo Secondo Minotto, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.445015,12.329181": {
+    "place": "Corte Loredan",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Marcianino l’ Osteria, 2690/A, Corte Loredan, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.436231,12.324874": {
+    "place": "Sotoportego dei Preti",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Sotoportego dei Preti, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.432404,12.328715": {
+    "place": "Calle Giustinian",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Calle Giustinian, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.434844,12.334367": {
+    "place": "Calle de la Vida o de le Locande",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Palazzo Contarini del Bovolo, Calle de la Vida o de le Locande, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.436643,12.346273": {
+    "place": "Corte San Giovanni di Malta",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Chiesa di San Giovanni di Malta, Corte San Giovanni di Malta, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437528,12.347117": {
+    "place": "Ramo al Ponte San Francesco",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ramo al Ponte San Francesco, Castello, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437539,12.346987": {
+    "place": "Salizada Santa Giustina",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "2859, Salizada Santa Giustina, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.434203,12.346888": {
+    "place": "Campiello del Piovan",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello del Piovan, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434079,12.346803": {
+    "place": "Campiello del Piovan",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello del Piovan, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434010,12.347069": {
+    "place": "Campiello del Piovan",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello del Piovan, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434712,12.346727": {
+    "place": "Campo Bandiera e Moro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "3610, Campo Bandiera e Moro, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434516,12.346697": {
+    "place": "Campo Bandiera e Moro",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Osteria Alla Bandiera, 3811, Campo Bandiera e Moro, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.435717,12.347201": {
+    "place": "Ramo Fontana",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Ramo Fontana, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434366,12.345880": {
+    "place": "Corte del Papa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte del Papa, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434107,12.346067": {
+    "place": "Riva degli Schiavoni",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Riva degli Schiavoni, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434921,12.345394": {
+    "place": "Corte Bollani",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Corte Bollani, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.437165,12.345027": {
+    "place": "Campo San Lorenzo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Lorenzo, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434689,12.343105": {
+    "place": "Campo San Zaccaria",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Segreti di Bellezza, 4695, Campo San Zaccaria, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30122, Italia"
+  },
+  "45.434396,12.342500": {
+    "place": "Campiello del Vin",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campiello del Vin, Castello, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30142, Italia"
+  },
+  "45.448841,12.346954": {
+    "place": "Piazzale Alla Colonna",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "San Michele in Isola, Piazzale Alla Colonna, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.455204,12.353159": {
+    "place": "Campo Santo Stefano",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "11, Campo Santo Stefano, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.454902,12.352334": {
+    "place": "Corte de la Chiesa",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "7, Corte de la Chiesa, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30142, Italia"
+  },
+  "45.434802,12.339378": {
+    "place": "Piazzetta dei Leoncini",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Piazzetta dei Leoncini, San Marco, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30124, Italia"
+  },
+  "45.447133,12.329720": {
+    "place": "Campo di Sant'Alvise",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo di Sant'Alvise, Cannaregio, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30121, Italia"
+  },
+  "45.430237,12.335607": {
+    "place": "Fondamenta Zattere ai Saloni",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Fondamenta Zattere ai Saloni, Dorsoduro, Venezia-Murano-Burano, Lido, Venezia, Veneto, 30123, Italia"
+  },
+  "45.437563,12.329841": {
+    "place": "Campo San Polo",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "display_name": "Campo San Polo, San Polo, Venezia-Murano-Burano, Murano, Venezia, Veneto, 30125, Italia"
+  }
+}

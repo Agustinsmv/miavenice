@@ -1,0 +1,5852 @@
+[
+  {
+    "id": 9439,
+    "actual": {
+      "nombre": "Arena",
+      "subtipo": "Theatre",
+      "categoria": "Servicios",
+      "direccion": "Viale Tirreno",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.208489,
+      "longitud": 12.294535,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9440,
+    "actual": {
+      "nombre": "Museo Torre dell'Orologio",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Fondamenta Marangoni",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.221644,
+      "longitud": 12.279918,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q16585216",
+      "etiquetas": [
+        "Orologio della Torre di Sant'Andrea",
+        "Torre dell'Orologio"
+      ],
+      "distancia_m": 3.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q16585216"
+    }
+  },
+  {
+    "id": 9441,
+    "actual": {
+      "nombre": "Museo di zoologia marina \"Giuseppe Olivi\"",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Fondamenta Riva Vena",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.222446,
+      "longitud": 12.281014,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q18288681",
+      "etiquetas": [
+        "Museo di zoologia adriatica Giuseppe Olivi"
+      ],
+      "distancia_m": 4.0,
+      "similitud": 0.914,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "http://chioggia.scienze.unipd.it/museoolivi/home.html",
+      "origen_web": "Wikidata Q18288681 (P856)",
+      "notas_historicas": "Il Museo di zoologia adriatica \"Giuseppe Olivi\" è un museo universitario aperto al pubblico, ospitato nelle sale del secondo e terzo piano di Palazzo Grassi, residenza settecentesca della famiglia Grassi a Chioggia, in provincia di Venezia.",
+      "fuente": "Wikidata Q18288681 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9442,
+    "actual": {
+      "nombre": "Museo del Calcio",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Fondamenta Riva Vena",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.21653,
+      "longitud": 12.278283,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q112044418",
+      "etiquetas": [
+        "Tempietto di San Martino",
+        "Tempio di San Martino, Chioggia"
+      ],
+      "distancia_m": 98.7,
+      "similitud": 0.45,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Il Tempio di San Martino è un edificio religioso che chiude sul lato nord il Campo del Duomo di Chioggia.",
+      "fuente": "Wikidata Q112044418 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9443,
+    "actual": {
+      "nombre": "Museo Diocesano",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Piazzale Perottolo",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.216818,
+      "longitud": 12.27625,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q112192537",
+      "etiquetas": [
+        "Museo diocesano d'arte sacra"
+      ],
+      "distancia_m": 48.2,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://poloculturale.wd-chioggia.ispdiocesi-prod.glauco.it/museo-diocesano-darte-sacra/",
+      "origen_web": "Wikidata Q112192537 (P856)",
+      "notas_historicas": null,
+      "fuente": "Wikidata Q112192537"
+    }
+  },
+  {
+    "id": 9444,
+    "actual": {
+      "nombre": "Pinacoteca",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Piazza Venti Settembre",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.219591,
+      "longitud": 12.27942,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9445,
+    "actual": {
+      "nombre": "Chiesa della Madonna di Lourdes e Santa Maria Goretti",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Lungomare Adriatico",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.219557,
+      "longitud": 12.294729,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152216",
+      "etiquetas": [
+        "chiesa della Beata Vergine Maria di Lourdes e Santa Maria Goretti Vergine e Martire"
+      ],
+      "distancia_m": 4.0,
+      "similitud": 0.721,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152216"
+    }
+  },
+  {
+    "id": 9446,
+    "actual": {
+      "nombre": "Salesiani di Chioggia",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calle Don Bosco",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.215586,
+      "longitud": 12.278986,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9447,
+    "actual": {
+      "nombre": "Chiesa San Martino Vescovo",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calle de la Cesa",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.215318,
+      "longitud": 12.290218,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q62337824",
+      "etiquetas": [
+        "chiesa di San Martino Vescovo",
+        "San Martino"
+      ],
+      "distancia_m": 0.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Martino Vescovo di Sottomarina, frazione di Chioggia è un luogo di culto formato da due edifici, uno settecentesco l'altro inaugurato ad inizio Novecento. Nell'ambito della diocesi di Chioggia, questa è la chiesa madre del vicariato di Sottomarina.",
+      "fuente": "Wikidata Q62337824 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9448,
+    "actual": {
+      "nombre": "Santa Caterina",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calle Santa Caterina",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.219838,
+      "longitud": 12.281025,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q55134117",
+      "etiquetas": [
+        "chiesa di Santa Caterina",
+        "Santa Caterina"
+      ],
+      "distancia_m": 2.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Santa Caterina è un edificio religioso di Chioggia. A differenza delle altre chiese del centro, affacciate sulla piazza principale, è inserita all'interno del tessuto urbano cittadino. Fu popolata dalle monache Cistercensi per quattro secoli e mezzo, poi dalle suore Canossiane.",
+      "fuente": "Wikidata Q55134117 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9449,
+    "actual": {
+      "nombre": "Chiesa Santo Spirito",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Santo Spirito",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.205245,
+      "longitud": 12.288588,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152218",
+      "etiquetas": [
+        "chiesa dello Spirito Santo",
+        "Santo Spirito"
+      ],
+      "distancia_m": 77.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152218"
+    }
+  },
+  {
+    "id": 9450,
+    "actual": {
+      "nombre": "Tempio di San Martino",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calle Campanile Duomo",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.217302,
+      "longitud": 12.277496,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q112044418",
+      "etiquetas": [
+        "Tempietto di San Martino",
+        "Tempio di San Martino, Chioggia"
+      ],
+      "distancia_m": 9.6,
+      "similitud": 0.933,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Il Tempio di San Martino è un edificio religioso che chiude sul lato nord il Campo del Duomo di Chioggia.",
+      "fuente": "Wikidata Q112044418 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9451,
+    "actual": {
+      "nombre": "Museo Civico della Laguna Sud",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Campo Guglielmo Marconi 1",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.215277,
+      "longitud": 12.277664,
+      "enlace_reserva": "https://museo.chioggia.org",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3867808",
+      "etiquetas": [
+        "Museo civico della Laguna Sud \"San Francesco fuori le mura\"",
+        "Museo civico della Laguna Sud"
+      ],
+      "distancia_m": 1.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://museo.chioggia.org",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": "Il Museo civico della Laguna Sud - detto anche Museo di San Francesco fuori le Mura, per distinguerlo dalla chiesa di San Francesco situata all'interno dei confini cittadini - è un museo archeologico ed etnografico di Chioggia ed uno dei principali dell'area della laguna di Venezia.",
+      "fuente": "Wikidata Q3867808 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9452,
+    "actual": {
+      "nombre": "Parrocchia San Giovanni Battista",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via G. Romita",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.201707,
+      "longitud": 12.276356,
+      "enlace_reserva": "https://www.sangiovanniborgo.it/",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152219",
+      "etiquetas": [
+        "chiesa di San Giovanni Battista"
+      ],
+      "distancia_m": 6.9,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.sangiovanniborgo.it/",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152219"
+    }
+  },
+  {
+    "id": 9453,
+    "actual": {
+      "nombre": "Chiesa di Santa Croce",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calle Santa Croce 328",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.223119,
+      "longitud": 12.281645,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q131287675",
+      "etiquetas": [
+        "chiesa di Santa Croce",
+        "Holy Cross church"
+      ],
+      "distancia_m": 9.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q131287675"
+    }
+  },
+  {
+    "id": 9454,
+    "actual": {
+      "nombre": "Chiesa Della Santissima Trinità",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Piazza Venti Settembre",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.219526,
+      "longitud": 12.279392,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q105043983",
+      "etiquetas": [
+        "chiesa della Santissima Trinità",
+        "Santissima Trinità"
+      ],
+      "distancia_m": 12.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa della Santissima Trinità e l'oratorio dei Rossi sono un unico edificio religioso della città di Chioggia, nella città metropolitana di Venezia. L'edificio conserva al suo interno una vasta a serie di tele, a partire da quelle del soffitto o di fine Cinquecento-inizio Seicento.",
+      "fuente": "Wikidata Q105043983 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9455,
+    "actual": {
+      "nombre": "Chiesa di San Francesco",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calle Muneghette",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.218012,
+      "longitud": 12.277742,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q112044633",
+      "etiquetas": [
+        "chiesa di San Francesco",
+        "Chiesa di San Francesco, Chioggia"
+      ],
+      "distancia_m": 3.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Francesco a Chioggia è un edificio religioso prospiciente la piazza principale della città.",
+      "fuente": "Wikidata Q112044633 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9456,
+    "actual": {
+      "nombre": "Chiesa di Sant'Andrea",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Stradale Ponte San Andrea",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.221426,
+      "longitud": 12.280041,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q55134114",
+      "etiquetas": [
+        "chiesa di Sant'Andrea",
+        "Sant’Andrea Apostolo",
+        "Sant'Andrea Apostolo"
+      ],
+      "distancia_m": 30.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Andrea Apostolo è l'edificio religioso più antico della città di Chioggia e ha come campanile una medievale torre d'avvistamento databile all'incirca a metà del X secolo, che conserva l'orologio da torre funzionante più antico del mondo.",
+      "fuente": "Wikidata Q55134114 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9457,
+    "actual": {
+      "nombre": "Chiesa dei Santi Pietro e Paolo",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Calletta San Pieretto",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.217101,
+      "longitud": 12.277998,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q107301285",
+      "etiquetas": [
+        "chiesa dei Santi Apostoli Pietro e Paolo",
+        "Santi Pietro e Paolo",
+        "Santi Pietro e Paolo, detta San Pieretto"
+      ],
+      "distancia_m": 4.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La Chiesa dei Santi Apostoli Pietro e Paolo chiamata dalla popolazione locale di Chioggia San Pieretto per le sue ridotte dimensioni, chiude sul lato est il Campo del Duomo.",
+      "fuente": "Wikidata Q107301285 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9458,
+    "actual": {
+      "nombre": "Cattedrale di Santa Maria Assunta",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Piazzale Perottolo",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.216915,
+      "longitud": 12.277242,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1111481",
+      "etiquetas": [
+        "cattedrale di Santa Maria Assunta",
+        "Chioggia Cathedral"
+      ],
+      "distancia_m": 15.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.cattedralechioggia.it/",
+      "origen_web": "Wikidata Q1111481 (P856)",
+      "notas_historicas": "La cattedrale di Santa Maria Assunta è il principale luogo di culto di Chioggia, chiesa madre della diocesi omonima. È monumento nazionale italiano.",
+      "fuente": "Wikidata Q1111481 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9459,
+    "actual": {
+      "nombre": "Madonna della Salute",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Trieste",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.477754,
+      "longitud": 12.203225,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152447",
+      "etiquetas": [
+        "chiesa della Madonna della Salute",
+        "Madonna della Salute Church"
+      ],
+      "distancia_m": 23.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152447"
+    }
+  },
+  {
+    "id": 9460,
+    "actual": {
+      "nombre": "Teatro Arnaldo Momo",
+      "subtipo": "Theatre",
+      "categoria": "Servicios",
+      "direccion": "Via Dante Alighieri 81",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.484706,
+      "longitud": 12.236005,
+      "enlace_reserva": "https://www.comune.venezia.it/content/teatro-momo",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q123501840",
+      "etiquetas": [
+        "teatro Momo"
+      ],
+      "distancia_m": 12.1,
+      "similitud": 0.733,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.comune.venezia.it/content/teatro-momo",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": null,
+      "fuente": "Wikidata Q123501840"
+    }
+  },
+  {
+    "id": 9461,
+    "actual": {
+      "nombre": "Sala del Regno dei Testimoni di Geova",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Guido Carrer",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.486148,
+      "longitud": 12.26625,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9462,
+    "actual": {
+      "nombre": "M9 Museo 900",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via Pascoli 11",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.49174,
+      "longitud": 12.240923,
+      "enlace_reserva": "https://www.m9digital.it/",
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q64143684",
+      "etiquetas": [
+        "Museo M9",
+        "M9 Museum"
+      ],
+      "distancia_m": 10.7,
+      "similitud": 0.7,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.m9digital.it/",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": "Il Museo M9, o Museo multimediale del '900, è un museo etnografico e di storia contemporanea situato a Mestre, nel comune di Venezia.",
+      "fuente": "Wikidata Q64143684 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9463,
+    "actual": {
+      "nombre": "Chiesa Cristiana Evangelica A.D.I.",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Torino",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.483039,
+      "longitud": 12.244622,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9464,
+    "actual": {
+      "nombre": "Santa Maria della Pace",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Catone",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.492841,
+      "longitud": 12.263508,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152487",
+      "etiquetas": [
+        "chiesa di Santa Maria della Pace"
+      ],
+      "distancia_m": 11.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152487"
+    }
+  },
+  {
+    "id": 9465,
+    "actual": {
+      "nombre": "Chiesa della Resurrezione",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Palladio",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.481946,
+      "longitud": 12.226687,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152451",
+      "etiquetas": [
+        "chiesa della Santissima Risurrezione"
+      ],
+      "distancia_m": 13.9,
+      "similitud": 0.787,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152451"
+    }
+  },
+  {
+    "id": 9466,
+    "actual": {
+      "nombre": "Teatro Aurora",
+      "subtipo": "Theatre",
+      "categoria": "Servicios",
+      "direccion": "Via Padre Egidio Gelain 11",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.479111,
+      "longitud": 12.226322,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9467,
+    "actual": {
+      "nombre": "Atelier Galleria",
+      "subtipo": "Gallery",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via Mestrina 34",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.491257,
+      "longitud": 12.243019,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q17638043",
+      "etiquetas": [
+        "Teatro Balbi"
+      ],
+      "distancia_m": 75.9,
+      "similitud": 0.5,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Il Teatro Balbi, attivo nell'ultimo ventennio del Settecento, è un edificio storico del centro di Mestre.",
+      "fuente": "Wikidata Q17638043 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9468,
+    "actual": {
+      "nombre": "Chiesa Avventista del Settimo Giorno",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Peschiera",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.505501,
+      "longitud": 12.236839,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9469,
+    "actual": {
+      "nombre": "Chiesa evangelica valdese",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Felice Cavallotti",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.486257,
+      "longitud": 12.236393,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9470,
+    "actual": {
+      "nombre": "Teatro del Parco",
+      "subtipo": "Theatre",
+      "categoria": "Servicios",
+      "direccion": "Via Sergio Gori 11",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.499368,
+      "longitud": 12.259557,
+      "enlace_reserva": "https://www.comune.venezia.it/it/content/teatro-parco",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122972291",
+      "etiquetas": [
+        "Parco Alfredo Albanese"
+      ],
+      "distancia_m": 101.9,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.comune.venezia.it/it/content/teatro-parco",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122972291"
+    }
+  },
+  {
+    "id": 9471,
+    "actual": {
+      "nombre": "Santa Maria Immacolata di Lourdes",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Piazzetta Undici Febbraio",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.487595,
+      "longitud": 12.233752,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q114409735",
+      "etiquetas": [
+        "chiesa di Santa Maria di Lourdes",
+        "Santa Maria di Lourdes Church"
+      ],
+      "distancia_m": 2.4,
+      "similitud": 0.776,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q114409735"
+    }
+  },
+  {
+    "id": 9472,
+    "actual": {
+      "nombre": "Sacro Cuore",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Pietro Bembo",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.485547,
+      "longitud": 12.240018,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q114409853",
+      "etiquetas": [
+        "chiesa del Sacro Cuore di Gesù",
+        "Sacro Cuore di Gesù Church"
+      ],
+      "distancia_m": 1.0,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q114409853"
+    }
+  },
+  {
+    "id": 9473,
+    "actual": {
+      "nombre": "Chiesa Ortodossa di Santa Agata Sita",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Monte Piana",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.485326,
+      "longitud": 12.228164,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9474,
+    "actual": {
+      "nombre": "Chiesa di Santa Rita da Cascia",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Piraghetto",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.490613,
+      "longitud": 12.229366,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q109453475",
+      "etiquetas": [
+        "chiesa di Santa Rita"
+      ],
+      "distancia_m": 17.7,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q109453475"
+    }
+  },
+  {
+    "id": 9475,
+    "actual": {
+      "nombre": "Parrocchia Santa Barbara",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Salvore",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.486741,
+      "longitud": 12.213969,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q104474149",
+      "etiquetas": [
+        "chiesa di Santa Barbara",
+        "Santa Barbara church"
+      ],
+      "distancia_m": 10.8,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.parrocchiasantabarbara.net/",
+      "origen_web": "Wikidata Q104474149 (P856)",
+      "notas_historicas": "La chiesa di Santa Barbara è un luogo di culto cattolico di Mestre.",
+      "fuente": "Wikidata Q104474149 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9476,
+    "actual": {
+      "nombre": "Duomo di San Lorenzo Martire",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Riviera Diritti dei Bambini",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.492889,
+      "longitud": 12.240887,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q3716364",
+      "etiquetas": [
+        "duomo di Mestre",
+        "Duomo (Mestre)"
+      ],
+      "distancia_m": 28.6,
+      "similitud": 0.558,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.duomodimestre.it/",
+      "origen_web": "Wikidata Q3716364 (P856)",
+      "notas_historicas": "La chiesa arcipretale di San Lorenzo Martire, anche conosciuta come Duomo di San Lorenzo Martire, è il principale luogo di culto cattolico di Mestre, in città metropolitana e patriarcato di Venezia; fa parte del vicariato di Mestre.",
+      "fuente": "Wikidata Q3716364 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9477,
+    "actual": {
+      "nombre": "Parrocchia di Santa Maria Ausiliatrice in Gazzera",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Istria",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.495757,
+      "longitud": 12.216874,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152483",
+      "etiquetas": [
+        "chiesa di Santa Maria Ausiliatrice"
+      ],
+      "distancia_m": 41.6,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152483"
+    }
+  },
+  {
+    "id": 9478,
+    "actual": {
+      "nombre": "Santuario della Madonna della Salute",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Torre Belfredo",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.49711,
+      "longitud": 12.241945,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q101246368",
+      "etiquetas": [
+        "santuario della Madonna della Salute",
+        "Santa Maria della Salute"
+      ],
+      "distancia_m": 3.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Il santuario della Madonna della Salute è un luogo di culto cattolico di Mestre, nel patriarcato di Venezia.",
+      "fuente": "Wikidata Q101246368 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9479,
+    "actual": {
+      "nombre": "Chiesa di San Rocco",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Daniele Manin",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.495019,
+      "longitud": 12.241156,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3671900",
+      "etiquetas": [
+        "chiesa di San Rocco",
+        "San Rocco Church"
+      ],
+      "distancia_m": 4.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesetta di San Rocco è un luogo di culto cattolico di Mestre, frazione di Venezia.",
+      "fuente": "Wikidata Q3671900 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9480,
+    "actual": {
+      "nombre": "Chiesa Parrocchiale di San Pio X",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Aurelio Nicolodi 2",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.469186,
+      "longitud": 12.220593,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152475",
+      "etiquetas": [
+        "chiesa di San Pio X"
+      ],
+      "distancia_m": 29.8,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152475"
+    }
+  },
+  {
+    "id": 9481,
+    "actual": {
+      "nombre": "Chiesa di San Michele Arcangelo",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Fratelli Bandiera 100",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.47258,
+      "longitud": 12.228728,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152468",
+      "etiquetas": [
+        "chiesa di San Michele Arcangelo",
+        "San Michele Arcangelo"
+      ],
+      "distancia_m": 26.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152468"
+    }
+  },
+  {
+    "id": 9482,
+    "actual": {
+      "nombre": "San Lorenzo Giustiniani",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via San Damiano",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.500111,
+      "longitud": 12.234062,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152464",
+      "etiquetas": [
+        "chiesa di San Lorenzo Giustiniani"
+      ],
+      "distancia_m": 34.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152464"
+    }
+  },
+  {
+    "id": 9483,
+    "actual": {
+      "nombre": "Oratorio della Santissima Trinità",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Terraglio",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.506768,
+      "longitud": 12.237819,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152496",
+      "etiquetas": [
+        "oratorio della Santissima Trinità",
+        "Santissima Trinità"
+      ],
+      "distancia_m": 11.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152496"
+    }
+  },
+  {
+    "id": 9484,
+    "actual": {
+      "nombre": "Chiesa dei Santi Gregorio Barbarigo e Maria Goretti",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Santa Maria Goretti",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.504711,
+      "longitud": 12.266625,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152438",
+      "etiquetas": [
+        "chiesa dei Santi Gregorio Barbarigo e Maria Goretti"
+      ],
+      "distancia_m": 20.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://santamariagorettimestre.weebly.com/",
+      "origen_web": "Wikidata Q122152438 (P856)",
+      "notas_historicas": "La chiesa dei Santi Maria Goretti e Gregorio Barbarigo è un luogo di culto cattolico di Carpenedo, frazione di Venezia, appartenente al patriarcato di Venezia. Fa parte del vicariato di Mestre. Comunemente viene nominata solo: \"chiesa di Santa Maria Goretti\".",
+      "fuente": "Wikidata Q122152438 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9485,
+    "actual": {
+      "nombre": "Chiesa di San Pietro Orseolo",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Viale Don Luigi Sturzo",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.508592,
+      "longitud": 12.25741,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152474",
+      "etiquetas": [
+        "chiesa di San Pietro Orseolo"
+      ],
+      "distancia_m": 19.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152474"
+    }
+  },
+  {
+    "id": 9486,
+    "actual": {
+      "nombre": "Chiesa dei Santi Gervasio e Protasio",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via San Donà",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.505044,
+      "longitud": 12.251026,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3668167",
+      "etiquetas": [
+        "chiesa dei Santi Gervasio e Protasio",
+        "Santi Gervasio e Protasio (Venice)"
+      ],
+      "distancia_m": 0.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.parrocchiacarpenedo.it",
+      "origen_web": "Wikidata Q3668167 (P856)",
+      "notas_historicas": "La chiesa dei Santi Gervasio e Protasio è un luogo di culto cattolico di Carpenedo, frazione di Venezia, in città metropolitana e patriarcato di Venezia; fa parte del vicariato di Mestre.",
+      "fuente": "Wikidata Q3668167 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9487,
+    "actual": {
+      "nombre": "Museo delle attivitā umane tradizionali dell'entroterra veneziano",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via Forte Gazzera",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.499086,
+      "longitud": 12.21051,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9488,
+    "actual": {
+      "nombre": "Chiesa di San Giuseppe",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Pompeo Molmenti",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.482067,
+      "longitud": 12.259428,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152462",
+      "etiquetas": [
+        "chiesa di San Giuseppe"
+      ],
+      "distancia_m": 27.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152462"
+    }
+  },
+  {
+    "id": 9489,
+    "actual": {
+      "nombre": "Parrocchia della Beata Vergine Addolorata",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Angelo Emo",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.496361,
+      "longitud": 12.252909,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q115953095",
+      "etiquetas": [
+        "chiesa della Beata Vergine Addolorata"
+      ],
+      "distancia_m": 17.4,
+      "similitud": 0.897,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.parrocchiabva.it",
+      "origen_web": "Wikidata Q115953095 (P856)",
+      "notas_historicas": "La Chiesa della Beata Vergine Addolorata è un edificio religioso situato a Mestre, in comune di Venezia, Veneto. Consacrata al culto cattolico, è sede dell'omonima parrocchia e fa parte del Patriarcato di Venezia.",
+      "fuente": "Wikidata Q115953095 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9490,
+    "actual": {
+      "nombre": "Teatro Toniolo",
+      "subtipo": "Theatre",
+      "categoria": "Servicios",
+      "direccion": "Via Ospedale",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.493482,
+      "longitud": 12.239484,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q16612529",
+      "etiquetas": [
+        "Teatro Toniolo"
+      ],
+      "distancia_m": 1.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.culturaspettacolovenezia.it/toniolo",
+      "origen_web": "Wikidata Q16612529 (P856)",
+      "notas_historicas": "Il Teatro Toniolo è un teatro italiano situato a Mestre, in piazzetta Cesare Battisti.",
+      "fuente": "Wikidata Q16612529 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9491,
+    "actual": {
+      "nombre": "Chiesa di San Girolamo",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via San Girolamo",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.495446,
+      "longitud": 12.244595,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3670575",
+      "etiquetas": [
+        "chiesa di San Girolamo",
+        "Chiesa di San Girolamo"
+      ],
+      "distancia_m": 5.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Girolamo è un luogo di culto cattolico di Mestre, nel comune di Venezia.",
+      "fuente": "Wikidata Q3670575 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9492,
+    "actual": {
+      "nombre": "Chiesa di Sant'Antonio",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Piazzale Sant'Antonio",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.477774,
+      "longitud": 12.225623,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q110564783",
+      "etiquetas": [
+        "chiesa convento di Sant'Antonio",
+        "Sant'Antonio di Padova"
+      ],
+      "distancia_m": 2.8,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.santantonioparrocchia.it/",
+      "origen_web": "Wikidata Q110564783 (P856)",
+      "notas_historicas": "La chiesa di Sant'Antonio, con annesso convento, è un edificio religioso situato nel centro di Marghera, nei pressi del municipio, nell'area metropolitana della città di Venezia, all'interno dell'omonimo comune veneto.",
+      "fuente": "Wikidata Q110564783 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9493,
+    "actual": {
+      "nombre": "Museo storico militare",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "ciclabile via Torino",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.475646,
+      "longitud": 12.25962,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9494,
+    "actual": {
+      "nombre": "Museo Imbarcazioni Tradizionali",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via Forte Marghera",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.475789,
+      "longitud": 12.264256,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9495,
+    "actual": {
+      "nombre": "M9",
+      "subtipo": "Museum",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via Giovanni Pascoli 11",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.491642,
+      "longitud": 12.240612,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q64143684",
+      "etiquetas": [
+        "Museo M9",
+        "M9 Museum"
+      ],
+      "distancia_m": 27.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.m9museum.it",
+      "origen_web": "Wikidata Q64143684 (P856)",
+      "notas_historicas": "Il Museo M9, o Museo multimediale del '900, è un museo etnografico e di storia contemporanea situato a Mestre, nel comune di Venezia.",
+      "fuente": "Wikidata Q64143684 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9496,
+    "actual": {
+      "nombre": "Chiesa Parrocchiale del Corpus Domini",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Vincenzo Gagliardi 1",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.48533,
+      "longitud": 12.269886,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152441",
+      "etiquetas": [
+        "chiesa del Corpus Domini"
+      ],
+      "distancia_m": 33.3,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152441"
+    }
+  },
+  {
+    "id": 9497,
+    "actual": {
+      "nombre": "Convento dei Cappuccini",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Via Andrea Costa",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.490242,
+      "longitud": 12.241134,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q113093215",
+      "etiquetas": [
+        "biblioteca del Convento dei Cappuccini di Venezia",
+        "Biblioteca del Convento dei Cappuccini di Venezia"
+      ],
+      "distancia_m": 40.0,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q113093215"
+    }
+  },
+  {
+    "id": 9498,
+    "actual": {
+      "nombre": "Chiesa del Cuore Immacolato di Maria",
+      "subtipo": "Place of worship",
+      "categoria": "Servicios",
+      "direccion": "Piazzale Madonna Pellegrina",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.488056,
+      "longitud": 12.24684,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152442",
+      "etiquetas": [
+        "chiesa del Cuore Immacolato di Maria vulgo La Pellegrina"
+      ],
+      "distancia_m": 27.2,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152442"
+    }
+  },
+  {
+    "id": 9499,
+    "actual": {
+      "nombre": "Palazzo del Cinema",
+      "subtipo": "Sede Festival Cinema",
+      "categoria": "Cultura",
+      "direccion": "Lungomare Marconi 30",
+      "sestiere_oficial": "Lido",
+      "latitud": 45.40455,
+      "longitud": 12.36622,
+      "enlace_reserva": "https://labiennale.org",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": "https://labiennale.org",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9500,
+    "actual": {
+      "nombre": "Palazzo del Casinò",
+      "subtipo": "Sede Festival Cinema",
+      "categoria": "Cultura",
+      "direccion": "Lungomare Marconi 28",
+      "sestiere_oficial": "Lido",
+      "latitud": 45.40488,
+      "longitud": 12.36588,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9501,
+    "actual": {
+      "nombre": "Sala Darsena",
+      "subtipo": "Cinema",
+      "categoria": "Cultura",
+      "direccion": "Lungomare Marconi",
+      "sestiere_oficial": "Lido",
+      "latitud": 45.40388,
+      "longitud": 12.36511,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9502,
+    "actual": {
+      "nombre": "Palazzo del Cinema (Sala Grande)",
+      "subtipo": "Teatro Cinema",
+      "categoria": "Cultura",
+      "direccion": "Lungomare Marconi",
+      "sestiere_oficial": "Lido",
+      "latitud": 45.40455,
+      "longitud": 12.36622,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9503,
+    "actual": {
+      "nombre": "Basilica di Santa Maria Assunta",
+      "subtipo": "Monumento Storico",
+      "categoria": "Cultura",
+      "direccion": "Piazza Torcello",
+      "sestiere_oficial": "Torcello",
+      "latitud": 45.48688,
+      "longitud": 12.41211,
+      "enlace_reserva": "https://torcellomuseo.it",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": "https://torcellomuseo.it",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9504,
+    "actual": {
+      "nombre": "Museo di Torcello",
+      "subtipo": "Museo Arqueológico",
+      "categoria": "Cultura",
+      "direccion": "Piazza Torcello",
+      "sestiere_oficial": "Torcello",
+      "latitud": 45.48677,
+      "longitud": 12.41266,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9505,
+    "actual": {
+      "nombre": "Casa di Ernest Hemingway (Visita)",
+      "subtipo": "Sitio biográfico",
+      "categoria": "Cultura",
+      "direccion": "Locanda Cipriani",
+      "sestiere_oficial": "Torcello",
+      "latitud": 45.48611,
+      "longitud": 12.41155,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9506,
+    "actual": {
+      "nombre": "Chiesa di San Trovaso",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en Dorsoduro (Sin número cívico)",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4307889,
+      "longitud": 12.3260101,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1129555",
+      "etiquetas": [
+        "chiesa di San Trovaso",
+        "San Trovaso"
+      ],
+      "distancia_m": 1.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Trovaso è un edificio religioso della città di Venezia situato nel sestiere di Dorsoduro, nel campo omonimo.",
+      "fuente": "Wikidata Q1129555 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9507,
+    "actual": {
+      "nombre": "Santa Maria del Rosario",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en Dorsoduro (Sin número cívico)",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4295363,
+      "longitud": 12.3273265,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2223139",
+      "etiquetas": [
+        "chiesa di Santa Maria della Visitazione",
+        "Santa Maria della Visitazione"
+      ],
+      "distancia_m": 54.4,
+      "similitud": 0.769,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.donorione-venezia.it/home-it",
+      "origen_web": "Wikidata Q2223139 (P856)",
+      "notas_historicas": "La chiesa di Santa Maria della Visitazione è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q2223139 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9508,
+    "actual": {
+      "nombre": "Basilica di San Pietro di Castello",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4345413,
+      "longitud": 12.3598627,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q945981",
+      "etiquetas": [
+        "basilica di San Pietro di Castello",
+        "Basilica di San Pietro di Castello",
+        "San Pietro di Castello"
+      ],
+      "distancia_m": 11.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.patriarcatovenezia.it",
+      "origen_web": "Wikidata Q945981 (P856)",
+      "notas_historicas": "La basílica de San Pietro di Castello es una basílica menor en Venecia, hasta 1807 la catedral del patriarcado de Venecia. Se encuentra en el extremo nororiental de la ciudad de Venecia, en el distrito de Castello, no lejos de los muelles del Arsenale.",
+      "fuente": "Wikidata Q945981 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9509,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria dei Miracoli",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4395029,
+      "longitud": 12.3392413,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q533680",
+      "etiquetas": [
+        "chiesa di Santa Maria dei Miracoli",
+        "iglesia de Santa María de los Milagros",
+        "Santa Maria dei Miracoli, Venice"
+      ],
+      "distancia_m": 8.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.savevenice.org/project/church-of-santa-maria-dei-miracoli",
+      "origen_web": "Wikidata Q533680 (P856)",
+      "notas_historicas": "La iglesia de Santa María de los Milagros sita en la ciudad de Venecia es un templo católico de estilo renacentista construido entre los años 1481 y 1489, que fue proyectado por Pietro Lombardo con la finalidad de dar una ubicación digna a la imagen de la Virgen María venerada en ese lugar desde el 1408.",
+      "fuente": "Wikidata Q533680 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9510,
+    "actual": {
+      "nombre": "Basilica di San Marco",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4345551,
+      "longitud": 12.3398366,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q172988",
+      "etiquetas": [
+        "basilica di San Marco",
+        "basílica de San Marcos",
+        "St Mark's Basilica"
+      ],
+      "distancia_m": 15.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.basilicasanmarco.it/",
+      "origen_web": "Wikidata Q172988 (P856)",
+      "notas_historicas": "La basílica de San Marcos es el principal templo católico de la ciudad de Venecia (Italia) y la obra maestra de la arquitectura bizantina en el Véneto. Posee el rango de catedral y también el de iglesia patriarcal, además del de basílica.",
+      "fuente": "Wikidata Q172988 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9511,
+    "actual": {
+      "nombre": "Santa Maria della Salute",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en Dorsoduro (Sin número cívico)",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4305667,
+      "longitud": 12.3347226,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q52531",
+      "etiquetas": [
+        "basilica di Santa Maria della Salute",
+        "basílica de Santa Maria della Salute",
+        "Santa Maria della Salute"
+      ],
+      "distancia_m": 0.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "https://basilicasalutevenezia.it/",
+      "origen_web": "Wikidata Q52531 (P856)",
+      "notas_historicas": "Santa Maria della Salute es una basílica de Venecia, que se alza cerca de la Punta della Dogana. Se construyó, al igual que la iglesia del Redentor o la iglesia de San Rocco, ex voto de los habitantes venecianos a causa de la peste que en 1630 diezmó la población.",
+      "fuente": "Wikidata Q52531 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9512,
+    "actual": {
+      "nombre": "Chiesa di San Moisè",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4330896,
+      "longitud": 12.3361511,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2575251",
+      "etiquetas": [
+        "Teatro San Moisè"
+      ],
+      "distancia_m": 4.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "El teatro San Moisè fue un teatro de ópera en Venecia, activo desde 1640 hasta 1818. Fue en un lugar prominente cerca del Palazzo Giustinian y la iglesia de San Moisés en la entrada del Gran Canal.",
+      "fuente": "Wikidata Q2575251 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9513,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria Formosa",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4370337,
+      "longitud": 12.3410069,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1813687",
+      "etiquetas": [
+        "chiesa di Santa Maria Formosa",
+        "iglesia de Santa Maria Formosa",
+        "Santa Maria Formosa"
+      ],
+      "distancia_m": 1.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Santa María Formosa es una iglesia de Venecia. Fue erigida en 1492 con diseño del arquitecto renacentista Mauro Codussi. Queda en el lugar de una iglesia anterior que databa del siglo VII que, según la tradición, fue una de las ocho fundadas por San Magno, obispo de Oderzo.",
+      "fuente": "Wikidata Q1813687 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9514,
+    "actual": {
+      "nombre": "Basilica di San Giorgio Maggiore",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en Dorsoduro (Sin número cívico)",
+      "sestiere_oficial": "Isola San Giorgio",
+      "latitud": 45.4293672,
+      "longitud": 12.3433075,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q713558",
+      "etiquetas": [
+        "basilica di San Giorgio Maggiore",
+        "basílica de San Giorgio Maggiore",
+        "Church of San Giorgio Maggiore"
+      ],
+      "distancia_m": 7.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.abbaziasangiorgio.it",
+      "origen_web": "Wikidata Q713558 (P856)",
+      "notas_historicas": "San Giorgio Maggiore es una iglesia de culto católico, con categoría de basílica, en la pequeña isla de San Giorgio Maggiore, en Venecia, Italia. Forma parte del monasterio homónimo. Ambos fueron construidos por el arquitecto de Vicenza, Andrea Palladio, siendo una de sus obras más destacadas.",
+      "fuente": "Wikidata Q713558 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9515,
+    "actual": {
+      "nombre": "Basilica di Santa Maria Gloriosa dei Frari",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.4368721,
+      "longitud": 12.3263629,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q224961",
+      "etiquetas": [
+        "Basilica di Santa Maria Gloriosa dei Frari",
+        "basílica de Santa María dei Frari",
+        "Santa Maria Gloriosa dei Frari"
+      ],
+      "distancia_m": 11.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.basilicadeifrari.it",
+      "origen_web": "Wikidata Q224961 (P856)",
+      "notas_historicas": "La basílica de Santa María Gloriosa dei Frari, normalmente llamada iglesia dei Frari, es una de las iglesias más grandes de Venecia (Italia) y tiene el estatus de basílica menor desde el 13 de enero de 1926. Se encuentra en el Campo dei Frari, en el corazón del sestiere de San Polo.",
+      "fuente": "Wikidata Q224961 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9516,
+    "actual": {
+      "nombre": "Chiesa di San Pietro Martire",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "Murano",
+      "latitud": 45.4550669,
+      "longitud": 12.3526017,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585377",
+      "etiquetas": [
+        "chiesa di San Pietro martire",
+        "San Pietro Martire"
+      ],
+      "distancia_m": 8.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa arcipretale di San Pietro Martire è una chiesa dell'isola di Murano, nella laguna di Venezia, intitolata al martire domenicano Pietro da Verona.",
+      "fuente": "Wikidata Q3585377 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9517,
+    "actual": {
+      "nombre": "Basilica dei santi Giovanni e Paolo",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4392537,
+      "longitud": 12.3421972,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q155225",
+      "etiquetas": [
+        "basilica dei Santi Giovanni e Paolo",
+        "basílica de San Juan y San Pablo",
+        "Santi Giovanni e Paolo"
+      ],
+      "distancia_m": 16.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://santigiovanniepaolo.it/",
+      "origen_web": "Wikidata Q155225 (P856)",
+      "notas_historicas": "La Basílica de San Juan y San Pablo es una de las iglesias más grandes de Venecia y tiene el estatus de basílica menor.",
+      "fuente": "Wikidata Q155225 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9518,
+    "actual": {
+      "nombre": "Chiesa del Redentore",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en Dorsoduro (Sin número cívico)",
+      "sestiere_oficial": "Giudecca",
+      "latitud": 45.4249543,
+      "longitud": 12.3323847,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q830807",
+      "etiquetas": [
+        "basilica del Redentore",
+        "iglesia del Redentore",
+        "Il Redentore"
+      ],
+      "distancia_m": 6.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La Iglesia del Redentor es un importante edificio religioso proyectado por Andrea Palladio en el siglo XVI y situado en la isla de la Giudecca, en Venecia.",
+      "fuente": "Wikidata Q830807 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9519,
+    "actual": {
+      "nombre": "Chiesa di San Zaccaria",
+      "subtipo": "No disponible",
+      "categoria": "Place_of_worship",
+      "direccion": "Ubicación en San Marco (Sin número cívico)",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4347114,
+      "longitud": 12.3436026,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q794876",
+      "etiquetas": [
+        "chiesa di San Zaccaria",
+        "iglesia de San Zacarías",
+        "San Zaccaria"
+      ],
+      "distancia_m": 21.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Zacarías es un edificio religioso de Venecia (Italia), situado a poca distancia de la Basílica de San Marcos en el sestiere de Castello, en el tranquilo Campo San Zaccaria. Pertenece a la diócesis del Patriarcado de Venecia.",
+      "fuente": "Wikidata Q794876 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9520,
+    "actual": {
+      "nombre": "Museo del Vetro",
+      "subtipo": "Museo",
+      "categoria": "Cultura",
+      "direccion": "Fondamenta Giustinian 8",
+      "sestiere_oficial": "Murano",
+      "latitud": 45.45652,
+      "longitud": 12.35634,
+      "enlace_reserva": "https://muve.it",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3867986",
+      "etiquetas": [
+        "museo del vetro di Murano",
+        "Murano Glass Museum"
+      ],
+      "distancia_m": 37.6,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://muve.it",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": "Il Museo del vetro, fondato nel 1861 a Murano, fa parte della Fondazione musei civici di Venezia. La sua sede è nel palazzo storico palazzo dei Vescovi di Torcello, edificio in stile gotico fiorito precedentemente dimora del vescovo Marco Giustinian.",
+      "fuente": "Wikidata Q3867986 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9521,
+    "actual": {
+      "nombre": "Abate Zanetti",
+      "subtipo": "Scuola Vetro",
+      "categoria": "Cultura",
+      "direccion": "Calle Briati 10",
+      "sestiere_oficial": "Murano",
+      "latitud": 45.45821,
+      "longitud": 12.35512,
+      "enlace_reserva": "https://abatezanetti.it",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q56817091",
+      "etiquetas": [
+        "ponte Abate Zanetti",
+        "Ponte de le Terese"
+      ],
+      "distancia_m": 81.8,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "https://abatezanetti.it",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": null,
+      "fuente": "Wikidata Q56817091"
+    }
+  },
+  {
+    "id": 9522,
+    "actual": {
+      "nombre": "Museo del Merletto",
+      "subtipo": "Museo",
+      "categoria": "Cultura",
+      "direccion": "Piazza Galuppi 187",
+      "sestiere_oficial": "Burano",
+      "latitud": 45.48421,
+      "longitud": 12.41788,
+      "enlace_reserva": "https://museomerletto.visitmuve.it",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q4998117",
+      "etiquetas": [
+        "Museo del merletto",
+        "Burano Lace Museum"
+      ],
+      "distancia_m": 80.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://museomerletto.visitmuve.it",
+      "origen_web": "existente_normalizada",
+      "notas_historicas": "Il museo del merletto ha sede nello storico palazzetto del Podestà di Torcello, in Piazza Galuppi a Burano, già sede dal 1872 al 1970 della celebre Scuola del merletto.",
+      "fuente": "Wikidata Q4998117 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9523,
+    "actual": {
+      "nombre": "Piazza Baldassarre Galuppi",
+      "subtipo": "Piazza Principale",
+      "categoria": "Cultura",
+      "direccion": "Piazza Galuppi",
+      "sestiere_oficial": "Burano",
+      "latitud": 45.48444,
+      "longitud": 12.41755,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q102442433",
+      "etiquetas": [
+        "Via Baldassare Galuppi"
+      ],
+      "distancia_m": 79.1,
+      "similitud": 0.875,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q102442433"
+    }
+  },
+  {
+    "id": 9524,
+    "actual": {
+      "nombre": "Cimitero Ebraico Storico",
+      "subtipo": "Cimitero Monumentale",
+      "categoria": "Cultura",
+      "direccion": "Via Cipro",
+      "sestiere_oficial": "Lido",
+      "latitud": 45.42611,
+      "longitud": 12.38111,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9525,
+    "actual": {
+      "nombre": "Centro Storico di Malamocco",
+      "subtipo": "Centro Storico",
+      "categoria": "Cultura",
+      "direccion": "Piazza Maggiore Malamocco",
+      "sestiere_oficial": "Lido",
+      "latitud": 45.37222,
+      "longitud": 12.33611,
+      "enlace_reserva": "No disponible",
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9526,
+    "actual": {
+      "nombre": "I Murazzi (Borgo)",
+      "subtipo": "Muros Históricos",
+      "categoria": "Cultura",
+      "direccion": "Lungomare Pellestrina",
+      "sestiere_oficial": "Pellestrina",
+      "latitud": 45.35222,
+      "longitud": 12.30888,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9527,
+    "actual": {
+      "nombre": "Scuola Ponentina",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello de la Scuola",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4446333,
+      "longitud": 12.3255604,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q62259167",
+      "etiquetas": [
+        "scola Luzzatto",
+        "Sinagoga Scola Levantina",
+        "Scola Levantina"
+      ],
+      "distancia_m": 21.7,
+      "similitud": 0.774,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La sinagoga Scola Levantina, o Sinagoga Scuola Levantina, representa un antiguo lugar de culto judío del rito sefardí en Venecia que probablemente se remonta al siglo XVI.",
+      "fuente": "Wikidata Q62259167 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9528,
+    "actual": {
+      "nombre": "Scuola Levantina",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello de la Scuola",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4447594,
+      "longitud": 12.3258217,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q62259167",
+      "etiquetas": [
+        "scola Luzzatto",
+        "Sinagoga Scola Levantina",
+        "Scola Levantina"
+      ],
+      "distancia_m": 3.0,
+      "similitud": 0.968,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La sinagoga Scola Levantina, o Sinagoga Scuola Levantina, representa un antiguo lugar de culto judío del rito sefardí en Venecia que probablemente se remonta al siglo XVI.",
+      "fuente": "Wikidata Q62259167 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9529,
+    "actual": {
+      "nombre": "Bet Chabad",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo de Gheto Novo",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4453435,
+      "longitud": 12.3273488,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9530,
+    "actual": {
+      "nombre": "Scuola Grande Tedesca",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo de Gheto Novo",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4450594,
+      "longitud": 12.3271218,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q12051106",
+      "etiquetas": [
+        "scola Grande Tedesca",
+        "Sinagoga Scola Grande Tedesca",
+        "Scola Grande Tedesca"
+      ],
+      "distancia_m": 10.6,
+      "similitud": 0.976,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La sinagoga Scuola Grande Tedesca, o Scola Grande Tedesca, es el lugar de culto judío más antiguo de Venecia.",
+      "fuente": "Wikidata Q12051106 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9531,
+    "actual": {
+      "nombre": "Chiesa delle Convertite",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta de le Convertite",
+      "sestiere_oficial": "Giudecca",
+      "latitud": 45.4260962,
+      "longitud": 12.3217126,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q57981283",
+      "etiquetas": [
+        "Convento delle Convertite",
+        "Convent of Santa Maria Maddalena"
+      ],
+      "distancia_m": 3.6,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Il convento delle Convertite si trova sull'isola della Giudecca a Venezia. Il complesso, che comprende pure la chiesa di Santa Maria Maddalena delle Convertite divenne anche ospedale militare e poi carcere femminile. Le origini risalgono al 1530-1534.",
+      "fuente": "Wikidata Q57981283 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9532,
+    "actual": {
+      "nombre": "Scuola Italiana",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo de Gheto Novo",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4451422,
+      "longitud": 12.3266278,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q65015",
+      "etiquetas": [
+        "scola Italiana",
+        "Sinagoga Scola Italiana",
+        "Italian Synagogue"
+      ],
+      "distancia_m": 1.0,
+      "similitud": 0.966,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La sinagoga Scola Italiana, Scola Italiana o Scuola Italiana, es un antiguo lugar de culto judío en Venecia que se remonta al siglo XVI.",
+      "fuente": "Wikidata Q65015 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9533,
+    "actual": {
+      "nombre": "Sant'Andrea della Zirada",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Santa Croce 469a",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4382582,
+      "longitud": 12.3162458,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3672485",
+      "etiquetas": [
+        "chiesa di Sant'Andrea della Zirada",
+        "Sant’Andrea della Zirada"
+      ],
+      "distancia_m": 13.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Sant'Andrea della Zirada è un edificio religioso della città di Venezia, situato nel sestiere di Santa Croce e già sede di un monastero.",
+      "fuente": "Wikidata Q3672485 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9534,
+    "actual": {
+      "nombre": "Chiesa di San Gerardo Sagredo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo de la Chiesa in Saca",
+      "sestiere_oficial": "Sacca Fisola",
+      "latitud": 45.4269478,
+      "longitud": 12.3139535,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152456",
+      "etiquetas": [
+        "chiesa di San Gerardo Sagredo Martire",
+        "San Gerardo Sagredo"
+      ],
+      "distancia_m": 15.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152456"
+    }
+  },
+  {
+    "id": 9535,
+    "actual": {
+      "nombre": "Chiesa di San Salvador",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Salvador",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4366863,
+      "longitud": 12.3365371,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1028202",
+      "etiquetas": [
+        "chiesa di San Salvador",
+        "iglesia de San Salvador",
+        "San Salvador"
+      ],
+      "distancia_m": 10.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.chiesasansalvador.it",
+      "origen_web": "Wikidata Q1028202 (P856)",
+      "notas_historicas": "La iglesia de San Salvador es un edificio religioso de Venecia, en el sestiere de San Marco, cerca del Gran Canal.",
+      "fuente": "Wikidata Q1028202 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9536,
+    "actual": {
+      "nombre": "Chiesa di San Gregorio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Gregorio",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4306666,
+      "longitud": 12.3339581,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3670710",
+      "etiquetas": [
+        "chiesa di San Gregorio",
+        "San Gregorio"
+      ],
+      "distancia_m": 13.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La ex chiesa di San Gregorio è un edificio religioso sconsacrato di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q3670710 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9537,
+    "actual": {
+      "nombre": "Chiesa di San Giacomo Apostolo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Ruga dei Oresi",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.4385041,
+      "longitud": 12.3354734,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q922677",
+      "etiquetas": [
+        "chiesa di San Giacomo di Rialto",
+        "iglesia de San Giacomo de Rialto",
+        "San Giacomo di Rialto"
+      ],
+      "distancia_m": 3.5,
+      "similitud": 0.82,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Giacomo di Rialto, popularmente conocida como San Giacometo, es un edificio religioso en la ciudad italiana de Venecia, situada en el distrito de San Polo. Está a la izquierda del famoso Puente de Rialto.",
+      "fuente": "Wikidata Q922677 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9538,
+    "actual": {
+      "nombre": "Chiesa di San Luca",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello de la Chiesa",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4357547,
+      "longitud": 12.3337817,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585362",
+      "etiquetas": [
+        "chiesa di San Luca",
+        "Iglesia de San Luca (Venecia)",
+        "San Luca, Venice"
+      ],
+      "distancia_m": 5.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Luca Evangelista es un edificio religioso de la ciudad de Venecia, situado en el sestiere de San Marco.",
+      "fuente": "Wikidata Q3585362 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9539,
+    "actual": {
+      "nombre": "Scuola dell'Angelo custode",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Cannaregio 4448",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4401811,
+      "longitud": 12.3363048,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q55599854",
+      "etiquetas": [
+        "Scuola dell'Angelo custode",
+        "Scuola dell'Angelo Custode"
+      ],
+      "distancia_m": 2.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.kirche-venedig.de",
+      "origen_web": "Wikidata Q55599854 (P856)",
+      "notas_historicas": null,
+      "fuente": "Wikidata Q55599854"
+    }
+  },
+  {
+    "id": 9540,
+    "actual": {
+      "nombre": "Santa Maria del Giglio o Zobenigo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Ponte Duodo",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4326004,
+      "longitud": 12.3327977,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q220811",
+      "etiquetas": [
+        "chiesa di Santa Maria del Giglio",
+        "Iglesia de Santa Maria Zobenigo",
+        "Santa Maria Zobenigo"
+      ],
+      "distancia_m": 1.2,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.chorusvenezia.org/chiesa-di-santa-maria-del-giglio",
+      "origen_web": "Wikidata Q220811 (P856)",
+      "notas_historicas": "La iglesia de Santa Maria Zobenigo, oficialmente Santa Maria del Giglio es una iglesia católica italiana situada en el Campo de Santa Maria Zobenigo, al oeste de la Piazza San Marco, en el sestiere de San Marco en Venecia.",
+      "fuente": "Wikidata Q220811 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9541,
+    "actual": {
+      "nombre": "Chiesa di San Bartolomeo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "San Marco 5096",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.437545,
+      "longitud": 12.3364533,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1648609",
+      "etiquetas": [
+        "chiesa di San Bartolomeo",
+        "iglesia de San Bartolomeo",
+        "San Bartolomeo"
+      ],
+      "distancia_m": 2.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Bartolomeo o Iglesia de San Bortolomio es un edificio sagrado en Venecia, ubicado en el sestiere de San Marco, en la plaza del mismo nombre, entre el Puente de Rialto y San Salvador. La iglesia, aunque rica en obras de arte, permanece cerrada al culto y es inaccesible para los visitantes.",
+      "fuente": "Wikidata Q1648609 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9542,
+    "actual": {
+      "nombre": "Chiesa di San Giovanni in Bragora",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Castello 3790",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4343511,
+      "longitud": 12.3469876,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q521260",
+      "etiquetas": [
+        "chiesa di San Giovanni in Bragora",
+        "San Giovanni in Bragora"
+      ],
+      "distancia_m": 5.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://sangiovannibattistabragora.it/",
+      "origen_web": "Wikidata Q521260 (P856)",
+      "notas_historicas": "San Giovanni in Bragora es una iglesia en Venecia, ubicada en el sestiere de Castello.",
+      "fuente": "Wikidata Q521260 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9543,
+    "actual": {
+      "nombre": "Chiesa di Santa Sofia",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle de l'Oca",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4410353,
+      "longitud": 12.3350413,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585442",
+      "etiquetas": [
+        "chiesa di Santa Sofia",
+        "Iglesia de Santa Sofía",
+        "Santa Sofia, Venice"
+      ],
+      "distancia_m": 2.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Santa Sofía es una iglesia ubicada en el sestiere (barrio) de Cannaregio en Venecia, Italia. Se debe distinguir del palazzo Ca' d'Oro en el Gran Canal que también se llama palazzo Santa Sofia.",
+      "fuente": "Wikidata Q3585442 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9544,
+    "actual": {
+      "nombre": "Chiesa dell'Ospedaletto",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Barbaria de le Tole",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4389176,
+      "longitud": 12.342901,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3668820",
+      "etiquetas": [
+        "chiesa dell'Ospedaletto",
+        "Chiesa dell'Ospedaletto"
+      ],
+      "distancia_m": 17.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.scalabovolo.org/ospedaletto2.html",
+      "origen_web": "Wikidata Q3668820 (P856)",
+      "notas_historicas": "La chiesa dell'Ospedaletto, o Santa Maria dei Derelitti, è un edificio religioso della città di Venezia, situato nel sestiere di Castello.",
+      "fuente": "Wikidata Q3668820 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9545,
+    "actual": {
+      "nombre": "Sant' Aponal",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle del Ogio o de la Rugheta",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.4379655,
+      "longitud": 12.3326011,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1403387",
+      "etiquetas": [
+        "chiesa di Sant'Aponal",
+        "Sant'Aponal"
+      ],
+      "distancia_m": 2.9,
+      "similitud": 0.957,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Sant'Aponal era un luogo di culto cattolico, oggi sconsacrato, situato nel sestiere di San Polo della città di Venezia.",
+      "fuente": "Wikidata Q1403387 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9546,
+    "actual": {
+      "nombre": "Chiesa di San Felice",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Felice",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.441794,
+      "longitud": 12.333346,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585332",
+      "etiquetas": [
+        "chiesa di San Felice",
+        "San Felice, Venice"
+      ],
+      "distancia_m": 4.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Felice è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio. Si affaccia sulla fondamenta omonima e dà il nome al campo limitrofo, a cavallo della Strada Nova, e al Rio su cui si affaccia.",
+      "fuente": "Wikidata Q3585332 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9547,
+    "actual": {
+      "nombre": "Santa Maria del Pianto",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Castello 6601",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4398447,
+      "longitud": 12.3453738,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3673752",
+      "etiquetas": [
+        "chiesa di Santa Maria del Pianto",
+        "Santa Maria del Pianto, Venice"
+      ],
+      "distancia_m": 7.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Santa Maria del Pianto, o dei Sette Dolori, e il relativo convento sono un complesso di edifici religiosi chiusi al culto della città di Venezia situato nel sestiere di Castello sulle Fondamente Nove, nella parte settentrionale della città.",
+      "fuente": "Wikidata Q3673752 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9548,
+    "actual": {
+      "nombre": "Chiesa di San Giorgio dei Greci",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle dei Greci",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4354268,
+      "longitud": 12.3448288,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1784082",
+      "etiquetas": [
+        "chiesa di San Giorgio dei Greci",
+        "San Giorgio dei Greci"
+      ],
+      "distancia_m": 3.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.ortodossia.it/w/index.php?option=com_content&view=article&id=22:chiesa-cattedrale-di-san-giorgio-dei-greci&catid=41:i-vicariato-venezia2&lang=it",
+      "origen_web": "Wikidata Q1784082 (P856)",
+      "notas_historicas": "La chiesa di San Giorgio dei Greci è un edificio religioso della città di Venezia, situato nel sestiere di Castello in calle della Madonna, nelle vicinanze della chiesa di San Zaccaria. Isolato, verso il rio dei Greci si erge il campanile.",
+      "fuente": "Wikidata Q1784082 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9549,
+    "actual": {
+      "nombre": "Chiesa dei Santi Apostoli",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Santi Apostoli",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.44051,
+      "longitud": 12.3367424,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2717786",
+      "etiquetas": [
+        "chiesa dei Santi Apostoli",
+        "Santi Apostoli (Venecia)",
+        "Santi Apostoli"
+      ],
+      "distancia_m": 8.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La Chiesa dei Santi Apostoli di Cristo, comúnmente llamada Santi Apostoli, es una iglesia católica del siglo VII ubicada en el sestiere de Cannaregio de la ciudad italiana de Venecia. Es una de las iglesias más antiguas de la ciudad y ha sufrido numerosos cambios desde su fundación.",
+      "fuente": "Wikidata Q2717786 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9550,
+    "actual": {
+      "nombre": "Chiesa di San Zulian",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Zulian",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4358076,
+      "longitud": 12.3386363,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1251035",
+      "etiquetas": [
+        "chiesa di San Zulian",
+        "Iglesia de San Julián (Venecia)",
+        "San Zulian"
+      ],
+      "distancia_m": 1.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://salvadorstefano.it/",
+      "origen_web": "Wikidata Q1251035 (P856)",
+      "notas_historicas": "La Iglesia de San Julián, conocido en el dialecto local como San Zulian, es un lugar de culto católico de Venecia, que pertenece a la parroquia de San Salvador. Ella es ubicada en el campo del sestiere de San Marco, no lejos de la plaza homónima y de la Merceria, la principal calle comercial de la ciudad.",
+      "fuente": "Wikidata Q1251035 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9551,
+    "actual": {
+      "nombre": "Chiesa di San Lazzaro dei Mendicanti",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta dei Mendicanti",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4411855,
+      "longitud": 12.3426397,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585357",
+      "etiquetas": [
+        "chiesa di San Lazzaro dei Mendicanti",
+        "San Lazzaro dei Mendicanti"
+      ],
+      "distancia_m": 1.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Lazzaro dei Mendicanti è un edificio religioso di Venezia, situato nel sestiere di Castello, affacciato sul rio omonimo.",
+      "fuente": "Wikidata Q3585357 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9552,
+    "actual": {
+      "nombre": "Oratorio della Beata Vergine Addolorata",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Corte de le Do Porte",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4382583,
+      "longitud": 12.3452037,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q122152495",
+      "etiquetas": [
+        "oratorio della Beata Vergine Addolorata"
+      ],
+      "distancia_m": 1.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152495"
+    }
+  },
+  {
+    "id": 9553,
+    "actual": {
+      "nombre": "Chiesa di San Fantin",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Fantin",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4338736,
+      "longitud": 12.3342694,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1407670",
+      "etiquetas": [
+        "chiesa di San Fantin",
+        "San Fantin"
+      ],
+      "distancia_m": 13.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Fantin è un edificio religioso della città di Venezia, situato nel sestiere di San Marco, di fronte al Gran Teatro La Fenice e di fianco all'Ateneo Veneto.",
+      "fuente": "Wikidata Q1407670 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9554,
+    "actual": {
+      "nombre": "Chiesa di San Canciano",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello Crosetta",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4401082,
+      "longitud": 12.3386275,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1400212",
+      "etiquetas": [
+        "chiesa di San Canciano",
+        "Iglesia de San Canciano",
+        "San Canciano"
+      ],
+      "distancia_m": 0.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Canciano o San Canziano es una iglesia de Venecia, situado en el barrio de Cannaregio y con vistas a la pequeña plaza del mismo nombre.",
+      "fuente": "Wikidata Q1400212 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9555,
+    "actual": {
+      "nombre": "Ex Chiesa di San Biagio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Biasio",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4325039,
+      "longitud": 12.3502761,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q533409",
+      "etiquetas": [
+        "chiesa di San Biagio",
+        "San Biagio, Venice"
+      ],
+      "distancia_m": 13.7,
+      "similitud": 0.93,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.marina.difesa.it/editoria/notiziario/2007/gen_feb/documenti/34_35.pdf",
+      "origen_web": "Wikidata Q533409 (P856)",
+      "notas_historicas": "La chiesa di San Biagio, anche nota come San Biagio dei Marinai, è un edificio religioso della città di Venezia, situato nel sestiere di Castello. La chiesa, nonostante si trovi nel territorio del Patriarcato di Venezia, è soggetta all'ordinariato militare per l'Italia.",
+      "fuente": "Wikidata Q533409 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9556,
+    "actual": {
+      "nombre": "Chiesa di San Lio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Lio",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4375613,
+      "longitud": 12.338574,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q647427",
+      "etiquetas": [
+        "chiesa di San Lio",
+        "San Lio"
+      ],
+      "distancia_m": 7.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Lio è un edificio di culto della città di Venezia, situato nel sestiere di Castello. Sorge sull'omonimo campo, nella direttrice Rialto-San Zaccaria.",
+      "fuente": "Wikidata Q647427 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9557,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria della Pieta",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Riva degli Schiavoni",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4341899,
+      "longitud": 12.3449503,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1559661",
+      "etiquetas": [
+        "chiesa della Pietà",
+        "Iglesia de la Piedad (Venecia)",
+        "Santa Maria della Pietà"
+      ],
+      "distancia_m": 1.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.pietavenezia.org",
+      "origen_web": "Wikidata Q1559661 (P856)",
+      "notas_historicas": "La iglesia de la Pietà o de Santa Maria della Visitazione es una Iglesia católica de la ciudad de Venecia, del barrio de Castello.",
+      "fuente": "Wikidata Q1559661 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9558,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria della Consolazione",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle drio la Fava",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4369322,
+      "longitud": 12.3383016,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585434",
+      "etiquetas": [
+        "chiesa di Santa Maria della Fava",
+        "Santa Maria della Fava, Venice"
+      ],
+      "distancia_m": 2.8,
+      "similitud": 0.806,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Santa Maria della Fava, originariamente Santa Maria della Consolazione, è un edificio religioso della città di Venezia, situato nel sestiere di Castello.",
+      "fuente": "Wikidata Q3585434 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9559,
+    "actual": {
+      "nombre": "Chiesa di San Silvestro",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Sotoportego del Traghetto",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.437441,
+      "longitud": 12.3334165,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585383",
+      "etiquetas": [
+        "chiesa di San Silvestro",
+        "San Silvestro, Venice"
+      ],
+      "distancia_m": 6.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Silvestro papa è un edificio religioso della città di Venezia, situato nell'omonimo campo del sestiere di San Polo nei pressi di Rialto.",
+      "fuente": "Wikidata Q3585383 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9560,
+    "actual": {
+      "nombre": "Chiesa di San Martino Vescovo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Martin",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4345834,
+      "longitud": 12.3489937,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q980366",
+      "etiquetas": [
+        "chiesa di San Martino",
+        "San Martino, Venice"
+      ],
+      "distancia_m": 4.5,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Martino è un edificio religioso della città di Venezia, situato nel sestiere di Castello, non lontano dall'Arsenale di Venezia.",
+      "fuente": "Wikidata Q980366 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9561,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria Assunta",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo dei Gesuiti",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4433295,
+      "longitud": 12.3391425,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q46592",
+      "etiquetas": [
+        "chiesa di Santa Maria Assunta detta I Gesuiti",
+        "iglesia de los Jesuitas",
+        "I Gesuiti"
+      ],
+      "distancia_m": 1.9,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de Santa Maria Assunta, conocida como I Gesuiti, es un edificio religioso en Venecia, en el norte de Italia. Se encuentra en el sestiere de Cannaregio, en el Campo dei Gesuiti, no lejos de las Fondamenta Nuove.",
+      "fuente": "Wikidata Q46592 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9562,
+    "actual": {
+      "nombre": "Chiesa di San Giuseppe di Castello",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta San Giuseppe",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4305926,
+      "longitud": 12.3574179,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q938556",
+      "etiquetas": [
+        "chiesa di San Giuseppe di Castello",
+        "San Giuseppe di Castello"
+      ],
+      "distancia_m": 8.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Giuseppe di Castello è un edificio religioso della città di Venezia, situato nel sestiere di Castello, nelle vicinanze dei giardini Napoleonici. La chiesa fa parte dell'associazione Chorus Venezia.",
+      "fuente": "Wikidata Q938556 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9563,
+    "actual": {
+      "nombre": "San Giovanni Grisostomo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Giovanni Grisostomo 2",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.439156,
+      "longitud": 12.3372547,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q915746",
+      "etiquetas": [
+        "chiesa di San Giovanni Grisostomo",
+        "iglesia de San Juan Crisóstomo",
+        "San Giovanni Grisostomo, Venice"
+      ],
+      "distancia_m": 9.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.sangiovannicrisostomo.it",
+      "origen_web": "Wikidata Q915746 (P856)",
+      "notas_historicas": "La iglesia de san Juan Crisóstomo (san Giovanni Crisostomo en italiano) es un templo de culto católico situado en el barrio (sestiere) de Cannaregio, en la ciudad de Venecia.",
+      "fuente": "Wikidata Q915746 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9564,
+    "actual": {
+      "nombre": "San Francesco della Vigna",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Francesco",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4382191,
+      "longitud": 12.3480842,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q946542",
+      "etiquetas": [
+        "chiesa di San Francesco della Vigna",
+        "iglesia de San Francisco de la Viña",
+        "San Francesco della Vigna"
+      ],
+      "distancia_m": 42.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Francesco della Vigna es un edificio religioso de la ciudad de Venecia, situada en el Campo San Francesco della Vigna, en el sestiere de Castello, no lejos del Arsenale. Construida para los franciscanos, fue y es la segunda gran iglesia de la compañía tras la Basílica de Santa María dei Frari.",
+      "fuente": "Wikidata Q946542 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9565,
+    "actual": {
+      "nombre": "Chiesa delle Cappuccine",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta Moro",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4467014,
+      "longitud": 12.3242345,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585897",
+      "etiquetas": [
+        "chiesa delle Cappuccine",
+        "Chiesa delle Cappuccine"
+      ],
+      "distancia_m": 2.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa delle Cappuccine è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio. La chiesa è dedicata a Maria e a san Francesco, ma prende il nome dal convento che, realizzato all'inizio del XVII secolo, fu demolito in seguito alle soppressioni napoleoniche.",
+      "fuente": "Wikidata Q3585897 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9566,
+    "actual": {
+      "nombre": "Testimoni di Geova",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle della Fornasa Vecia",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.447517,
+      "longitud": 12.3257768,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9567,
+    "actual": {
+      "nombre": "Chiesa di San Bonaventura",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta dei Riformati",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4478246,
+      "longitud": 12.3267555,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585321",
+      "etiquetas": [
+        "chiesa di San Bonaventura",
+        "San Bonaventura"
+      ],
+      "distancia_m": 5.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Bonaventura è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio.",
+      "fuente": "Wikidata Q3585321 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9568,
+    "actual": {
+      "nombre": "Chiesa di San Simeon Piccolo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle a fianco la Chiesa",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4403001,
+      "longitud": 12.3224148,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q185910",
+      "etiquetas": [
+        "chiesa di San Simeon Piccolo",
+        "iglesia de San Simeon Piccolo",
+        "San Simeone Piccolo"
+      ],
+      "distancia_m": 20.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://venezia.fssp.it/",
+      "origen_web": "Wikidata Q185910 (P856)",
+      "notas_historicas": "La iglesia de los Santos Simeón y Judas (en italiano: Chiesa dei Santi Simeone e Giuda, coloquialmente San Simeon Piccolo, es un edificio religioso situado en el sestiere de Santa Croce, en el Gran Canal de Venecia, Italia, a la derecha del Palazzo Adoldo y frente a la estación de Venecia Santa Lucia.",
+      "fuente": "Wikidata Q185910 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9569,
+    "actual": {
+      "nombre": "Oratorio di Santa Maria dell'Addolorata",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Cannaregio 567",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4447215,
+      "longitud": 12.3211278,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q3890965",
+      "etiquetas": [
+        "Palazzo Surian Bellotto",
+        "Palacio Surian Bellotto"
+      ],
+      "distancia_m": 114.9,
+      "similitud": 0.452,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "El palacio Surian Bellotto es un edificio histórico italiano situado en el sestiere de Cannaregio de Venecia, junto al canal del mismo nombre.",
+      "fuente": "Wikidata Q3890965 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9570,
+    "actual": {
+      "nombre": "Santa Teresa",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta de le Terese",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4331461,
+      "longitud": 12.3162474,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3669279",
+      "etiquetas": [
+        "chiesa delle Terese",
+        "Santa Teresa Church in Venice"
+      ],
+      "distancia_m": 6.3,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa delle Terese o chiesa di Santa Teresa è una chiesa della città di Venezia, situata nel sestiere di Dorsoduro, in prossimità della chiesa di San Nicolò dei Mendicoli, di cui è sussidiaria.",
+      "fuente": "Wikidata Q3669279 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9571,
+    "actual": {
+      "nombre": "Chiesa di San Simeone Profeta",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Santo",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.440692,
+      "longitud": 12.324519,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585385",
+      "etiquetas": [
+        "chiesa di San Simeone profeta",
+        "Chiesa di San Simeone profeta"
+      ],
+      "distancia_m": 0.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Simeone Profeta, vulgo San Simeone Grande o San Simeon Grando, è un edificio religioso della città di Venezia, situato nel sestiere di Santa Croce.",
+      "fuente": "Wikidata Q3585385 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9572,
+    "actual": {
+      "nombre": "Chiesa di San Giovanni Evangelista",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello De La Scuola",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.438149,
+      "longitud": 12.3261031,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585347",
+      "etiquetas": [
+        "chiesa di San Giovanni Evangelista",
+        "San Giovanni Evangelista"
+      ],
+      "distancia_m": 18.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Giovanni Evangelista è un edificio religioso della città di Venezia, situato nel sestiere di San Polo.",
+      "fuente": "Wikidata Q3585347 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9573,
+    "actual": {
+      "nombre": "Chiesa di San Samuele",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Samuele",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4336146,
+      "longitud": 12.3283051,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1895574",
+      "etiquetas": [
+        "chiesa di San Samuele",
+        "Iglesia de San Samuel (Venecia)",
+        "San Samuele"
+      ],
+      "distancia_m": 1.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La Iglesia de San Samuel es un lugar de culto católico de Venecia, en el Italia del norte, ubicada en el campo homónimo del sestiere de San Marco, cerca de Palacio Grassi y Palacio Malpiero.",
+      "fuente": "Wikidata Q1895574 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9574,
+    "actual": {
+      "nombre": "San Nicola da Tolentino",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo dei Tolentini",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.437571,
+      "longitud": 12.3220464,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2219891",
+      "etiquetas": [
+        "chiesa di San Nicola da Tolentino",
+        "Tolentini"
+      ],
+      "distancia_m": 19.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de san Nicolò da Tolentino, normalmente conocida como los Tolentini, es un templo católico en Venecia, norte de Italia, sede de la orden de los teatinos en la ciudad.",
+      "fuente": "Wikidata Q2219891 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9575,
+    "actual": {
+      "nombre": "San Nicolò dei Mendicoli",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta Tron",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4325191,
+      "longitud": 12.3159072,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2483408",
+      "etiquetas": [
+        "chiesa di San Nicolò dei Mendicoli",
+        "San Nicolò dei Mendicoli"
+      ],
+      "distancia_m": 2.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.anzolomendicoli.it",
+      "origen_web": "Wikidata Q2483408 (P856)",
+      "notas_historicas": "La iglesia de San Nicolò dei Mendicoli es una iglesia en el sestiere veneciano de Dorsoduro.",
+      "fuente": "Wikidata Q2483408 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9576,
+    "actual": {
+      "nombre": "San Cassiano",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle del Campaniel",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.4397103,
+      "longitud": 12.3321417,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585323",
+      "etiquetas": [
+        "chiesa di San Cassiano",
+        "Iglesia de San Cassiano",
+        "San Cassiano"
+      ],
+      "distancia_m": 5.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "San Cassiano es una iglesia católica romana del siglo XIV en el sestiere de San Polo de la ciudad italiana de Venecia. Está ubicada en el Campo San Cassiano, sitio del primer teatro de ópera público del mundo, al oeste del Puente de Rialto y está abierta al público de martes a sábado por la mañana.",
+      "fuente": "Wikidata Q3585323 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9577,
+    "actual": {
+      "nombre": "Chiesa del Nome di Gesù",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta Santa Chiara",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4390754,
+      "longitud": 12.3167487,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3580188",
+      "etiquetas": [
+        "chiesa del Nome di Gesù",
+        "Nome di Gesù"
+      ],
+      "distancia_m": 2.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa del Nome di Gesù è un edificio religioso della città di Venezia, situato nel sestiere di Santa Croce, tra il primo tratto del Ponte della Libertà e la chiesa di Sant'Andrea della Zirada.",
+      "fuente": "Wikidata Q3580188 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9578,
+    "actual": {
+      "nombre": "San Giovanni Decollato",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Zan Degolà",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4415896,
+      "longitud": 12.3279017,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1080619",
+      "etiquetas": [
+        "chiesa di San Giovanni Decollato",
+        "San Zan Degola"
+      ],
+      "distancia_m": 2.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Giovanni Battista Decollato, vulgo San Zan Degolà, è un edificio religioso di Venezia, situato nel sestiere di Santa Croce.",
+      "fuente": "Wikidata Q1080619 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9579,
+    "actual": {
+      "nombre": "Chiesa di San Polo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Polo",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.4371564,
+      "longitud": 12.3296503,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1281097",
+      "etiquetas": [
+        "chiesa di San Polo",
+        "iglesia de San Polo",
+        "San Polo"
+      ],
+      "distancia_m": 11.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Polo es un edificio religioso de la ciudad de Venecia (Italia), situado en el sestiere o distrito de San Polo, en el homónimo campo. Pertenece a la diócesis del Patriarcado de Venecia. Está construida en estilo gótico.",
+      "fuente": "Wikidata Q1281097 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9580,
+    "actual": {
+      "nombre": "Chiesa di San Pantalon",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle San Pantalon",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4357225,
+      "longitud": 12.3247439,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1093901",
+      "etiquetas": [
+        "chiesa di San Pantalon",
+        "iglesia de San Pantaleón",
+        "Chiesa di San Pantalon"
+      ],
+      "distancia_m": 8.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.sanpantalon.it",
+      "origen_web": "Wikidata Q1093901 (P856)",
+      "notas_historicas": "La Iglesia de San Pantaleón es un edificio religioso situado en Campo San Pantalon en el sestiere de Dorsoduro, perteneciente al patriarcado de Venecia. La última reconstrucción se inició en 1668, consagrándose en 1745.",
+      "fuente": "Wikidata Q1093901 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9581,
+    "actual": {
+      "nombre": "Chiesa di Santo Stefano",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle dei Frati",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4336573,
+      "longitud": 12.3311232,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q974832",
+      "etiquetas": [
+        "chiesa di Santo Stefano",
+        "Iglesia de San Esteban",
+        "Santo Stefano, Venice"
+      ],
+      "distancia_m": 21.2,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Esteban es un gran edificio religioso de Venecia, en el extremo septentrional de campo Santo Stefano, en el sestiere de San Marco, no lejos del puente de la Academia.",
+      "fuente": "Wikidata Q974832 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9582,
+    "actual": {
+      "nombre": "Chiesa di Sant'Alvise",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo di Sant'Alvise",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4473871,
+      "longitud": 12.3291844,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1400201",
+      "etiquetas": [
+        "chiesa di Sant'Alvise",
+        "Sant'Alvise"
+      ],
+      "distancia_m": 12.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Sant'Alvise è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio, affacciato nel campo omonimo. La chiesa fa parte dell'associazione Chorus Venezia.",
+      "fuente": "Wikidata Q1400201 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9583,
+    "actual": {
+      "nombre": "La Maddalena",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta de la Maddalena",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4429857,
+      "longitud": 12.3311227,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2268642",
+      "etiquetas": [
+        "chiesa della Maddalena",
+        "iglesia de la Magdalena (Venecia)",
+        "La Maddalena"
+      ],
+      "distancia_m": 1.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de Santa María Magdalena (en italiano: chiesa di Santa Maria Maddalena, conocida habitualmente como La Maddalena, es una iglesia de Venecia situada en el sestiere de Cannaregio, que constituye uno de los ejemplos más conocidos de la arquitectura neoclásica veneciana.",
+      "fuente": "Wikidata Q2268642 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9584,
+    "actual": {
+      "nombre": "Chiesa di San Vidal",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Santo Stefano",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4324243,
+      "longitud": 12.3295205,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q769514",
+      "etiquetas": [
+        "chiesa di San Vidal",
+        "Iglesia de San Vidal",
+        "San Vidal, Venice"
+      ],
+      "distancia_m": 10.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.interpretiveneziani.com/",
+      "origen_web": "Wikidata Q769514 (P856)",
+      "notas_historicas": "La iglesia de San Vidal es una iglesia de la ciudad de Venecia, situada en el barrio de San Marco, no lejos del puente de la Academia. Pertenece a la asociación Chorus Venezia.",
+      "fuente": "Wikidata Q769514 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9585,
+    "actual": {
+      "nombre": "Chiesa di Sant'Agnese",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Sant'Agnese",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4297798,
+      "longitud": 12.3281773,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2929832",
+      "etiquetas": [
+        "chiesa di Sant'Agnese",
+        "Sant'Agnese"
+      ],
+      "distancia_m": 2.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Sant'Agnese è un edificio religioso della città di Venezia situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q2929832 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9586,
+    "actual": {
+      "nombre": "Chiesa di San Sebastian",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Sebastian",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4319887,
+      "longitud": 12.3200504,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q588559",
+      "etiquetas": [
+        "chiesa di San Sebastiano",
+        "iglesia de San Sebastián (Venecia)",
+        "San Sebastiano"
+      ],
+      "distancia_m": 4.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Sebastián es un edificio religioso que pertenece a la diócesis del Patriarcado de Venecia; se encuentra en el sestiere de Dorsoduro. La construcción comenzó en 1506, acabándose en 1548; fue consagrada en el año 1562 y pertenece al estilo renacentista.",
+      "fuente": "Wikidata Q588559 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9587,
+    "actual": {
+      "nombre": "San Raffaele Arcangelo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo drio il Cimitero",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4324442,
+      "longitud": 12.3190055,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1255964",
+      "etiquetas": [
+        "chiesa di San Raffaele Arcangelo",
+        "Iglesia del Arcángel Rafael",
+        "Angelo San Raffaele"
+      ],
+      "distancia_m": 6.9,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia del Arcángel Rafael es un edificio italiano destinado al culto cristiano, situado en el sestiere de Dorsoduro de Venecia.",
+      "fuente": "Wikidata Q1255964 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9588,
+    "actual": {
+      "nombre": "Chiesa di San Giobbe",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Giobbe",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4449687,
+      "longitud": 12.320415,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2717507",
+      "etiquetas": [
+        "chiesa di San Giobbe",
+        "iglesia de San Giobbe",
+        "San Giobbe"
+      ],
+      "distancia_m": 9.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.parrocchiasangiobbe.it",
+      "origen_web": "Wikidata Q2717507 (P856)",
+      "notas_historicas": "La iglesia de San Job es una iglesia de culto católico de Venecia, dedicada al santo Job. Se encuentra en el barrio Cannaregio, con vistas al campo y al río del mismo nombre ; es conocida como Sant'Agiopo en Venecia; está ubicada en la margen izquierda del canal de Cannaregio muy cerca del Ponte dei Tre Archi.",
+      "fuente": "Wikidata Q2717507 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9589,
+    "actual": {
+      "nombre": "Chiesa degli Ognissanti",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo de Ognisanti",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4312765,
+      "longitud": 12.323361,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3669447",
+      "etiquetas": [
+        "chiesa di Ognissanti",
+        "Ognissanti Church"
+      ],
+      "distancia_m": 17.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Ognissanti, o chiesa degli Ognissanti, è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q3669447 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9590,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria di Nazareth",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle Priuli dei Cavaletti",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4414771,
+      "longitud": 12.3219457,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q748689",
+      "etiquetas": [
+        "chiesa di Santa Maria di Nazareth",
+        "iglesia de Santa María de Nazareth",
+        "Santa Maria degli Scalzi"
+      ],
+      "distancia_m": 30.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.centroscalzi.it",
+      "origen_web": "Wikidata Q748689 (P856)",
+      "notas_historicas": "La Iglesia de Santa María de Nazareth o Iglesia de los Descalzos es una iglesia de la ciudad de Venecia, de principios del siglo XVIII, obra de Baldassare Longhena, situada en el sestiere del Cannaregio, en las proximidades de la estación de Venecia Santa Lucia.",
+      "fuente": "Wikidata Q748689 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9591,
+    "actual": {
+      "nombre": "San Barnaba",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Barnaba",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4330719,
+      "longitud": 12.3254573,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2356961",
+      "etiquetas": [
+        "chiesa di San Barnaba",
+        "Iglesia de San Barnaba",
+        "San Barnaba, Venice"
+      ],
+      "distancia_m": 16.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Barnaba es una iglesia de la ciudad de Venecia ubicado en el campo del mismo nombre, en el distrito de Dorsoduro, no lejos de Ca' Rezzonico y el Ponte dei Pugni.",
+      "fuente": "Wikidata Q2356961 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9592,
+    "actual": {
+      "nombre": "Chiesa di San Leonardo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Cannaregio 1584",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4433865,
+      "longitud": 12.3269338,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585356",
+      "etiquetas": [
+        "chiesa di San Leonardo",
+        "Iglesia de San Leonardo (Venecia)",
+        "San Leonardo"
+      ],
+      "distancia_m": 18.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Leonardo es un edificio religioso de la ciudad de Venecia situado en el barrio de Cannaregio a lo largo de la Strada Nova.",
+      "fuente": "Wikidata Q3585356 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9593,
+    "actual": {
+      "nombre": "Chiesa di San Giacomo dall'Orio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello del Piovan",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4401218,
+      "longitud": 12.327433,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1150698",
+      "etiquetas": [
+        "chiesa di San Giacomo da l'Orio",
+        "San Giacomo dall’Orio",
+        "San Giacomo dell'Orio"
+      ],
+      "distancia_m": 0.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Giacomo dall'Orio es una iglesia ubicada en el medio de un distrito residencial de Venecia. En la iglesia de San Giacomo dall'Orio se conserva la tumba de uno de los más grandes pintores de la historia del arte italiano Giambattista Pittoni que murió en Venecia el 6 de noviembre de 1767.",
+      "fuente": "Wikidata Q1150698 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9594,
+    "actual": {
+      "nombre": "Chiesa San Marcuola",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello de la Chiesa",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4429189,
+      "longitud": 12.3286677,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1585514",
+      "etiquetas": [
+        "chiesa di San Marcuola",
+        "San Marcuola"
+      ],
+      "distancia_m": 3.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Marcuola o chiesa dei santi Ermagora e Fortunato è un edificio religioso di Venezia situato nel sestiere di Cannaregio e affacciato sul Canal Grande, proprio di fronte al Fondaco dei Turchi.",
+      "fuente": "Wikidata Q1585514 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9595,
+    "actual": {
+      "nombre": "Chiesa dei Santi Geremia e Lucia",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Geremia 334",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4426562,
+      "longitud": 12.3253157,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1040043",
+      "etiquetas": [
+        "chiesa di San Geremia",
+        "iglesia de San Geremia",
+        "San Geremia"
+      ],
+      "distancia_m": 1.3,
+      "similitud": 0.792,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.santuariodilucia.it/",
+      "origen_web": "Wikidata Q1040043 (P856)",
+      "notas_historicas": "San Geremia, también llamada iglesia de los santos Jeremías y Lucía es un templo de culto católico en Venecia, que se encuentra en el sestiere de Cannaregio.",
+      "fuente": "Wikidata Q1040043 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9596,
+    "actual": {
+      "nombre": "Chiesa di San Stae",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Stae",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4413182,
+      "longitud": 12.3306332,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2220127",
+      "etiquetas": [
+        "chiesa di San Stae",
+        "San Stae"
+      ],
+      "distancia_m": 18.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "San Stae es una iglesia en el centro de Venecia, en el sestiere de Santa Croce.",
+      "fuente": "Wikidata Q2220127 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9597,
+    "actual": {
+      "nombre": "Santa Maria dei Carmini",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle de le Pazienze",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4333829,
+      "longitud": 12.3222886,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2780025",
+      "etiquetas": [
+        "chiesa di Santa Maria dei Carmini",
+        "Santa Maria dei Carmini"
+      ],
+      "distancia_m": 13.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Santa Maria dei Carmini, anche chiamata Santa Maria del Carmelo o comunemente \"i Carmini\" è una chiesa di Venezia, ubicata nel sestiere di Dorsoduro e affacciata su campo dei Carmini.",
+      "fuente": "Wikidata Q2780025 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9598,
+    "actual": {
+      "nombre": "San Michele in Isola",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Piazzale Alla Colonna",
+      "sestiere_oficial": "Isola San Michele",
+      "latitud": 45.4490972,
+      "longitud": 12.3470319,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1449262",
+      "etiquetas": [
+        "chiesa di San Michele in Isola",
+        "San Michele in Isola"
+      ],
+      "distancia_m": 45.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Michele in Isola detta anche San Michele di Murano vista la vicinanza all'isola di Murano, è un edificio religioso di Venezia, situato sull'isola di San Michele.",
+      "fuente": "Wikidata Q1449262 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9599,
+    "actual": {
+      "nombre": "Madonna dell'Orto",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Madonna dell'Orto",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4465164,
+      "longitud": 12.3326421,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q861436",
+      "etiquetas": [
+        "chiesa della Madonna dell'Orto",
+        "iglesia de la Madonna dell’Orto",
+        "Madonna dell'Orto"
+      ],
+      "distancia_m": 24.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.madonnadellorto.org/",
+      "origen_web": "Wikidata Q861436 (P856)",
+      "notas_historicas": "La iglesia de la Madonna dell'Orto se encuentra en Venecia, en el sestiere de Cannaregio.",
+      "fuente": "Wikidata Q861436 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9600,
+    "actual": {
+      "nombre": "Chiesa di San Beneto",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Beneto",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.435649,
+      "longitud": 12.3323746,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585318",
+      "etiquetas": [
+        "chiesa di San Beneto",
+        "Iglesia de San Benito (Venecia)",
+        "San Beneto"
+      ],
+      "distancia_m": 5.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La Iglesia de San Benito es un lugar de culto católico ubicado en Venecia, en el norte de Italia. En el dialecto veneciano se la conoce generalmente como Iglesia de San Beneto, de la que también deriva el nombre de la plaza que tiene enfrente, Campo San Beneto.",
+      "fuente": "Wikidata Q3585318 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9601,
+    "actual": {
+      "nombre": "Chiesa di San Maurizio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "San Marco 2603",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4330793,
+      "longitud": 12.3315903,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q251686",
+      "etiquetas": [
+        "chiesa di San Maurizio",
+        "Iglesia de San Mauricio (Venecia)",
+        "San Maurizio"
+      ],
+      "distancia_m": 0.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.museodellamusica.com",
+      "origen_web": "Wikidata Q251686 (P856)",
+      "notas_historicas": "La Iglesia de San Mauricio es una iglesia, actualmente desconsagrada, de estilo neoclásico, ubicada en Venecia, en el sestiere de San Marco, en el campo homónimo. Su interior alberga el Museo de la música, vinculado al barroco veneciano.",
+      "fuente": "Wikidata Q251686 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9602,
+    "actual": {
+      "nombre": "Chiesa dello Spirito Santo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campiello dello Spirito Santo",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.428593,
+      "longitud": 12.3317287,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2931177",
+      "etiquetas": [
+        "chiesa dello Spirito Santo",
+        "Spirito Santo"
+      ],
+      "distancia_m": 2.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa dello Spirito Santo è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q2931177 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9603,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria della Visitazione",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta Zattere ai Gesuati",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4296417,
+      "longitud": 12.3266696,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2223139",
+      "etiquetas": [
+        "chiesa di Santa Maria della Visitazione",
+        "Santa Maria della Visitazione"
+      ],
+      "distancia_m": 9.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.donorione-venezia.it/home-it",
+      "origen_web": "Wikidata Q2223139 (P856)",
+      "notas_historicas": "La chiesa di Santa Maria della Visitazione è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q2223139 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9604,
+    "actual": {
+      "nombre": "Chiesa di San Lorenzo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Castello 5069b",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4372558,
+      "longitud": 12.3455424,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q428317",
+      "etiquetas": [
+        "chiesa di San Lorenzo",
+        "iglesia de San Lorenzo",
+        "San Lorenzo, Venice"
+      ],
+      "distancia_m": 5.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Lorenzo es una iglesia de la ciudad de Venecia, en el distrito de Castello ; formaba parte, junto con la capilla de San Sebastián, del monasterio benedictino femenino del mismo nombre. Hoy domina el campo que lleva el mismo nombre, no lejos de la iglesia de San Zacarías.",
+      "fuente": "Wikidata Q428317 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9605,
+    "actual": {
+      "nombre": "Chiesa di Saint George",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Vio",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4306827,
+      "longitud": 12.3303593,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q2929845",
+      "etiquetas": [
+        "chiesa di Saint George",
+        "St George's Church"
+      ],
+      "distancia_m": 10.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "http://www.stgeorgesvenice.org/",
+      "origen_web": "Wikidata Q2929845 (P856)",
+      "notas_historicas": "La chiesa di Saint George è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q2929845 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9606,
+    "actual": {
+      "nombre": "Chiesa di San Giovanni di Malta",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Corte San Giovanni di Malta",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4364368,
+      "longitud": 12.3463743,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q935076",
+      "etiquetas": [
+        "chiesa di San Giovanni di Malta",
+        "San Giovanni di Malta"
+      ],
+      "distancia_m": 7.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": "https://www.sangiovannidimalta.com/",
+      "origen_web": "Wikidata Q935076 (P856)",
+      "notas_historicas": "La chiesa di San Giovanni di Malta o San Giovanni al Tempio o anche dei Furlani è un edificio religioso della città di Venezia, situato nel sestiere di Castello.",
+      "fuente": "Wikidata Q935076 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9607,
+    "actual": {
+      "nombre": "Chiesa di Sant'Antonin",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Salizada Sant'Antonin",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4355804,
+      "longitud": 12.3465285,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585394",
+      "etiquetas": [
+        "chiesa di Sant'Antonin",
+        "Sant'Antonin"
+      ],
+      "distancia_m": 11.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Sant'Antonino martire, vulgo Sant'Antonin, è un edificio religioso della città di Venezia situato nel sestiere di Castello, lungo la salizada omonima.",
+      "fuente": "Wikidata Q3585394 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9608,
+    "actual": {
+      "nombre": "Chiesa di San Francesco di Paola",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Via Giuseppe Garibaldi",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4326115,
+      "longitud": 12.3541837,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585337",
+      "etiquetas": [
+        "chiesa di San Francesco di Paola",
+        "iglesia de San Francisco de Paula",
+        "San Francesco di Paola"
+      ],
+      "distancia_m": 2.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Francesco di Paola è un edificio religioso di Venezia, situato nel sestiere di Castello. Si affaccia lungo Via Garibaldi.",
+      "fuente": "Wikidata Q3585337 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9609,
+    "actual": {
+      "nombre": "Chiesa di San Gallo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle del Cavalletto",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4345522,
+      "longitud": 12.3368654,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585339",
+      "etiquetas": [
+        "chiesa di San Gallo",
+        "San Gallo"
+      ],
+      "distancia_m": 0.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Gallo è un edificio religioso della città di Venezia, situato nel sestiere di San Marco, non lontano da Piazza San Marco.",
+      "fuente": "Wikidata Q3585339 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9610,
+    "actual": {
+      "nombre": "Chiesa di San Giovanni Nuovo",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle Drio la Chiesa",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4356637,
+      "longitud": 12.3415833,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585345",
+      "etiquetas": [
+        "chiesa di San Giovanni Nuovo",
+        "San Giovanni Nuovo"
+      ],
+      "distancia_m": 8.7,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Giovanni Nuovo è un edificio religioso della città di Venezia, situato nel campo omonimo, nel sestiere di Castello, poco distante da Piazza San Marco.",
+      "fuente": "Wikidata Q3585345 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9611,
+    "actual": {
+      "nombre": "Chiesa di Sant'Eufemia",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta del Rio di Santa Eufemia",
+      "sestiere_oficial": "Giudecca",
+      "latitud": 45.426868,
+      "longitud": 12.3236433,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585398",
+      "etiquetas": [
+        "chiesa di Sant'Eufemia",
+        "Sant'Eufemia"
+      ],
+      "distancia_m": 0.3,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Sant'Eufemia è un edificio religioso della città di Venezia sull'isola della Giudecca.",
+      "fuente": "Wikidata Q3585398 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9612,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria Mater Domini",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle de la Chiesa",
+      "sestiere_oficial": "Santa Croce",
+      "latitud": 45.4400419,
+      "longitud": 12.3303551,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q520477",
+      "etiquetas": [
+        "chiesa di Santa Maria Mater Domini",
+        "Santa Maria Mater Domini"
+      ],
+      "distancia_m": 1.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Santa Maria Mater Domini è un edificio religioso cattolico della città di Venezia, situato nel sestiere di Santa Croce.",
+      "fuente": "Wikidata Q520477 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9613,
+    "actual": {
+      "nombre": "Chiesa di Santa Maria delle Penitenti",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta De Cannaregio",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4467375,
+      "longitud": 12.3192666,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585437",
+      "etiquetas": [
+        "chiesa di Santa Maria delle Penitenti",
+        "iglesia de Santa María de los Penitentes",
+        "Santa Maria delle Penitenti"
+      ],
+      "distancia_m": 33.8,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de Santa María de los Penitentes es un templo de culto católico de Venecia, dedicado a santa María de los Penitentes.",
+      "fuente": "Wikidata Q3585437 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9614,
+    "actual": {
+      "nombre": "Chiesa di Santa Croce degli Armeni",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Rio Terà de le Colonne",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4355228,
+      "longitud": 12.3377471,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585410",
+      "etiquetas": [
+        "chiesa di Santa Croce degli Armeni",
+        "Santa Croce degli Armeni"
+      ],
+      "distancia_m": 9.5,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di Santa Croce degli Armeni è un edificio religioso armeno-cattolico della città di Venezia, situato nel sestiere di San Marco, non lontano da Piazza San Marco.",
+      "fuente": "Wikidata Q3585410 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9615,
+    "actual": {
+      "nombre": "Chiesa delle Eremite",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta de le Eremite",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4318965,
+      "longitud": 12.3245178,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3585917",
+      "etiquetas": [
+        "chiesa delle Eremite",
+        "Le Eremite"
+      ],
+      "distancia_m": 1.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa delle Eremite è un luogo di culto cattolico della città di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q3585917 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9616,
+    "actual": {
+      "nombre": "Chiesa di San Marziale",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Marziale",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.44383,
+      "longitud": 12.3329312,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q690779",
+      "etiquetas": [
+        "chiesa di San Marziale",
+        "San Marziale"
+      ],
+      "distancia_m": 0.1,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Marziale ovvero San Marcilliano è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio.",
+      "fuente": "Wikidata Q690779 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9617,
+    "actual": {
+      "nombre": "Chiesa di Cristo Re alla Celestia",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle del Cimitero",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4380991,
+      "longitud": 12.3493237,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q63387961",
+      "etiquetas": [
+        "Celestia"
+      ],
+      "distancia_m": 113.4,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q63387961"
+    }
+  },
+  {
+    "id": 9618,
+    "actual": {
+      "nombre": "Chiesa di San Giovanni Elemosinario",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Rialto Novo",
+      "sestiere_oficial": "San Polo",
+      "latitud": 45.4386723,
+      "longitud": 12.334562,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q1543347",
+      "etiquetas": [
+        "chiesa di San Giovanni Elemosinario",
+        "San Giovanni Elemosinario"
+      ],
+      "distancia_m": 3.6,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Giovanni Elemosinario si trova a Venezia, nel sestiere di San Polo, nella zona del mercato a Rialto.",
+      "fuente": "Wikidata Q1543347 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9619,
+    "actual": {
+      "nombre": "Ex chiesa di Santa Maria Ausiliatrice (vulgo San Gioacchin)",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle San Gioachin",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4326278,
+      "longitud": 12.3564479,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 9620,
+    "actual": {
+      "nombre": "Chiesa dei santi Rocco e Margherita",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Calle de le Muneghe",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.433818,
+      "longitud": 12.3299235,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q974832",
+      "etiquetas": [
+        "chiesa di Santo Stefano",
+        "Iglesia de San Esteban",
+        "Santo Stefano, Venice"
+      ],
+      "distancia_m": 74.6,
+      "similitud": 0.621,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de San Esteban es un gran edificio religioso de Venecia, en el extremo septentrional de campo Santo Stefano, en el sestiere de San Marco, no lejos del puente de la Academia.",
+      "fuente": "Wikidata Q974832 / Wikipedia es"
+    }
+  },
+  {
+    "id": 9621,
+    "actual": {
+      "nombre": "Oratorio dell'Annunziata",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo Sant'Anzolo",
+      "sestiere_oficial": "San Marco",
+      "latitud": 45.4343024,
+      "longitud": 12.3317989,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q3355126",
+      "etiquetas": [
+        "oratorio di Sant'Angelo degli Zoppi",
+        "Oratorio di Sant'Angelo degli Zoppi"
+      ],
+      "distancia_m": 0.7,
+      "similitud": 0.56,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "San Angelo degli Zoppi is a Gothic-style oratory or prayer hall, located in Campo Sant'Angelo in the Sestiere of San Marco, in Venice, Italy.",
+      "fuente": "Wikidata Q3355126 / Wikipedia en"
+    }
+  },
+  {
+    "id": 9622,
+    "actual": {
+      "nombre": "Oratorio della Madre di Dio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta San Giobbe",
+      "sestiere_oficial": "Cannaregio",
+      "latitud": 45.4450877,
+      "longitud": 12.3211877,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q123374891",
+      "etiquetas": [
+        "oratorio dell'Ospedale di San Giobbe",
+        "Ospedale di San Giobbe"
+      ],
+      "distancia_m": 3.4,
+      "similitud": 0.667,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q123374891"
+    }
+  },
+  {
+    "id": 9623,
+    "actual": {
+      "nombre": "Chiesa di San Giovanni Battista ai Catecumeni",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Rio Terà dei Catecumeni",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4300786,
+      "longitud": 12.3339302,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q21856008",
+      "etiquetas": [
+        "chiesa dei Catecumeni"
+      ],
+      "distancia_m": 13.3,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Giovanni Battista ai Catecumeni comunemente chiamata dei Catecumeni è un edificio religioso di Venezia situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q21856008 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9624,
+    "actual": {
+      "nombre": "Cappella di San Vio",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Campo San Vio 671/A",
+      "sestiere_oficial": "Dorsoduro",
+      "latitud": 45.4305342,
+      "longitud": 12.3300817,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q3672175",
+      "etiquetas": [
+        "chiesa di San Vio",
+        "San Vio"
+      ],
+      "distancia_m": 12.8,
+      "similitud": 0.85,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La chiesa di San Vio era un edificio religioso di Venezia, situato nel sestiere di Dorsoduro.",
+      "fuente": "Wikidata Q3672175 / Wikipedia it"
+    }
+  },
+  {
+    "id": 9625,
+    "actual": {
+      "nombre": "cappella del corpo di San Marco",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Ramo Secondo Sagredo",
+      "sestiere_oficial": "Castello",
+      "latitud": 45.4384319,
+      "longitud": 12.3489733,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q122152502",
+      "etiquetas": [
+        "oratorio di san Marco in Vinea"
+      ],
+      "distancia_m": 61.9,
+      "similitud": 0.542,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q122152502"
+    }
+  },
+  {
+    "id": 9626,
+    "actual": {
+      "nombre": "Oratorio Briati",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Bressagio",
+      "sestiere_oficial": "Murano",
+      "latitud": 45.453326,
+      "longitud": 12.353541,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q70112034",
+      "etiquetas": [
+        "Ospizio Briati and Oratorio"
+      ],
+      "distancia_m": 8.9,
+      "similitud": 0.526,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q70112034"
+    }
+  },
+  {
+    "id": 9627,
+    "actual": {
+      "nombre": "Le Zitelle",
+      "subtipo": null,
+      "categoria": "Place_of_worship",
+      "direccion": "Fondamenta de le Zitelle",
+      "sestiere_oficial": "Giudecca",
+      "latitud": 45.4267164,
+      "longitud": 12.3392309,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q753370",
+      "etiquetas": [
+        "chiesa delle Zitelle",
+        "iglesia de las Zitelle",
+        "Le Zitelle"
+      ],
+      "distancia_m": 10.4,
+      "similitud": 1.0,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "La iglesia de Santa María de la Presentación, llamada comúnmente iglesia de las Zitelle, es una iglesia situada en el extremo oriental de la isla de la Giudecca en Venecia, Italia.",
+      "fuente": "Wikidata Q753370 / Wikipedia es"
+    }
+  },
+  {
+    "id": 11911,
+    "actual": {
+      "nombre": "El gato de Ciòsa",
+      "subtipo": "Artwork",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Piazzetta Vigo",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.223198,
+      "longitud": 12.280581,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q66855768",
+      "etiquetas": [
+        "Ponte di Vigo",
+        "Ponte Vigo",
+        "Vigo bridge"
+      ],
+      "distancia_m": 38.4,
+      "similitud": 0.414,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q66855768"
+    }
+  },
+  {
+    "id": 11915,
+    "actual": {
+      "nombre": "Refugium Peccatorum",
+      "subtipo": "Artwork",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Piazzale Perottolo",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.216507,
+      "longitud": 12.277141,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q66855772",
+      "etiquetas": [
+        "Refugium peccatorum"
+      ],
+      "distancia_m": 0.0,
+      "similitud": 1.0,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q66855772"
+    }
+  },
+  {
+    "id": 11928,
+    "actual": {
+      "nombre": "Putto che si bagna",
+      "subtipo": "Artwork",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Piazzale Perottolo",
+      "sestiere_oficial": "Chioggia",
+      "latitud": 45.216573,
+      "longitud": 12.277337,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "media",
+    "match": {
+      "wikidata_id": "Q2104869",
+      "etiquetas": [
+        "Porta Garibaldi",
+        "Porta di Santa Maria Assunta",
+        "Porta di Santa Maria"
+      ],
+      "distancia_m": 26.3,
+      "similitud": 0.435,
+      "es_patrimonio_p31": true
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": "Porta Garibaldi, è una porta fortificata che segna l'accesso al centro della città rinascimentale di Chioggia a sud del centro storico. La data di costruzione della porta non è certa ma si aggira attorno al 1300, anno caratterizzato da numerose guerre.",
+      "fuente": "Wikidata Q2104869 / Wikipedia it"
+    }
+  },
+  {
+    "id": 11977,
+    "actual": {
+      "nombre": "Insieme",
+      "subtipo": "Artwork",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Largo Divisione Julia",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.49287,
+      "longitud": 12.23963,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 11985,
+    "actual": {
+      "nombre": "Il segno di un sogno",
+      "subtipo": "Artwork",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via Orlanda",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.476634,
+      "longitud": 12.269419,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 11986,
+    "actual": {
+      "nombre": "La grande colonna",
+      "subtipo": "Artwork",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Via San Giuliano",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.476584,
+      "longitud": 12.268797,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "sin match",
+    "match": null,
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": null
+    }
+  },
+  {
+    "id": 12026,
+    "actual": {
+      "nombre": "Torre dell'Orologio",
+      "subtipo": "Clock",
+      "categoria": "Ocio/Turismo",
+      "direccion": "Piazza Erminio Ferretto",
+      "sestiere_oficial": "Mestre",
+      "latitud": 45.494878,
+      "longitud": 12.242741,
+      "enlace_reserva": null,
+      "notas_historicas": null
+    },
+    "confianza": "alta",
+    "match": {
+      "wikidata_id": "Q130360799",
+      "etiquetas": [
+        "torre dell'orologio di Mestre"
+      ],
+      "distancia_m": 44.6,
+      "similitud": 0.85,
+      "es_patrimonio_p31": false
+    },
+    "propuesta": {
+      "enlace_reserva": null,
+      "origen_web": null,
+      "notas_historicas": null,
+      "fuente": "Wikidata Q130360799"
+    }
+  }
+]

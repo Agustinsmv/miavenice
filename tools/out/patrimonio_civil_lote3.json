@@ -1,0 +1,58 @@
+[
+  {
+    "id": 9443,
+    "nombre": "Museo Diocesano",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Diocesi di Chioggia (diocesidichioggia.it)",
+    "notas_historicas": "Museo de arte sacro integrado junto a la catedral y el Palazzo Vescovile de Chioggia. Conserva obras de Paolo Veneziano, Giovanni Bellini y Palma el Viejo, además de una destacada colección medieval de objetos de peregrinación."
+  },
+  {
+    "id": 9444,
+    "nombre": "Pinacoteca",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Diocesi di Chioggia / Chiesa-Pinacoteca SS. Trinità",
+    "notas_historicas": "Sede distaccata del Museo Diocesano en Piazza XX Settembre (Chioggia), alojada en la iglesia del siglo XVI reconstruida por Andrea Tirali en el XVIII. Expone teleri, pinturas y piezas litúrgicas de los siglos XV al XIX."
+  },
+  {
+    "id": 9460,
+    "nombre": "Teatro Arnaldo Momo",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Comune di Venezia / Venezia Unica",
+    "notas_historicas": "Teatro municipal de Mestre inaugurado en 2007 tras la recuperación de la antigua sala GIL y dedicado al actor y director Arnaldo Momo. Acoge programación estable de teatro contemporáneo, familiar y escolar."
+  },
+  {
+    "id": 9466,
+    "nombre": "Teatro Aurora",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Comune di Venezia (comune.venezia.it)",
+    "notas_historicas": "Histórico teatro de Marghera activo desde la década de 1930 y vinculado a la parroquia de Sant'Antonio. Forma parte del circuito cultural municipal ('Le Città in Festa') con espectáculos teatrales y musicales."
+  },
+  {
+    "id": 9470,
+    "nombre": "Teatro del Parco",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Comune di Venezia / Venezia Unica",
+    "notas_historicas": "Espacio escénico municipal situado dentro del Parco Alfredo Albanese (Villa Bissuola) en Mestre, concebido en los años noventa y reabierto como polo cultural juvenil para teatro, música, danza y residencias artísticas."
+  },
+  {
+    "id": 9487,
+    "nombre": "Museo delle attivitā umane tradizionali dell'entroterra veneziano",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Comune di Venezia (comune.venezia.it)",
+    "notas_historicas": "Museo etnográfico ubicado en el restaurado Forte Gazzera (fortificación de 1883-1887 en Mestre). Expone aperos rurales, herramientas de oficio y testimonios de la vida tradicional del interior veneciano."
+  },
+  {
+    "id": 9494,
+    "nombre": "Museo Imbarcazioni Tradizionali",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Forte Marghera / Patrimonio culturale",
+    "notas_historicas": "Espacio museístico instalado en el complejo decimonónico de Forte Marghera (Mestre), dedicado a la salvaguarda y exposición de embarcaciones tradicionales de madera y de la cultura marinera de la laguna."
+  },
+  {
+    "id": 9505,
+    "nombre": "Casa di Ernest Hemingway (Visita)",
+    "categoria_probable": "palacios_arquitectura_civil",
+    "fuente_url_o_catalogo": "Locanda Cipriani / Torcello",
+    "notas_historicas": "Vinculada a la histórica Locanda Cipriani de Torcello (fundada en los años treinta por Giuseppe Cipriani), donde Ernest Hemingway se alojó en otoño de 1948 mientras escribía parte de 'Al otro lado del río y entre los árboles'."
+  }
+]

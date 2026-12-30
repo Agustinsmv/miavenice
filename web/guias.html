@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiaVenice — Guías Oficiales</title>
+  <meta name="description" content="Directorio oficial de guías turísticos habilitados en Venecia (Albo Regionale).">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="./css/mobile.css" media="(max-width: 768px)">
+</head>
+<body data-page="guias">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">MV</span>
+        <div>
+          <h1 class="brand-title">MiaVenice</h1>
+          <p class="brand-subtitle" data-i18n="guides.subtitle">Directorio oficial de guías turísticos (Albo Regionale)</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="header-link" href="index.html" data-i18n="nav.map">Mapa</a>
+        <a class="header-link" href="vaporetto.html" data-i18n="nav.vaporetto">Vaporetto</a>
+        <a class="header-link" href="mareas.html" data-i18n="nav.mareas">Mareas</a>
+        <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a class="header-link" href="alojamientos.html" data-i18n="nav.lodgingShort">Alojamientos</a>
+        <nav class="lang-switcher" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="guias-page">
+    <section class="guias-toolbar" aria-label="Filtros del directorio">
+      <div class="guias-header-row">
+        <h2 class="guias-title" data-i18n="guides.title">Guías oficiales de Venecia</h2>
+        <span id="guias-count" class="results-count">0</span>
+      </div>
+
+      <div class="guias-search-wrap">
+        <span class="street-search-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="guias-search-input"
+          class="street-search-input"
+          autocomplete="off"
+          placeholder="Buscar por nombre o código BURV..."
+          data-i18n-placeholder="guides.searchPlaceholder"
+        >
+      </div>
+
+      <div id="guias-lang-filter" class="layer-filter" role="group" aria-label="Filtrar por idioma"></div>
+    </section>
+
+    <section id="guias-grid" class="guias-grid" aria-live="polite"></section>
+  </main>
+
+  <script type="module" src="js/guias.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+name: Update ACTV GTFS Schedules
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-gtfs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install requests
+      - name: Download & rebuild GTFS horarios
+        run: python tools/update_gtfs.py
+      - name: Commit changes if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add vaporeto web/data/vaporetto_horarios.json
+          git diff --cached --quiet || (git commit -m "chore: update ACTV GTFS schedules" && git push)

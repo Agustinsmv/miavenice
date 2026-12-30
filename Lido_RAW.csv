@@ -1,0 +1,51 @@
+Nombre,Categoría,Isla,Sestiere,Cota_Inundacion_cm,Lineas_Vaporetto,Latitud,Longitud,Dirección,Fuente,Subtipo,Enlace_Reserva,Sestiere_Oficial,WhatsApp,Redes_Sociales,Verificado
+Lido Santa Maria Elisabetta (SME),Trasporti,Lido,Lido,145,"1, 5.1, 5.2, 6, 14, 10, N",45.41688,12.36888,Piazzale Santa Maria Elisabetta,ACTV,Fermata Vaporetto,N/A,Lido,N/A,N/A,NO
+Hotel Excelsior Venice,Ospitalità,Lido,Lido,155,"Bus V, Navetta",45.40522,12.36712,Lungomare Guglielmo Marconi 41,Official,Hotel Storico,https://hotelexcelsiorvenezia.com,Lido,+390415260201,@excelsiorvenice,SI
+Hotel Des Bains (Historico),Ospitalità,Lido,Lido,152,Bus V,45.40888,12.37022,Lungomare Marconi 17,Heritage,Hotel Storico,N/A,Lido,N/A,N/A,SI
+Palazzo del Cinema,Cultura,Lido,Lido,158,Bus V,45.40455,12.36622,Lungomare Marconi 30,La Biennale,Sede Festival Cinema,https://labiennale.org,Lido,N/A,@labiennale,SI
+Palazzo del Casinò,Cultura,Lido,Lido,160,Bus V,45.40488,12.36588,Lungomare Marconi 28,La Biennale,Sede Festival Cinema,N/A,Lido,N/A,N/A,SI
+Hotel Ausonia Hungaria,Ospitalità,Lido,Lido,148,Bus A,45.41622,12.37111,Gran Viale Santa Maria Elisabetta 28,Official,Hotel Liberty,https://ausoniahungaria.com,Lido,+390412420060,@ausoniahungaria,SI
+Blue Moon Beach,Spiaggia,Lido,Lido,142,Bus A,45.41611,12.37455,Piazzale Bucintoro 1,Comune,Spiaggia Pubblica,N/A,Lido,N/A,@bluemoonlido,NO
+Grande Albergo Ausonia & Hungaria,Ospitalità,Lido,Lido,148,Bus A,45.41633,12.37144,Gran Viale SME 28,Turismo,Hotel Libery,https://ausoniahungaria.com,Lido,N/A,N/A,SI
+Hotel Quattro Fontane,Ospitalità,Lido,Lido,154,Bus V,45.40611,12.36444,Via Quattro Fontane 16,Official,Hotel Storico,https://quattrofontane.com,Lido,+390415260227,@hotelquattrofontane,SI
+Sala Darsena,Cultura,Lido,Lido,157,Bus V,45.40388,12.36511,Lungomare Marconi,La Biennale,Cinema,N/A,Lido,N/A,N/A,SI
+Spiaggia dell'Hotel Excelsior,Spiaggia,Lido,Lido,150,Privato,45.40455,12.36788,Lungomare Marconi,Direct,Spiaggia Privata,N/A,Lido,N/A,N/A,SI
+Hotel Villa Mabapa,Ospitalità,Lido,Lido,144,Bus A,45.42411,12.37211,Riviera San Nicolò 16,Official,Hotel Storico,https://villamabapa.com,Lido,+390415260590,@villamabapa,SI
+San Nicolò al Lido,Religione,Lido,Lido,155,Bus A,45.42888,12.37555,Riviera San Nicolò,Diocesi,Abbazia,N/A,Lido,N/A,N/A,NO
+Aeroporto Nicelli,Trasporti,Lido,Lido,160,Bus A,45.42911,12.38555,Via Morandi 9,Aviation,Aeroporto Storico,https://aeroportonicelli.com,Lido,+390415260851,@aeroportonicelli,SI
+Cimitero Ebraico Storico,Cultura,Lido,Lido,152,Bus A,45.42611,12.38111,Via Cipro,Comune,Cimitero Monumentale,N/A,Lido,N/A,N/A,NO
+Centro Storico di Malamocco,Cultura,Lido,Lido,141,Bus 11,45.37222,12.33611,Piazza Maggiore Malamocco,Heritage,Centro Storico,N/A,Lido,N/A,N/A,NO
+Spiaggia degli Alberoni,Spiaggia,Lido,Lido,140,Bus A,45.34555,12.31611,Via dei Bagni Alberoni,WWF,Oasi Naturale,N/A,Lido,N/A,N/A,NO
+Golf Club Venezia,Sport,Lido,Lido,145,Bus A,45.34211,12.31111,Strada Vecchia Comunale 1,Official,Circolo Golf,https://golfclubvenezia.it,Lido,+39041731333,N/A,SI
+Hotel Biasutti,Ospitalità,Lido,Lido,146,Bus A,45.41411,12.37211,Via Dandolo 29,Official,Hotel,https://biasuttihotels.com,Lido,+390415260120,@biasuttihotels,SI
+Villa Laguna,Ospitalità,Lido,Lido,143,Bus SME,45.41722,12.36811,Via Sandro Gallo 6,Booking,Hotel,https://hotelvillalaguna.it,Lido,N/A,@villalaguna,SI
+Spiaggia Libera San Nicolò,Spiaggia,Lido,Lido,148,Bus A,45.42955,12.37888,Lungomare San Nicolò,Comune,Spiaggia Pubblica,N/A,Lido,N/A,N/A,NO
+Hotel Riviera,Ospitalità,Lido,Lido,144,Bus SME,45.41611,12.36944,Gran Viale SME 5,Official,Hotel,https://rivieravenice.it,Lido,+390415260074,N/A,SI
+Piazzale Santa Maria Elisabetta,Trasporti,Lido,Lido,145,Vaporetto,45.41688,12.36888,SME,Direct,Terminal Bus/Vaporetto,N/A,Lido,N/A,N/A,NO
+Lido Casinò (Fermata),Trasporti,Lido,Lido,156,Bus V,45.40422,12.36555,Lungomare Marconi,ACTV,Fermata Bus/Vaporetto,N/A,Lido,N/A,N/A,NO
+Hotel Helvetia,Ospitalità,Lido,Lido,147,Bus A,45.41588,12.37155,Gran Viale SME 4,Official,Hotel,https://helvetiavenezia.com,Lido,N/A,N/A,SI
+Ristorante Favorita,Ristorazione,Lido,Lido,152,Bus V,45.40822,12.36533,Via Francesco Duodo 33,Local,Ristorante Storico,https://ristorantefavorita.com,Lido,+390415261626,N/A,SI
+Hotel Atlanta Augustus,Ospitalità,Lido,Lido,149,Bus V,45.41311,12.37055,Via Lepanto 15,Direct,Hotel Liberty,https://hotelatlanta.com,Lido,N/A,@atlantaaugustus,SI
+Spiaggia Des Bains,Spiaggia,Lido,Lido,150,Bus V,45.40811,12.37111,Lungomare Marconi,Direct,Spiaggia Attrezzata,N/A,Lido,N/A,N/A,NO
+Hotel Petit Palais,Ospitalità,Lido,Lido,156,Bus V,45.40222,12.36388,Lungomare Marconi 54,Official,Hotel Moderno,https://petitpalaisvenezia.com,Lido,N/A,@petitpalaislido,SI
+Bagni l'Oasi,Spiaggia,Lido,Lido,140,Bus A,45.34211,12.31511,Località Alberoni,Direct,Spiaggia Attrezzata,N/A,Lido,N/A,N/A,SI
+Palazzo del Cinema (Sala Grande),Cultura,Lido,Lido,158,Bus V,45.40455,12.36622,Lungomare Marconi,Official,Teatro Cinema,N/A,Lido,N/A,N/A,SI
+Hotel Villa Pannonia,Ospitalità,Lido,Lido,146,Bus A,45.41522,12.37244,Via Doge Michiel 10,Official,Hotel Moderno,https://hotelvillapannonia.it,Lido,N/A,@villapannonia,SI
+Spiaggia Libera Malamocco,Spiaggia,Lido,Lido,141,Bus 11,45.37111,12.33888,Lungomare di Malamocco,Comune,Spiaggia Pubblica,N/A,Lido,N/A,N/A,NO
+Hotel Le Boulevard,Ospitalità,Lido,Lido,146,Bus SME,45.41622,12.37011,Gran Viale SME 11,Official,Hotel,https://leboulevard.it,Lido,+390415261990,N/A,SI
+Circolo Hangar,Sport,Lido,Lido,160,Bus A,45.42811,12.38611,Aeroporto Nicelli,Direct,Circolo Privato,N/A,Lido,N/A,N/A,NO
+Ristorante Da Cri,Ristorazione,Lido,Lido,144,Bus SME,45.41688,12.36911,Via Sandro Gallo,Local,Ristorante,N/A,Lido,N/A,N/A,NO
+Hotel Venezia 2000,Ospitalità,Lido,Lido,151,Bus A,45.42155,12.37611,Lungomare Marconi 2,Official,Hotel,https://venezia2000.it,Lido,+390415260062,N/A,SI
+Bagni Miramare,Spiaggia,Lido,Lido,149,Bus V,45.40722,12.36911,Lungomare Marconi,Direct,Spiaggia Attrezzata,N/A,Lido,N/A,N/A,SI
+Hotel Panorama,Ospitalità,Lido,Lido,143,Bus SME,45.41677,12.36888,Piazzle SME 1,Official,Hotel,https://hpanorama.it,Lido,N/A,@hotelpanoramalido,SI
+Villa Albertini,Ospitalità,Lido,Lido,153,Bus V,45.37511,12.33811,Via Malamocco 80,Official,Hotel Storico,https://villaalbertini.it,Lido,N/A,N/A,SI
+Spiaggia Venezia 2000,Spiaggia,Lido,Lido,150,Bus A,45.42111,12.37711,Lungomare Marconi,Direct,Spiaggia Attrezzata,N/A,Lido,N/A,N/A,NO
+Relais Alberti,Ospitalità,Lido,Lido,142,Bus 11,45.37188,12.33555,Campo della Chiesa Malamocco,Official,Dimora Epoca,https://relaisalberti.com,Lido,+39041731357,@relaisalberti,SI
+Chiosco Blue Moon,Ristorazione,Lido,Lido,142,Bus A,45.41633,12.37422,Spiaggia Blue Moon,Local,Bar Spiaggia,N/A,Lido,N/A,N/A,NO
+Piscina Excelsior,Sport,Lido,Lido,155,Privato,45.40488,12.36711,Hotel Excelsior,Official,Piscina Hotel,N/A,Lido,N/A,N/A,SI
+Trattoria da Francesco,Ristorazione,Lido,Lido,144,Bus SME,45.41511,12.36911,Via Sandro Gallo 15,Local,Trattoria,N/A,Lido,N/A,N/A,SI
+Hotel Kristallo,Ospitalità,Lido,Lido,148,Bus A,45.41611,12.37288,Gran Viale SME 31,Official,Hotel,https://hotelkristallo.it,Lido,N/A,N/A,SI
+Bagni Aurora,Spiaggia,Lido,Lido,147,Bus V,45.40911,12.37055,Lungomare Marconi,Direct,Spiaggia Attrezzata,N/A,Lido,N/A,N/A,NO
+Pizzeria L'Essentiale,Ristorazione,Lido,Lido,145,Bus SME,45.41655,12.37011,Gran Viale SME,Local,Pizzeria,N/A,Lido,N/A,N/A,NO
+Villa Vittoria,Ospitalità,Lido,Lido,146,Bus A,45.41488,12.37188,Via Dandolo,Official,Hotel,https://villavittoria.it,Lido,N/A,N/A,SI
+Faro di San Nicolò,Turismo,Lido,Lido,155,N/A,45.43111,12.38888,Punta San Nicolò,Local,Faro Histórico,N/A,Lido,N/A,N/A,NO

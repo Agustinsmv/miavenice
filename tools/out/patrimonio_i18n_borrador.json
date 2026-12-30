@@ -1,0 +1,1634 @@
+[
+  {
+    "id": 9440,
+    "nombre": "Museo Torre dell'Orologio",
+    "idioma_origen": "es",
+    "notas_historicas": "Torre medieval románica junto a la iglesia de Sant'Andrea en Chioggia (siglos XI-XII), cuyo reloj astronómico de 1386 está considerado el más antiguo del mundo aún en funcionamiento. Hoy alberga un museo vertical sobre la historia de la ciudad y la mecánica del reloj.",
+    "notas_historicas_it": "Torre romanica medievale accanto alla chiesa di Sant'Andrea a Chioggia (XI-XII secolo), il cui orologio astronomico del 1386 è considerato il più antico al mondo ancora funzionante. Oggi ospita un museo verticale sulla storia della città e sulla meccanica degli orologi.",
+    "notas_historicas_en": "Medieval Romanesque tower next to the church of Sant'Andrea in Chioggia (11th-12th centuries), whose astronomical clock from 1386 is considered the oldest in the world still in operation. Today it houses a vertical museum about the history of the city and clock mechanics."
+  },
+  {
+    "id": 9441,
+    "nombre": "Museo di zoologia marina \"Giuseppe Olivi\"",
+    "idioma_origen": "it",
+    "notas_historicas": "El Museo de Zoología del Adriático \"Giuseppe Olivi\" es un museo universitario abierto al público, ubicado en las salas del segundo y tercer piso del Palazzo Grassi, la residencia del siglo XVIII de la familia Grassi en Chioggia, en provincia de Venecia.",
+    "notas_historicas_it": "Il Museo di zoologia adriatica \"Giuseppe Olivi\" è un museo universitario aperto al pubblico, ospitato nelle sale del secondo e terzo piano di Palazzo Grassi, residenza settecentesca della famiglia Grassi a Chioggia, in provincia di Venezia.",
+    "notas_historicas_en": "The \"Giuseppe Olivi\" Adriatic Zoology Museum is a university museum open to the public, housed in the rooms on the second and third floors of Palazzo Grassi, the eighteenth-century residence of the Grassi family in Chioggia, in the province of Venice."
+  },
+  {
+    "id": 9443,
+    "nombre": "Museo Diocesano",
+    "idioma_origen": "es",
+    "notas_historicas": "Museo de arte sacro integrado junto a la catedral y el Palazzo Vescovile de Chioggia. Conserva obras de Paolo Veneziano, Giovanni Bellini y Palma el Viejo, además de una destacada colección medieval de objetos de peregrinación.",
+    "notas_historicas_it": "Museo d'arte sacra integrato accanto alla cattedrale e al Palazzo Vescovile di Chioggia. Conserva opere di Paolo Veneziano, Giovanni Bellini e Palma il Vecchio, oltre a una straordinaria collezione medievale di oggetti di pellegrinaggio.",
+    "notas_historicas_en": "Museum of sacred art integrated next to the cathedral and Palazzo Vescovile of Chioggia. It preserves works by Paolo Veneziano, Giovanni Bellini and Palma the Elder, as well as an outstanding medieval collection of pilgrimage objects."
+  },
+  {
+    "id": 9444,
+    "nombre": "Pinacoteca",
+    "idioma_origen": "es",
+    "notas_historicas": "Sede distaccata del Museo Diocesano en Piazza XX Settembre (Chioggia), alojada en la iglesia del siglo XVI reconstruida por Andrea Tirali en el XVIII. Expone teleri, pinturas y piezas litúrgicas de los siglos XV al XIX.",
+    "notas_historicas_it": "Sede distante del Museo Diocesano in piazza XX Settembre (Chioggia), ospitato nella chiesa cinquecentesca ricostruita da Andrea Tirali nel XVIII secolo. Espone teleri, dipinti e pezzi liturgici dal XV al XIX secolo.",
+    "notas_historicas_en": "Distant headquarters of the Diocesan Museum in Piazza XX Settembre (Chioggia), housed in the 16th century church rebuilt by Andrea Tirali in the 18th century. It exhibits teleri, paintings and liturgical pieces from the 15th to 19th centuries."
+  },
+  {
+    "id": 9447,
+    "nombre": "Chiesa San Martino Vescovo",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Martino Vescovo de Sottomarina, aldea de Chioggia, es un lugar de culto formado por dos edificios, uno del siglo XVIII y el otro inaugurado a principios del siglo XX. Dentro de la diócesis de Chioggia, esta es la iglesia madre del vicariato de Sottomarina.",
+    "notas_historicas_it": "La chiesa di San Martino Vescovo di Sottomarina, frazione di Chioggia è un luogo di culto formato da due edifici, uno settecentesco l'altro inaugurato ad inizio Novecento. Nell'ambito della diocesi di Chioggia, questa è la chiesa madre del vicariato di Sottomarina.",
+    "notas_historicas_en": "The church of San Martino Vescovo of Sottomarina, a hamlet of Chioggia, is a place of worship made up of two buildings, one from the eighteenth century and the other inaugurated at the beginning of the twentieth century. Within the diocese of Chioggia, this is the mother church of the vicariate of Sottomarina."
+  },
+  {
+    "id": 9448,
+    "nombre": "Santa Caterina",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Caterina es un edificio religioso en Chioggia. A diferencia de las otras iglesias del centro, que dan a la plaza principal, se inserta en el tejido urbano de la ciudad. Estuvo poblada por monjas cistercienses durante cuatro siglos y medio, luego por monjas canosianas.",
+    "notas_historicas_it": "La chiesa di Santa Caterina è un edificio religioso di Chioggia. A differenza delle altre chiese del centro, affacciate sulla piazza principale, è inserita all'interno del tessuto urbano cittadino. Fu popolata dalle monache Cistercensi per quattro secoli e mezzo, poi dalle suore Canossiane.",
+    "notas_historicas_en": "The church of Santa Caterina is a religious building in Chioggia. Unlike the other churches in the centre, which overlook the main square, it is inserted within the urban fabric of the city. It was populated by Cistercian nuns for four and a half centuries, then by the Canossian nuns."
+  },
+  {
+    "id": 9449,
+    "nombre": "Chiesa Santo Spirito",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia moderna de ladrillo visto en Sottomarina (Chioggia), construida entre 1956 y 1958 durante la expansión de Borgo Nuovo y erigida en parroquia en 1965. Alberga en su interior una gran tela de la Pentecostés de Federico Bellomi.",
+    "notas_historicas_it": "Moderna chiesa in mattoni a vista a Sottomarina (Chioggia), costruita tra il 1956 e il 1958 durante l'ampliamento di Borgo Nuovo ed eretta a parrocchia nel 1965. Ospita un grande dipinto della Pentecoste di Federico Bellomi.",
+    "notas_historicas_en": "Modern exposed brick church in Sottomarina (Chioggia), built between 1956 and 1958 during the expansion of Borgo Nuovo and erected as a parish in 1965. It houses a large painting of the Pentecost by Federico Bellomi."
+  },
+  {
+    "id": 9450,
+    "nombre": "Tempio di San Martino",
+    "idioma_origen": "it",
+    "notas_historicas": "El Templo de San Martino es un edificio religioso que cierra el Campo del Duomo de Chioggia por el lado norte.",
+    "notas_historicas_it": "Il Tempio di San Martino è un edificio religioso che chiude sul lato nord il Campo del Duomo di Chioggia.",
+    "notas_historicas_en": "The Temple of San Martino is a religious building that closes the Campo del Duomo of Chioggia on the north side."
+  },
+  {
+    "id": 9451,
+    "nombre": "Museo Civico della Laguna Sud",
+    "idioma_origen": "it",
+    "notas_historicas": "El Museo Cívico de la Laguna Sur - también llamado Museo de San Francisco Extramuros, para distinguirlo de la iglesia de San Francisco situada dentro de los límites de la ciudad - es un museo arqueológico y etnográfico en Chioggia y uno de los principales de la zona de la laguna de Venecia.",
+    "notas_historicas_it": "Il Museo civico della Laguna Sud - detto anche Museo di San Francesco fuori le Mura, per distinguerlo dalla chiesa di San Francesco situata all'interno dei confini cittadini - è un museo archeologico ed etnografico di Chioggia ed uno dei principali dell'area della laguna di Venezia.",
+    "notas_historicas_en": "The Civic Museum of the Southern Lagoon - also called the Museum of San Francesco Outside the Walls, to distinguish it from the church of San Francesco located within the city limits - is an archaeological and ethnographic museum in Chioggia and one of the main ones in the Venice lagoon area."
+  },
+  {
+    "id": 9453,
+    "nombre": "Chiesa di Santa Croce",
+    "idioma_origen": "es",
+    "notas_historicas": "Templo del centro histórico de Chioggia de origen trecentista y reconstruido en 1481 como sede de la Confraternita dei Bianchi, reconocible por la cruz blanca de mármol en su fachada. Suprimida en época napoleónica, hoy alberga dependencias de la Capitaneria di Porto.",
+    "notas_historicas_it": "Tempio nel centro storico di Chioggia di origine trecentesca e ricostruito nel 1481 come sede della Confraternita dei Bianchi, riconoscibile dalla croce in marmo bianco sulla facciata. Soppresso in epoca napoleonica, oggi ospita uffici del Capitanato di Porto.",
+    "notas_historicas_en": "Temple in the historic center of Chioggia of Trecento origin and rebuilt in 1481 as the headquarters of the Confraternita dei Bianchi, recognizable by the white marble cross on its façade. Suppressed during the Napoleonic era, today it houses offices of the Captaincy of Porto."
+  },
+  {
+    "id": 9454,
+    "nombre": "Chiesa Della Santissima Trinità",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de la Santissima Trinità y el oratorio de los Rossi son un único edificio religioso en la ciudad de Chioggia, en la ciudad metropolitana de Venecia. El edificio conserva en su interior una amplia serie de pinturas, empezando por las del techo o de finales del siglo XVI-principios del XVII.",
+    "notas_historicas_it": "La chiesa della Santissima Trinità e l'oratorio dei Rossi sono un unico edificio religioso della città di Chioggia, nella città metropolitana di Venezia. L'edificio conserva al suo interno una vasta a serie di tele, a partire da quelle del soffitto o di fine Cinquecento-inizio Seicento.",
+    "notas_historicas_en": "The church of the Santissima Trinità and the oratory of the Rossi are a single religious building in the city of Chioggia, in the metropolitan city of Venice. The building preserves inside a vast series of paintings, starting from those on the ceiling or from the late sixteenth-early seventeenth century."
+  },
+  {
+    "id": 9455,
+    "nombre": "Chiesa di San Francesco",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Francisco en Chioggia es un edificio religioso que domina la plaza principal de la ciudad.",
+    "notas_historicas_it": "La chiesa di San Francesco a Chioggia è un edificio religioso prospiciente la piazza principale della città.",
+    "notas_historicas_en": "The church of San Francesco in Chioggia is a religious building overlooking the main square of the city."
+  },
+  {
+    "id": 9456,
+    "nombre": "Chiesa di Sant'Andrea",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Andrea Apostolo es el edificio religioso más antiguo de la ciudad de Chioggia y tiene como campanario una torre de vigilancia medieval que data aproximadamente de mediados del siglo X, que alberga el reloj de torre en funcionamiento más antiguo del mundo.",
+    "notas_historicas_it": "La chiesa di San Andrea Apostolo è l'edificio religioso più antico della città di Chioggia e ha come campanile una medievale torre d'avvistamento databile all'incirca a metà del X secolo, che conserva l'orologio da torre funzionante più antico del mondo.",
+    "notas_historicas_en": "The church of San Andrea Apostolo is the oldest religious building in the city of Chioggia and has as its bell tower a medieval watchtower dating back to approximately the mid-10th century, which houses the oldest functioning tower clock in the world."
+  },
+  {
+    "id": 9457,
+    "nombre": "Chiesa dei Santi Pietro e Paolo",
+    "idioma_origen": "it",
+    "notas_historicas": "La Iglesia de los Santos Apóstoles Pedro y Pablo, llamada San Pieretto por la población local de Chioggia debido a su pequeño tamaño, cierra el Campo del Duomo por el lado este.",
+    "notas_historicas_it": "La Chiesa dei Santi Apostoli Pietro e Paolo chiamata dalla popolazione locale di Chioggia San Pieretto per le sue ridotte dimensioni, chiude sul lato est il Campo del Duomo.",
+    "notas_historicas_en": "The Church of the Holy Apostles Peter and Paul, called San Pieretto by the local population of Chioggia due to its small size, closes the Campo del Duomo on the east side."
+  },
+  {
+    "id": 9458,
+    "nombre": "Cattedrale di Santa Maria Assunta",
+    "idioma_origen": "it",
+    "notas_historicas": "La catedral de Santa Maria Assunta es el principal lugar de culto de Chioggia, la iglesia madre de la diócesis del mismo nombre. Es un monumento nacional italiano.",
+    "notas_historicas_it": "La cattedrale di Santa Maria Assunta è il principale luogo di culto di Chioggia, chiesa madre della diocesi omonima. È monumento nazionale italiano.",
+    "notas_historicas_en": "The cathedral of Santa Maria Assunta is the main place of worship in Chioggia, the mother church of the diocese of the same name. It is an Italian national monument."
+  },
+  {
+    "id": 9459,
+    "nombre": "Madonna della Salute",
+    "idioma_origen": "es",
+    "notas_historicas": "Parroquia de la localidad de Catene (Marghera) instituida en 1953 por el cardenal Angelo Roncalli. El templo actual fue construido entre 1963 y 1966 según proyecto del ingeniero C. Sacchi y consagrado en 1980.",
+    "notas_historicas_it": "Parrocchia del comune di Catene (Marghera) eretta nel 1953 dal cardinale Angelo Roncalli. L'attuale tempio fu costruito tra il 1963 e il 1966 su progetto dell'ingegnere C. Sacchi e consacrato nel 1980.",
+    "notas_historicas_en": "Parish of the town of Catene (Marghera) established in 1953 by Cardinal Angelo Roncalli. The current temple was built between 1963 and 1966 according to a project by engineer C. Sacchi and consecrated in 1980."
+  },
+  {
+    "id": 9460,
+    "nombre": "Teatro Arnaldo Momo",
+    "idioma_origen": "es",
+    "notas_historicas": "Teatro municipal de Mestre inaugurado en 2007 tras la recuperación de la antigua sala GIL y dedicado al actor y director Arnaldo Momo. Acoge programación estable de teatro contemporáneo, familiar y escolar.",
+    "notas_historicas_it": "Teatro comunale di Mestre inaugurato nel 2007 dopo il recupero della vecchia sala GIL e dedicato all'attore e regista Arnaldo Momo. Ospita una programmazione stabile di teatro contemporaneo, familiare e scolastico.",
+    "notas_historicas_en": "Mestre municipal theater inaugurated in 2007 after the recovery of the old GIL hall and dedicated to the actor and director Arnaldo Momo. It hosts stable programming of contemporary, family and school theater."
+  },
+  {
+    "id": 9462,
+    "nombre": "M9 Museo 900",
+    "idioma_origen": "it",
+    "notas_historicas": "El Museo M9, o Museo Multimedia del siglo XX, es un museo etnográfico y de historia contemporánea situado en Mestre, en el municipio de Venecia.",
+    "notas_historicas_it": "Il Museo M9, o Museo multimediale del '900, è un museo etnografico e di storia contemporanea situato a Mestre, nel comune di Venezia.",
+    "notas_historicas_en": "The M9 Museum, or Multimedia Museum of the 20th century, is an ethnographic and contemporary history museum located in Mestre, in the municipality of Venice."
+  },
+  {
+    "id": 9466,
+    "nombre": "Teatro Aurora",
+    "idioma_origen": "es",
+    "notas_historicas": "Histórico teatro de Marghera activo desde la década de 1930 y vinculado a la parroquia de Sant'Antonio. Forma parte del circuito cultural municipal ('Le Città in Festa') con espectáculos teatrales y musicales.",
+    "notas_historicas_it": "Storico teatro di Marghera attivo dagli anni '30 e legato alla parrocchia di Sant'Antonio. Fa parte del circuito culturale comunale (“Le Città in Festa”) con spettacoli teatrali e musicali.",
+    "notas_historicas_en": "Historic Marghera theater active since the 1930s and linked to the parish of Sant'Antonio. It is part of the municipal cultural circuit ('Le Città in Festa') with theatrical and musical shows."
+  },
+  {
+    "id": 9470,
+    "nombre": "Teatro del Parco",
+    "idioma_origen": "es",
+    "notas_historicas": "Espacio escénico municipal situado dentro del Parco Alfredo Albanese (Villa Bissuola) en Mestre, concebido en los años noventa y reabierto como polo cultural juvenil para teatro, música, danza y residencias artísticas.",
+    "notas_historicas_it": "Spazio scenico comunale situato all'interno del Parco Alfredo Albanese (Villa Bissuola) a Mestre, concepito negli anni Novanta e riaperto come centro culturale giovanile per teatro, musica, danza e residenze artistiche.",
+    "notas_historicas_en": "Municipal stage space located within the Parco Alfredo Albanese (Villa Bissuola) in Mestre, conceived in the nineties and reopened as a youth cultural center for theatre, music, dance and artistic residencies."
+  },
+  {
+    "id": 9471,
+    "nombre": "Santa Maria Immacolata di Lourdes",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia parroquial de estilo neorrománico en ladrillo visto en Mestre, edificada entre 1948 y 1952 según diseño de Renato Renosto y consagrada en 1952 en sustitución del templo de 1925 destruido en la Segunda Guerra Mundial.",
+    "notas_historicas_it": "Chiesa parrocchiale in stile neoromanico in mattoni a vista a Mestre, costruita tra il 1948 e il 1952 su progetto di Renato Renosto e consacrata nel 1952 in sostituzione del tempio del 1925 distrutto durante la seconda guerra mondiale.",
+    "notas_historicas_en": "Neo-Romanesque style parish church in exposed brick in Mestre, built between 1948 and 1952 according to a design by Renato Renosto and consecrated in 1952 to replace the 1925 temple destroyed in the Second World War."
+  },
+  {
+    "id": 9474,
+    "nombre": "Chiesa di Santa Rita da Cascia",
+    "idioma_origen": "es",
+    "notas_historicas": "Parroquia de Mestre erigida en 1957 tras segregarse de San Lorenzo. El templo, proyectado por el arquitecto Marino Meo e iniciado ese mismo año, presenta nave única con techo artesonado.",
+    "notas_historicas_it": "Parrocchia di Mestre eretta nel 1957 dopo la separazione da San Lorenzo. Il tempio, progettato dall'architetto Marino Meo e iniziato nello stesso anno, è ad unica navata con soffitto a cassettoni.",
+    "notas_historicas_en": "Parish of Mestre erected in 1957 after separating from San Lorenzo. The temple, designed by architect Marino Meo and begun that same year, has a single nave with a coffered ceiling."
+  },
+  {
+    "id": 9475,
+    "nombre": "Parrocchia Santa Barbara",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Bárbara es un lugar de culto católico en Mestre.",
+    "notas_historicas_it": "La chiesa di Santa Barbara è un luogo di culto cattolico di Mestre.",
+    "notas_historicas_en": "The church of Santa Barbara is a Catholic place of worship in Mestre."
+  },
+  {
+    "id": 9476,
+    "nombre": "Duomo di San Lorenzo Martire",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia arciprestal de San Lorenzo Mártire, también conocida como Catedral de San Lorenzo Mártire, es el principal lugar de culto católico en Mestre, en la ciudad metropolitana y patriarcado de Venecia; forma parte del vicariato de Mestre.",
+    "notas_historicas_it": "La chiesa arcipretale di San Lorenzo Martire, anche conosciuta come Duomo di San Lorenzo Martire, è il principale luogo di culto cattolico di Mestre, in città metropolitana e patriarcato di Venezia; fa parte del vicariato di Mestre.",
+    "notas_historicas_en": "The archpriest church of San Lorenzo Martire, also known as the Cathedral of San Lorenzo Martire, is the main place of Catholic worship in Mestre, in the metropolitan city and patriarchate of Venice; it is part of the vicariate of Mestre."
+  },
+  {
+    "id": 9477,
+    "nombre": "Parrocchia di Santa Maria Ausiliatrice in Gazzera",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia parroquial del barrio de Gazzera (Mestre), integrada en la red pastoral del Patriarcato de Venecia con actividad litúrgica, educativa y comunitaria.",
+    "notas_historicas_it": "Chiesa parrocchiale del quartiere Gazzera (Mestre), integrata nella rete pastorale del Patriarcato di Venezia con attività liturgica, educativa e comunitaria.",
+    "notas_historicas_en": "Parish church of the Gazzera neighborhood (Mestre), integrated into the pastoral network of the Patriarchate of Venice with liturgical, educational and community activity."
+  },
+  {
+    "id": 9478,
+    "nombre": "Santuario della Madonna della Salute",
+    "idioma_origen": "it",
+    "notas_historicas": "El santuario de la Madonna della Salute es un lugar de culto católico en Mestre, en el patriarcado de Venecia.",
+    "notas_historicas_it": "Il santuario della Madonna della Salute è un luogo di culto cattolico di Mestre, nel patriarcato di Venezia.",
+    "notas_historicas_en": "The sanctuary of the Madonna della Salute is a Catholic place of worship in Mestre, in the patriarchate of Venice."
+  },
+  {
+    "id": 9479,
+    "nombre": "Chiesa di San Rocco",
+    "idioma_origen": "it",
+    "notas_historicas": "La pequeña iglesia de San Rocco es un lugar de culto católico en Mestre, una aldea de Venecia.",
+    "notas_historicas_it": "La chiesetta di San Rocco è un luogo di culto cattolico di Mestre, frazione di Venezia.",
+    "notas_historicas_en": "The small church of San Rocco is a Catholic place of worship in Mestre, a hamlet of Venice."
+  },
+  {
+    "id": 9480,
+    "nombre": "Chiesa Parrocchiale di San Pio X",
+    "idioma_origen": "es",
+    "notas_historicas": "Parroquia de Marghera instituida en 1956 por el cardenal Angelo Roncalli. Su templo actual, de planta hexagonal en hormigón armado, fue construido entre 1964 y 1966 y consagrado en 1972 por el patriarca Albino Luciani.",
+    "notas_historicas_it": "Parrocchia di Marghera fondata nel 1956 dal cardinale Angelo Roncalli. Il suo tempio attuale, a pianta esagonale in cemento armato, fu costruito tra il 1964 e il 1966 e consacrato nel 1972 dal Patriarca Albino Luciani.",
+    "notas_historicas_en": "Parish of Marghera established in 1956 by Cardinal Angelo Roncalli. Its current temple, with a hexagonal plan made of reinforced concrete, was built between 1964 and 1966 and consecrated in 1972 by Patriarch Albino Luciani."
+  },
+  {
+    "id": 9481,
+    "nombre": "Chiesa di San Michele Arcangelo",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia parroquial principal del barrio de Marghera, construida entre 1950 y 1954 según proyecto del arquitecto Brenno Del Giudice.",
+    "notas_historicas_it": "Principale chiesa parrocchiale del quartiere Marghera, costruita tra il 1950 e il 1954 su progetto dell'architetto Brenno Del Giudice.",
+    "notas_historicas_en": "Main parish church of the Marghera neighborhood, built between 1950 and 1954 according to a project by the architect Brenno Del Giudice."
+  },
+  {
+    "id": 9482,
+    "nombre": "San Lorenzo Giustiniani",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia parroquial del barrio de Cipressina (Mestre), edificada entre 1959 y 1962 por iniciativa de Juan XXIII en memoria del primer patriarca de Venecia, con líneas navales de Marino Meo y campanario curvilíneo.",
+    "notas_historicas_it": "Chiesa parrocchiale nel quartiere Cipressina (Mestre), costruita tra il 1959 e il 1962 su iniziativa di Giovanni XXIII in memoria del primo patriarca di Venezia, con linee navali di Marino Meo e campanile curvilineo.",
+    "notas_historicas_en": "Parish church in the Cipressina neighborhood (Mestre), built between 1959 and 1962 at the initiative of John XXIII in memory of the first patriarch of Venice, with naval lines by Marino Meo and a curvilinear bell tower."
+  },
+  {
+    "id": 9483,
+    "nombre": "Oratorio della Santissima Trinità",
+    "idioma_origen": "es",
+    "notas_historicas": "Oratorio subsidiario en Carpenedo (Mestre) dependiente de la parroquia de la Santissima Trinità, catalogado en el repertorio diocesano del Patriarcado de Venecia.",
+    "notas_historicas_it": "Oratorio sussidiario in Carpenedo (Mestre) dipendente dalla parrocchia della Santissima Trinità, catalogato nel repertorio diocesano del Patriarcato di Venezia.",
+    "notas_historicas_en": "Subsidiary oratory in Carpenedo (Mestre) dependent on the parish of Santissima Trinità, cataloged in the diocesan repertoire of the Patriarchate of Venice."
+  },
+  {
+    "id": 9484,
+    "nombre": "Chiesa dei Santi Gregorio Barbarigo e Maria Goretti",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de los Santos María Goretti y Gregorio Barbarigo es un lugar de culto católico en Carpenedo, una aldea de Venecia, perteneciente al patriarcado de Venecia. Forma parte del vicariato de Mestre. Comúnmente se la conoce sólo como: \"iglesia de Santa María Goretti\".",
+    "notas_historicas_it": "La chiesa dei Santi Maria Goretti e Gregorio Barbarigo è un luogo di culto cattolico di Carpenedo, frazione di Venezia, appartenente al patriarcato di Venezia. Fa parte del vicariato di Mestre. Comunemente viene nominata solo: \"chiesa di Santa Maria Goretti\".",
+    "notas_historicas_en": "The church of Saints Maria Goretti and Gregorio Barbarigo is a Catholic place of worship in Carpenedo, a hamlet of Venice, belonging to the patriarchate of Venice. It is part of the vicariate of Mestre. It is commonly referred to only as: \"church of Santa Maria Goretti\"."
+  },
+  {
+    "id": 9486,
+    "nombre": "Chiesa dei Santi Gervasio e Protasio",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de los Santos Gervasio y Protasio es un lugar de culto católico en Carpenedo, una aldea de Venecia, en la ciudad metropolitana y patriarcado de Venecia; forma parte del vicariato de Mestre.",
+    "notas_historicas_it": "La chiesa dei Santi Gervasio e Protasio è un luogo di culto cattolico di Carpenedo, frazione di Venezia, in città metropolitana e patriarcato di Venezia; fa parte del vicariato di Mestre.",
+    "notas_historicas_en": "The church of Saints Gervasio and Protasio is a Catholic place of worship in Carpenedo, a hamlet of Venice, in the metropolitan city and patriarchate of Venice; it is part of the vicariate of Mestre."
+  },
+  {
+    "id": 9487,
+    "nombre": "Museo delle attivitā umane tradizionali dell'entroterra veneziano",
+    "idioma_origen": "es",
+    "notas_historicas": "Museo etnográfico ubicado en el restaurado Forte Gazzera (fortificación de 1883-1887 en Mestre). Expone aperos rurales, herramientas de oficio y testimonios de la vida tradicional del interior veneciano.",
+    "notas_historicas_it": "Museo etnografico situato nel restaurato Forte Gazzera (fortificazione del 1883-1887 a Mestre). Espone attrezzi rurali, attrezzi del mestiere e testimonianze della vita tradizionale dell'entroterra veneziano.",
+    "notas_historicas_en": "Ethnographic museum located in the restored Forte Gazzera (1883-1887 fortification in Mestre). It exhibits rural implements, trade tools and testimonies of the traditional life of the Venetian interior."
+  },
+  {
+    "id": 9489,
+    "nombre": "Parrocchia della Beata Vergine Addolorata",
+    "idioma_origen": "it",
+    "notas_historicas": "La Iglesia de la Beata Vergine Addolorata es un edificio religioso ubicado en Mestre, en el municipio de Venecia, Véneto. Consagrada al culto católico, es sede de la parroquia del mismo nombre y forma parte del Patriarcado de Venecia.",
+    "notas_historicas_it": "La Chiesa della Beata Vergine Addolorata è un edificio religioso situato a Mestre, in comune di Venezia, Veneto. Consacrata al culto cattolico, è sede dell'omonima parrocchia e fa parte del Patriarcato di Venezia.",
+    "notas_historicas_en": "The Church of the Beata Vergine Addolorata is a religious building located in Mestre, in the municipality of Venice, Veneto. Consecrated to Catholic worship, it is the seat of the parish of the same name and is part of the Patriarchate of Venice."
+  },
+  {
+    "id": 9490,
+    "nombre": "Teatro Toniolo",
+    "idioma_origen": "it",
+    "notas_historicas": "El Teatro Toniolo es un teatro italiano ubicado en Mestre, en la Piazzetta Cesare Battisti.",
+    "notas_historicas_it": "Il Teatro Toniolo è un teatro italiano situato a Mestre, in piazzetta Cesare Battisti.",
+    "notas_historicas_en": "The Toniolo Theater is an Italian theater located in Mestre, in Piazzetta Cesare Battisti."
+  },
+  {
+    "id": 9491,
+    "nombre": "Chiesa di San Girolamo",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Girolamo es un lugar de culto católico en Mestre, en el municipio de Venecia.",
+    "notas_historicas_it": "La chiesa di San Girolamo è un luogo di culto cattolico di Mestre, nel comune di Venezia.",
+    "notas_historicas_en": "The church of San Girolamo is a Catholic place of worship in Mestre, in the municipality of Venice."
+  },
+  {
+    "id": 9492,
+    "nombre": "Chiesa di Sant'Antonio",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Antonio, con un convento contiguo, es un edificio religioso ubicado en el centro de Marghera, cerca del ayuntamiento, en el área metropolitana de la ciudad de Venecia, dentro del municipio veneciano del mismo nombre.",
+    "notas_historicas_it": "La chiesa di Sant'Antonio, con annesso convento, è un edificio religioso situato nel centro di Marghera, nei pressi del municipio, nell'area metropolitana della città di Venezia, all'interno dell'omonimo comune veneto.",
+    "notas_historicas_en": "The church of Sant'Antonio, with an adjoining convent, is a religious building located in the center of Marghera, near the town hall, in the metropolitan area of ​​the city of Venice, within the Venetian municipality of the same name."
+  },
+  {
+    "id": 9493,
+    "nombre": "Museo storico militare",
+    "idioma_origen": "es",
+    "notas_historicas": "Ubicado en el recinto de Forte Marghera, fortaleza defensiva del siglo XIX y antiguo cuartel militar en Mestre, hoy recuperado como parque público, espacio cultural y sede museística.",
+    "notas_historicas_it": "Situato nella zona di Forte Marghera, fortezza difensiva del XIX secolo ed ex caserma militare a Mestre, oggi recuperata come parco pubblico, spazio culturale e sede museale.",
+    "notas_historicas_en": "Located in the Forte Marghera area, a 19th century defensive fortress and former military barracks in Mestre, today recovered as a public park, cultural space and museum headquarters."
+  },
+  {
+    "id": 9494,
+    "nombre": "Museo Imbarcazioni Tradizionali",
+    "idioma_origen": "es",
+    "notas_historicas": "Espacio museístico instalado en el complejo decimonónico de Forte Marghera (Mestre), dedicado a la salvaguarda y exposición de embarcaciones tradicionales de madera y de la cultura marinera de la laguna.",
+    "notas_historicas_it": "Spazio museale allestito nel complesso ottocentesco di Forte Marghera (Mestre), dedicato alla salvaguardia ed esposizione delle tradizionali imbarcazioni in legno e della cultura marinara della laguna.",
+    "notas_historicas_en": "Museum space installed in the nineteenth-century complex of Forte Marghera (Mestre), dedicated to the safeguarding and exhibition of traditional wooden boats and the seafaring culture of the lagoon."
+  },
+  {
+    "id": 9495,
+    "nombre": "M9",
+    "idioma_origen": "it",
+    "notas_historicas": "El Museo M9, o Museo Multimedia del siglo XX, es un museo etnográfico y de historia contemporánea situado en Mestre, en el municipio de Venecia.",
+    "notas_historicas_it": "Il Museo M9, o Museo multimediale del '900, è un museo etnografico e di storia contemporanea situato a Mestre, nel comune di Venezia.",
+    "notas_historicas_en": "The M9 Museum, or Multimedia Museum of the 20th century, is an ethnographic and contemporary history museum located in Mestre, in the municipality of Venice."
+  },
+  {
+    "id": 9497,
+    "nombre": "Convento dei Cappuccini",
+    "idioma_origen": "es",
+    "notas_historicas": "Conjunto conventual de Mestre fundado entre 1612 y 1613 con iglesia consagrada en 1619 bajo la advocación de San Carlo Borromeo. Alberga la Curia y el Archivo Provincial de los Capuchinos del Triveneto junto a su histórica obra asistencial.",
+    "notas_historicas_it": "Complesso conventuale di Mestre fondato tra il 1612 e il 1613 con chiesa consacrata nel 1619 sotto la dedica di San Carlo Borromeo. Ospita la Curia e l'Archivio Provinciale dei Cappuccini del Triveneto insieme alla loro storica opera assistenziale.",
+    "notas_historicas_en": "Mestre convent complex founded between 1612 and 1613 with a church consecrated in 1619 under the dedication of San Carlo Borromeo. It houses the Curia and the Provincial Archive of the Capuchins of Triveneto along with their historical welfare work."
+  },
+  {
+    "id": 9498,
+    "nombre": "Chiesa del Cuore Immacolato di Maria",
+    "idioma_origen": "es",
+    "notas_historicas": "Conocida como 'La Pellegrina' en el barrio Altobello de Mestre, fue iniciada en 1950 por Renato Renosto y consagrada en 1955 por el patriarca Angelo Roncalli; está confiada a los Padres Somascos.",
+    "notas_historicas_it": "Conosciuta come 'La Pellegrina' nel quartiere Altobello di Mestre, fu iniziata nel 1950 da Renato Renosto e consacrata nel 1955 dal patriarca Angelo Roncalli; È affidato ai Padri Somaschi.",
+    "notas_historicas_en": "Known as 'La Pellegrina' in the Altobello neighborhood of Mestre, it was started in 1950 by Renato Renosto and consecrated in 1955 by the patriarch Angelo Roncalli; It is entrusted to the Somascan Fathers."
+  },
+  {
+    "id": 9499,
+    "nombre": "Palazzo del Cinema",
+    "idioma_origen": "es",
+    "notas_historicas": "El Palazzo del Cinema es la sede principal del Festival Internacional de Cine de Venecia, ubicado en el Lido de la ciudad de Venecia, Italia.",
+    "notas_historicas_it": "Il Palazzo del Cinema è la sede principale della Mostra Internazionale d'Arte Cinematografica di Venezia, situata sul Lido della città di Venezia, in Italia.",
+    "notas_historicas_en": "The Palazzo del Cinema is the main venue of the Venice International Film Festival, located on the Lido of the city of Venice, Italy."
+  },
+  {
+    "id": 9500,
+    "nombre": "Palazzo del Casinò",
+    "idioma_origen": "es",
+    "notas_historicas": "Edificio racionalista construido en 1938 en el Lungomare Marconi del Lido de Venecia. Durante la Mostra del Cinema de La Biennale funciona como sede central de prensa, oficinas, exposiciones y salas de proyección como la Sala Perla.",
+    "notas_historicas_it": "Edificio razionalista costruito nel 1938 sul Lungomare Marconi al Lido di Venezia. Durante la Mostra del Cinema de La Biennale funge da quartier generale per la stampa, uffici, mostre e sale di proiezione come la Sala Perla.",
+    "notas_historicas_en": "Rationalist building built in 1938 in the Lungomare Marconi on the Venice Lido. During the Mostra del Cinema de La Biennale it functions as a central headquarters for the press, offices, exhibitions and projection rooms such as the Sala Perla."
+  },
+  {
+    "id": 9501,
+    "nombre": "Sala Darsena",
+    "idioma_origen": "es",
+    "notas_historicas": "Gran sala de proyecciones de la Mostra del Cinema del Lido junto al Palazzo del Cinema, inaugurada en 1991 como PalaGalileo y renovada íntegramente por La Biennale en 2014.",
+    "notas_historicas_it": "Ampia sala di proiezione per la Mostra del Cinema del Lido adiacente al Palazzo del Cinema, inaugurata nel 1991 come PalaGalileo e completamente rinnovata per La Biennale nel 2014.",
+    "notas_historicas_en": "Large screening room for the Mostra del Cinema del Lido next to the Palazzo del Cinema, inaugurated in 1991 as PalaGalileo and completely renovated for La Biennale in 2014."
+  },
+  {
+    "id": 9502,
+    "nombre": "Palazzo del Cinema (Sala Grande)",
+    "idioma_origen": "es",
+    "notas_historicas": "El Palazzo del Cinema es la sede principal del Festival Internacional de Cine de Venecia, ubicado en el Lido de la ciudad de Venecia, Italia.",
+    "notas_historicas_it": "Il Palazzo del Cinema è la sede principale della Mostra Internazionale d'Arte Cinematografica di Venezia, situata sul Lido della città di Venezia, in Italia.",
+    "notas_historicas_en": "The Palazzo del Cinema is the main venue of the Venice International Film Festival, located on the Lido of the city of Venice, Italy."
+  },
+  {
+    "id": 9503,
+    "nombre": "Basilica di Santa Maria Assunta",
+    "idioma_origen": "es",
+    "notas_historicas": "Santa María Asunta de Torcello es una basílica menor situada en la isla veneciana de Torcello. Es un notable ejemplo de arquitectura bizantino-veneciana y uno de los más antiguos edificios religiosos del Véneto, que inicialmente tuvo la consideración de catedral.",
+    "notas_historicas_it": "Santa Maria Assunta di Torcello è una basilica minore situata sull'isola veneziana di Torcello. Si tratta di un notevole esempio di architettura bizantino-veneziana e di uno degli edifici religiosi più antichi del Veneto, inizialmente considerato una cattedrale.",
+    "notas_historicas_en": "Santa Maria Assunta of Torcello is a minor basilica located on the Venetian island of Torcello. It is a notable example of Byzantine-Venetian architecture and one of the oldest religious buildings in Veneto, which was initially considered a cathedral."
+  },
+  {
+    "id": 9504,
+    "nombre": "Museo di Torcello",
+    "idioma_origen": "it",
+    "notas_historicas": "El Museo Torcello es un museo arqueológico y de arte medieval-moderno ubicado en la isla de Torcello, en la laguna norte de Venecia.",
+    "notas_historicas_it": "Il Museo di Torcello è un museo archeologico e di arte medievale-moderna situato nell'isola di Torcello, nella laguna settentrionale di Venezia.",
+    "notas_historicas_en": "The Torcello Museum is an archaeological and medieval-modern art museum located on the island of Torcello, in the northern lagoon of Venice."
+  },
+  {
+    "id": 9505,
+    "nombre": "Casa di Ernest Hemingway (Visita)",
+    "idioma_origen": "es",
+    "notas_historicas": "Vinculada a la histórica Locanda Cipriani de Torcello (fundada en los años treinta por Giuseppe Cipriani), donde Ernest Hemingway se alojó en otoño de 1948 mientras escribía parte de 'Al otro lado del río y entre los árboles'.",
+    "notas_historicas_it": "Legato alla storica Locanda Cipriani di Torcello (fondata negli anni '30 da Giuseppe Cipriani), dove Ernest Hemingway soggiornò nell'autunno del 1948 mentre scriveva parte di 'Di là dal fiume e tra gli alberi'.",
+    "notas_historicas_en": "Linked to the historic Locanda Cipriani in Torcello (founded in the 1930s by Giuseppe Cipriani), where Ernest Hemingway stayed in the autumn of 1948 while writing part of 'Across the River and Among the Trees'."
+  },
+  {
+    "id": 9506,
+    "nombre": "Chiesa di San Trovaso",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Trovaso es un edificio religioso de la ciudad de Venecia ubicado en el distrito de Dorsoduro, en el campo del mismo nombre.",
+    "notas_historicas_it": "La chiesa di San Trovaso è un edificio religioso della città di Venezia situato nel sestiere di Dorsoduro, nel campo omonimo.",
+    "notas_historicas_en": "The church of San Trovaso is a religious building in the city of Venice located in the Dorsoduro district, in the campo of the same name."
+  },
+  {
+    "id": 9507,
+    "nombre": "Santa Maria del Rosario",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Maria della Visitazione es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di Santa Maria della Visitazione è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of Santa Maria della Visitazione is a religious building in the city of Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9508,
+    "nombre": "Basilica di San Pietro di Castello",
+    "idioma_origen": "es",
+    "notas_historicas": "La basílica de San Pietro di Castello es una basílica menor en Venecia, hasta 1807 la catedral del patriarcado de Venecia. Se encuentra en el extremo nororiental de la ciudad de Venecia, en el distrito de Castello, no lejos de los muelles del Arsenale.",
+    "notas_historicas_it": "La Basilica di San Pietro di Castello è una basilica minore di Venezia, fino al 1807 cattedrale del Patriarcato di Venezia. Si trova all'estremità nord-orientale della città di Venezia, nel sestiere di Castello, non lontano dalle banchine dell'Arsenale.",
+    "notas_historicas_en": "The Basilica of San Pietro di Castello is a minor basilica in Venice, until 1807 the cathedral of the Patriarchate of Venice. It is located at the northeastern edge of the city of Venice, in the Castello district, not far from the Arsenale docks."
+  },
+  {
+    "id": 9509,
+    "nombre": "Chiesa di Santa Maria dei Miracoli",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de Santa María de los Milagros sita en la ciudad de Venecia es un templo católico de estilo renacentista construido entre los años 1481 y 1489, que fue proyectado por Pietro Lombardo con la finalidad de dar una ubicación digna a la imagen de la Virgen María venerada en ese lugar desde el 1408.",
+    "notas_historicas_it": "La chiesa di Santa María de los Milagros situata nella città di Venezia è un tempio cattolico in stile rinascimentale costruito tra il 1481 e il 1489, che fu progettato da Pietro Lombardo con lo scopo di dare una degna collocazione all'immagine della Vergine Maria venerata in quel luogo dal 1408.",
+    "notas_historicas_en": "The church of Santa María de los Milagros located in the city of Venice is a Renaissance-style Catholic temple built between 1481 and 1489, which was designed by Pietro Lombardo with the purpose of giving a dignified location to the image of the Virgin Mary venerated in that place since 1408."
+  },
+  {
+    "id": 9510,
+    "nombre": "Basilica di San Marco",
+    "idioma_origen": "es",
+    "notas_historicas": "La basílica de San Marcos es el principal templo católico de la ciudad de Venecia (Italia) y la obra maestra de la arquitectura bizantina en el Véneto. Posee el rango de catedral y también el de iglesia patriarcal, además del de basílica.",
+    "notas_historicas_it": "La Basilica di San Marco è il principale tempio cattolico della città di Venezia (Italia) e il capolavoro dell'architettura bizantina in Veneto. Ha il rango di cattedrale e anche quello di chiesa patriarcale, oltre a quello di basilica.",
+    "notas_historicas_en": "St. Mark's Basilica is the main Catholic temple in the city of Venice (Italy) and the masterpiece of Byzantine architecture in Veneto. It has the rank of cathedral and also that of a patriarchal church, in addition to that of a basilica."
+  },
+  {
+    "id": 9511,
+    "nombre": "Santa Maria della Salute",
+    "idioma_origen": "es",
+    "notas_historicas": "Santa Maria della Salute es una basílica de Venecia, que se alza cerca de la Punta della Dogana. Se construyó, al igual que la iglesia del Redentor o la iglesia de San Rocco, ex voto de los habitantes venecianos a causa de la peste que en 1630 diezmó la población.",
+    "notas_historicas_it": "Santa Maria della Salute è una basilica di Venezia, che sorge nei pressi di Punta della Dogana. Fu costruita, come la Chiesa del Redentore o la Chiesa di San Rocco, per voto degli abitanti veneziani a causa della peste che decimò la popolazione nel 1630.",
+    "notas_historicas_en": "Santa Maria della Salute is a basilica in Venice, which stands near Punta della Dogana. It was built, like the Church of the Redeemer or the Church of San Rocco, by vote of the Venetian inhabitants due to the plague that decimated the population in 1630."
+  },
+  {
+    "id": 9512,
+    "nombre": "Chiesa di San Moisè",
+    "idioma_origen": "es",
+    "notas_historicas": "El teatro San Moisè fue un teatro de ópera en Venecia, activo desde 1640 hasta 1818. Fue en un lugar prominente cerca del Palazzo Giustinian y la iglesia de San Moisés en la entrada del Gran Canal.",
+    "notas_historicas_it": "Il Teatro San Moisè è stato un teatro d'opera di Venezia, attivo dal 1640 al 1818. Era in una posizione di rilievo vicino al Palazzo Giustinian e alla chiesa di San Mosè all'imbocco del Canal Grande.",
+    "notas_historicas_en": "The Teatro San Moisè was an opera house in Venice, active from 1640 to 1818. It was in a prominent location near the Palazzo Giustinian and the church of Saint Moses at the entrance to the Grand Canal."
+  },
+  {
+    "id": 9513,
+    "nombre": "Chiesa di Santa Maria Formosa",
+    "idioma_origen": "es",
+    "notas_historicas": "Santa María Formosa es una iglesia de Venecia. Fue erigida en 1492 con diseño del arquitecto renacentista Mauro Codussi. Queda en el lugar de una iglesia anterior que databa del siglo VII que, según la tradición, fue una de las ocho fundadas por San Magno, obispo de Oderzo.",
+    "notas_historicas_it": "Santa Maria Formosa è una chiesa di Venezia. Fu eretto nel 1492 su progetto dell'architetto rinascimentale Mauro Codussi. Sorge sul luogo di una precedente chiesa risalente al VII secolo che, secondo la tradizione, fu una delle otto fondate da San Magno, vescovo di Oderzo.",
+    "notas_historicas_en": "Santa Maria Formosa is a church in Venice. It was erected in 1492 to a design by the Renaissance architect Mauro Codussi. It stands on the site of a previous church dating from the 7th century which, according to tradition, was one of the eight founded by San Magno, bishop of Oderzo."
+  },
+  {
+    "id": 9514,
+    "nombre": "Basilica di San Giorgio Maggiore",
+    "idioma_origen": "es",
+    "notas_historicas": "San Giorgio Maggiore es una iglesia de culto católico, con categoría de basílica, en la pequeña isla de San Giorgio Maggiore, en Venecia, Italia. Forma parte del monasterio homónimo. Ambos fueron construidos por el arquitecto de Vicenza, Andrea Palladio, siendo una de sus obras más destacadas.",
+    "notas_historicas_it": "San Giorgio Maggiore è una chiesa di culto cattolico, con la categoria di basilica, sulla piccola isola di San Giorgio Maggiore, a Venezia, Italia. Fa parte dell'omonimo monastero. Entrambi furono costruiti dall'architetto vicentino Andrea Palladio, essendo una delle sue opere più notevoli.",
+    "notas_historicas_en": "San Giorgio Maggiore is a church of Catholic worship, with the category of basilica, on the small island of San Giorgio Maggiore, in Venice, Italy. It is part of the homonymous monastery. Both were built by the Vicenza architect, Andrea Palladio, being one of his most notable works."
+  },
+  {
+    "id": 9515,
+    "nombre": "Basilica di Santa Maria Gloriosa dei Frari",
+    "idioma_origen": "es",
+    "notas_historicas": "La basílica de Santa María Gloriosa dei Frari, normalmente llamada iglesia dei Frari, es una de las iglesias más grandes de Venecia (Italia) y tiene el estatus de basílica menor desde el 13 de enero de 1926. Se encuentra en el Campo dei Frari, en el corazón del sestiere de San Polo.",
+    "notas_historicas_it": "La Basilica di Santa Maria Gloriosa dei Frari, comunemente chiamata Chiesa dei Frari, è una delle chiese più grandi di Venezia (Italia) e ha lo status di basilica minore dal 13 gennaio 1926. Si trova nel Campo dei Frari, nel cuore del setiere di San Polo.",
+    "notas_historicas_en": "The Basilica of Santa Maria Gloriosa dei Frari, usually called the Church of the Frari, is one of the largest churches in Venice (Italy) and has had the status of a minor basilica since January 13, 1926. It is located in the Campo dei Frari, in the heart of the San Polo setiere."
+  },
+  {
+    "id": 9516,
+    "nombre": "Chiesa di San Pietro Martire",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia arciprestal de San Pietro Martire es una iglesia en la isla de Murano, en la laguna de Venecia, dedicada al mártir dominico Pietro da Verona.",
+    "notas_historicas_it": "La chiesa arcipretale di San Pietro Martire è una chiesa dell'isola di Murano, nella laguna di Venezia, intitolata al martire domenicano Pietro da Verona.",
+    "notas_historicas_en": "The archpriest church of San Pietro Martire is a church on the island of Murano, in the Venice lagoon, dedicated to the Dominican martyr Pietro da Verona."
+  },
+  {
+    "id": 9517,
+    "nombre": "Basilica dei santi Giovanni e Paolo",
+    "idioma_origen": "es",
+    "notas_historicas": "La Basílica de San Juan y San Pablo es una de las iglesias más grandes de Venecia y tiene el estatus de basílica menor.",
+    "notas_historicas_it": "La Basilica di San Giovanni e San Paolo è una delle chiese più grandi di Venezia e ha lo status di basilica minore.",
+    "notas_historicas_en": "The Basilica of Saint John and Saint Paul is one of the largest churches in Venice and has the status of a minor basilica."
+  },
+  {
+    "id": 9518,
+    "nombre": "Chiesa del Redentore",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia del Redentor es un importante edificio religioso proyectado por Andrea Palladio en el siglo XVI y situado en la isla de la Giudecca, en Venecia.",
+    "notas_historicas_it": "La Chiesa del Redentore è un importante edificio religioso progettato da Andrea Palladio nel XVI secolo e situato sull'isola della Giudecca, a Venezia.",
+    "notas_historicas_en": "The Church of the Redeemer is an important religious building designed by Andrea Palladio in the 16th century and located on the island of Giudecca, in Venice."
+  },
+  {
+    "id": 9519,
+    "nombre": "Chiesa di San Zaccaria",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Zacarías es un edificio religioso de Venecia (Italia), situado a poca distancia de la Basílica de San Marcos en el sestiere de Castello, en el tranquilo Campo San Zaccaria. Pertenece a la diócesis del Patriarcado de Venecia.",
+    "notas_historicas_it": "La Chiesa di San Zaccaria è un edificio religioso a Venezia, situato a breve distanza dalla Basilica di San Marco nel sestiere Castello, nel tranquillo Campo San Zaccaria. Appartiene alla diocesi del Patriarcato di Venezia.",
+    "notas_historicas_en": "The Church of Saint Zacharias is a religious building in Venice, Italy, located a short distance from Saint Mark's Basilica in the Castello sestiere, in the quiet Campo San Zaccaria. It belongs to the diocese of the Patriarchate of Venice."
+  },
+  {
+    "id": 9520,
+    "nombre": "Museo del Vetro",
+    "idioma_origen": "it",
+    "notas_historicas": "El Museo del Vidrio, fundado en 1861 en Murano, forma parte de la Fundación de los Museos Cívicos de Venecia. Su sede se encuentra en el histórico Palazzo dei Vescovi di Torcello, un florido edificio de estilo gótico que anteriormente fue residencia del obispo Marco Giustinian.",
+    "notas_historicas_it": "Il Museo del vetro, fondato nel 1861 a Murano, fa parte della Fondazione musei civici di Venezia. La sua sede è nel palazzo storico palazzo dei Vescovi di Torcello, edificio in stile gotico fiorito precedentemente dimora del vescovo Marco Giustinian.",
+    "notas_historicas_en": "The Glass Museum, founded in 1861 in Murano, is part of the Venice Civic Museums Foundation. Its headquarters are in the historic Palazzo dei Vescovi di Torcello, a flowery Gothic style building previously the residence of Bishop Marco Giustinian."
+  },
+  {
+    "id": 9521,
+    "nombre": "Abate Zanetti",
+    "idioma_origen": "es",
+    "notas_historicas": "Escuela del Vidrio de Murano fundada en 1862 como escuela de dibujo para vidrieros por el abate Vincenzo Zanetti, creador también del Museo del Vetro. Hoy es un centro internacional de formación e investigación en arte vítreo.",
+    "notas_historicas_it": "Scuola del Vetro di Murano fondata nel 1862 come scuola di disegno per vetrai dall'Abbé Vincenzo Zanetti, ideatore anche del Museo del Vetro. Oggi è un centro internazionale di formazione e ricerca nell'arte vetraria.",
+    "notas_historicas_en": "Murano Glass School founded in 1862 as a drawing school for glassmakers by the Abbé Vincenzo Zanetti, also creator of the Vetro Museum. Today it is an international center for training and research in glass art."
+  },
+  {
+    "id": 9522,
+    "nombre": "Museo del Merletto",
+    "idioma_origen": "it",
+    "notas_historicas": "El museo del encaje está situado en el histórico palacio del Podestà de Torcello, en la Piazza Galuppi de Burano, que anteriormente albergó la famosa escuela del encaje de 1872 a 1970.",
+    "notas_historicas_it": "Il museo del merletto ha sede nello storico palazzetto del Podestà di Torcello, in Piazza Galuppi a Burano, già sede dal 1872 al 1970 della celebre Scuola del merletto.",
+    "notas_historicas_en": "The lace museum is located in the historic palace of the Podestà of Torcello, in Piazza Galuppi in Burano, previously home to the famous lace school from 1872 to 1970."
+  },
+  {
+    "id": 9523,
+    "nombre": "Piazza Baldassarre Galuppi",
+    "idioma_origen": "es",
+    "notas_historicas": "Plaza principal y centro cívico de la isla de Burano, dedicada al compositor dieciochesco local Baldassarre Galuppi ('Il Buranello'). Está flanqueada por la iglesia de San Martino y el Museo del Merletto.",
+    "notas_historicas_it": "Piazza principale e centro civico dell'isola di Burano, dedicata al compositore locale del XVIII secolo Baldassarre Galuppi (\"Il Buranello\"). È affiancato dalla chiesa di San Martino e dal Museo del Merletto.",
+    "notas_historicas_en": "Main square and civic center of the island of Burano, dedicated to the local 18th century composer Baldassarre Galuppi ('Il Buranello'). It is flanked by the church of San Martino and the Museo del Merletto."
+  },
+  {
+    "id": 9524,
+    "nombre": "Cimitero Ebraico Storico",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundado entre 1386 y 1389 en el Lido de Venecia, es uno de los cementerios judíos históricos más antiguos de Europa. Conserva lápidas monumentales de los siglos XIV al XVIII en un entorno visitable con reserva.",
+    "notas_historicas_it": "Fondato tra il 1386 e il 1389 al Lido di Venezia, è uno dei cimiteri ebraici storici più antichi d'Europa. Conserva lapidi monumentali dal XIV al XVIII secolo in un ambiente visitabile su prenotazione.",
+    "notas_historicas_en": "Founded between 1386 and 1389 on the Venice Lido, it is one of the oldest historic Jewish cemeteries in Europe. It preserves monumental tombstones from the 14th to 18th centuries in an environment that can be visited by reservation."
+  },
+  {
+    "id": 9525,
+    "nombre": "Centro Storico di Malamocco",
+    "idioma_origen": "es",
+    "notas_historicas": "Núcleo histórico en el extremo sur del Lido de Venecia, heredero de la antigua Metamaucum, primera sede ducal de la laguna antes de Rialto. Conserva su trazado medieval y plazas tradicionales.",
+    "notas_historicas_it": "Centro storico all'estremità meridionale del Lido di Venezia, erede dell'antica Metamaucum, prima sede ducale della laguna prima di Rialto. Conserva l'impianto medievale e le piazze tradizionali.",
+    "notas_historicas_en": "Historical center at the southern end of the Venice Lido, heir to the ancient Metamaucum, the first ducal seat of the lagoon before Rialto. It preserves its medieval layout and traditional squares."
+  },
+  {
+    "id": 9526,
+    "nombre": "I Murazzi (Borgo)",
+    "idioma_origen": "es",
+    "notas_historicas": "Obra monumental de ingeniería hidráulica levantada por la República de Venecia en el siglo XVIII en piedra de Istria para proteger la laguna frente al mar Adriático, visitable a lo largo del litoral de Pellestrina.",
+    "notas_historicas_it": "Monumentale opera di ingegneria idraulica realizzata dalla Repubblica di Venezia nel XVIII secolo in pietra d'Istria a protezione della laguna affacciata sul mare Adriatico, visitabile lungo il litorale di Pellestrina.",
+    "notas_historicas_en": "Monumental work of hydraulic engineering built by the Republic of Venice in the 18th century in Istrian stone to protect the lagoon facing the Adriatic Sea, which can be visited along the Pellestrina coastline."
+  },
+  {
+    "id": 9527,
+    "nombre": "Scuola Ponentina",
+    "idioma_origen": "es",
+    "notas_historicas": "La sinagoga Scola Levantina, o Sinagoga Scuola Levantina, representa un antiguo lugar de culto judío del rito sefardí en Venecia que probablemente se remonta al siglo XVI.",
+    "notas_historicas_it": "La sinagoga Scola Levantina, o Sinagoga Scuola Levantina, rappresenta un antico luogo di culto ebraico di rito sefardita a Venezia che risale probabilmente al XVI secolo.",
+    "notas_historicas_en": "The Scola Levantina synagogue, or Sinagoga Scuola Levantina, represents an ancient Jewish place of worship of the Sephardic rite in Venice that probably dates back to the 16th century."
+  },
+  {
+    "id": 9528,
+    "nombre": "Scuola Levantina",
+    "idioma_origen": "es",
+    "notas_historicas": "La sinagoga Scola Levantina, o Sinagoga Scuola Levantina, representa un antiguo lugar de culto judío del rito sefardí en Venecia que probablemente se remonta al siglo XVI.",
+    "notas_historicas_it": "La sinagoga Scola Levantina, o Sinagoga Scuola Levantina, rappresenta un antico luogo di culto ebraico di rito sefardita a Venezia che risale probabilmente al XVI secolo.",
+    "notas_historicas_en": "The Scola Levantina synagogue, or Sinagoga Scuola Levantina, represents an ancient Jewish place of worship of the Sephardic rite in Venice that probably dates back to the 16th century."
+  },
+  {
+    "id": 9529,
+    "nombre": "Bet Chabad",
+    "idioma_origen": "es",
+    "notas_historicas": "Centro comunitario, sinagoga y punto de acogida de la comunidad judía en el histórico Ghetto de Venecia (Cannaregio), el gueto más antiguo del mundo.",
+    "notas_historicas_it": "Centro comunitario, sinagoga e punto di accoglienza della comunità ebraica nello storico Ghetto di Venezia (Cannaregio), il ghetto più antico del mondo.",
+    "notas_historicas_en": "Community center, synagogue and reception point for the Jewish community in the historic Venice Ghetto (Cannaregio), the oldest ghetto in the world."
+  },
+  {
+    "id": 9530,
+    "nombre": "Scuola Grande Tedesca",
+    "idioma_origen": "es",
+    "notas_historicas": "La sinagoga Scuola Grande Tedesca, o Scola Grande Tedesca, es el lugar de culto judío más antiguo de Venecia.",
+    "notas_historicas_it": "La sinagoga Scuola Grande Tedesca, o Scola Grande Tedesca, è il più antico luogo di culto ebraico di Venezia.",
+    "notas_historicas_en": "The Scuola Grande Tedesca synagogue, or Scola Grande Tedesca, is the oldest Jewish place of worship in Venice."
+  },
+  {
+    "id": 9531,
+    "nombre": "Chiesa delle Convertite",
+    "idioma_origen": "it",
+    "notas_historicas": "El convento de Convertitas se encuentra en la isla de Giudecca en Venecia. El complejo, que también incluye la iglesia de Santa Maria Maddalena delle Convertite, se convirtió también en hospital militar y luego en prisión de mujeres. Los orígenes se remontan a 1530-1534.",
+    "notas_historicas_it": "Il convento delle Convertite si trova sull'isola della Giudecca a Venezia. Il complesso, che comprende pure la chiesa di Santa Maria Maddalena delle Convertite divenne anche ospedale militare e poi carcere femminile. Le origini risalgono al 1530-1534.",
+    "notas_historicas_en": "The Convertite convent is located on the island of Giudecca in Venice. The complex, which also includes the church of Santa Maria Maddalena delle Convertite, also became a military hospital and then a women's prison. The origins date back to 1530-1534."
+  },
+  {
+    "id": 9532,
+    "nombre": "Scuola Italiana",
+    "idioma_origen": "es",
+    "notas_historicas": "La sinagoga Scola Italiana, Scola Italiana o Scuola Italiana, es un antiguo lugar de culto judío en Venecia que se remonta al siglo XVI.",
+    "notas_historicas_it": "La sinagoga della Scola Italiana, Scola Italiana o Scuola Italiana, è un antico luogo di culto ebraico a Venezia risalente al XVI secolo.",
+    "notas_historicas_en": "The Scola Italiana synagogue, Scola Italiana or Scuola Italiana, is an ancient Jewish place of worship in Venice dating back to the 16th century."
+  },
+  {
+    "id": 9533,
+    "nombre": "Sant'Andrea della Zirada",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Andrea della Zirada es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Santa Croce y antiguamente albergaba un monasterio.",
+    "notas_historicas_it": "La chiesa di Sant'Andrea della Zirada è un edificio religioso della città di Venezia, situato nel sestiere di Santa Croce e già sede di un monastero.",
+    "notas_historicas_en": "The church of Sant'Andrea della Zirada is a religious building in the city of Venice, located in the Santa Croce district and formerly home to a monastery."
+  },
+  {
+    "id": 9534,
+    "nombre": "Chiesa di San Gerardo Sagredo",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia católica activa construida en 1963 en la Giudecca y dedicada a San Gerardo Sagredo, obispo de origen veneciano que partió de San Giorgio Maggiore en el siglo X en misión hacia Hungría.",
+    "notas_historicas_it": "Attiva chiesa cattolica costruita nel 1963 alla Giudecca e dedicata a San Gerardo Sagredo, vescovo di origine veneziana che partì da San Giorgio Maggiore nel X secolo in missione in Ungheria.",
+    "notas_historicas_en": "Active Catholic church built in 1963 in Giudecca and dedicated to San Gerardo Sagredo, bishop of Venetian origin who left San Giorgio Maggiore in the 10th century on a mission to Hungary."
+  },
+  {
+    "id": 9535,
+    "nombre": "Chiesa di San Salvador",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Salvador es un edificio religioso de Venecia, en el sestiere de San Marco, cerca del Gran Canal.",
+    "notas_historicas_it": "La Chiesa di San Salvador è un edificio religioso a Venezia, nel sestiere San Marco, vicino al Canal Grande.",
+    "notas_historicas_en": "The Church of San Salvador is a religious building in Venice, in the San Marco sestiere, near the Grand Canal."
+  },
+  {
+    "id": 9536,
+    "nombre": "Chiesa di San Gregorio",
+    "idioma_origen": "it",
+    "notas_historicas": "La antigua iglesia de San Gregorio es un edificio religioso desconsagrado en Venecia, ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La ex chiesa di San Gregorio è un edificio religioso sconsacrato di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The former church of San Gregorio is a deconsecrated religious building in Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9537,
+    "nombre": "Chiesa di San Giacomo Apostolo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Giacomo di Rialto, popularmente conocida como San Giacometo, es un edificio religioso en la ciudad italiana de Venecia, situada en el distrito de San Polo. Está a la izquierda del famoso Puente de Rialto.",
+    "notas_historicas_it": "La chiesa di San Giacomo di Rialto, popolarmente conosciuta come San Giacometo, è un edificio religioso della città italiana di Venezia, situato nel sestiere di San Polo. Si trova a sinistra del famoso Ponte di Rialto.",
+    "notas_historicas_en": "The church of San Giacomo di Rialto, popularly known as San Giacometo, is a religious building in the Italian city of Venice, located in the San Polo district. It is to the left of the famous Rialto Bridge."
+  },
+  {
+    "id": 9538,
+    "nombre": "Chiesa di San Luca",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Luca Evangelista es un edificio religioso de la ciudad de Venecia, situado en el sestiere de San Marco.",
+    "notas_historicas_it": "La chiesa di San Luca Evangelista è un edificio religioso della città di Venezia, situato nel sestiere di San Marco.",
+    "notas_historicas_en": "The church of San Luca Evangelista is a religious building in the city of Venice, located in the sestiere of San Marco."
+  },
+  {
+    "id": 9539,
+    "nombre": "Scuola dell'Angelo custode",
+    "idioma_origen": "es",
+    "notas_historicas": "Edificio histórico de 1713 en Campo Santi Apostoli (Cannaregio), proyectado por Andrea Tirali con relieve marmóreo de Heinrich Meyring. Nacida como scuola laica, desde 1813 alberga el templo de la Comunidad Evangélica Luterana de Venecia.",
+    "notas_historicas_it": "Edificio storico del 1713 in Campo Santi Apostoli (Cannaregio), progettato da Andrea Tirali con rilievo marmoreo di Heinrich Meyring. Nato come scuola laica, dal 1813 ospita il tempio della Comunità Evangelica Luterana di Venezia.",
+    "notas_historicas_en": "Historic building from 1713 in Campo Santi Apostoli (Cannaregio), designed by Andrea Tirali with marble relief by Heinrich Meyring. Born as a lay school, since 1813 it has housed the temple of the Evangelical Lutheran Community of Venice."
+  },
+  {
+    "id": 9540,
+    "nombre": "Santa Maria del Giglio o Zobenigo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de Santa Maria Zobenigo, oficialmente Santa Maria del Giglio es una iglesia católica italiana situada en el Campo de Santa Maria Zobenigo, al oeste de la Piazza San Marco, en el sestiere de San Marco en Venecia.",
+    "notas_historicas_it": "La chiesa di Santa Maria Zobenigo, ufficialmente Santa Maria del Giglio è una chiesa cattolica italiana situata nel campo di Santa Maria Zobenigo, a ovest di Piazza San Marco, nel sestiere di San Marco a Venezia.",
+    "notas_historicas_en": "The church of Santa Maria Zobenigo, officially Santa Maria del Giglio is an Italian Catholic church located in the Campo di Santa Maria Zobenigo, west of Piazza San Marco, in the San Marco sestiere in Venice."
+  },
+  {
+    "id": 9541,
+    "nombre": "Chiesa di San Bartolomeo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Bartolomeo o Iglesia de San Bortolomio es un edificio sagrado en Venecia, ubicado en el sestiere de San Marco, en la plaza del mismo nombre, entre el Puente de Rialto y San Salvador. La iglesia, aunque rica en obras de arte, permanece cerrada al culto y es inaccesible para los visitantes.",
+    "notas_historicas_it": "La chiesa di San Bartolomeo o Chiesa di San Bortolomio è un edificio sacro di Venezia, situato nel sestiere di San Marco, nell'omonima piazza, tra il Ponte di Rialto e San Salvador. La chiesa, pur ricca di opere d'arte, rimane chiusa al culto e inaccessibile ai visitatori.",
+    "notas_historicas_en": "The church of San Bartolomeo or Church of San Bortolomio is a sacred building in Venice, located in the sestiere of San Marco, in the square of the same name, between the Rialto Bridge and San Salvador. The church, although rich in works of art, remains closed to worship and is inaccessible to visitors."
+  },
+  {
+    "id": 9542,
+    "nombre": "Chiesa di San Giovanni in Bragora",
+    "idioma_origen": "es",
+    "notas_historicas": "San Giovanni in Bragora es una iglesia en Venecia, ubicada en el sestiere de Castello.",
+    "notas_historicas_it": "San Giovanni in Bragora è una chiesa di Venezia, situata nel sestiere di Castello.",
+    "notas_historicas_en": "San Giovanni in Bragora is a church in Venice, located in the Castello sestiere."
+  },
+  {
+    "id": 9543,
+    "nombre": "Chiesa di Santa Sofia",
+    "idioma_origen": "es",
+    "notas_historicas": "Santa Sofía es una iglesia ubicada en el sestiere (barrio) de Cannaregio en Venecia, Italia. Se debe distinguir del palazzo Ca' d'Oro en el Gran Canal que también se llama palazzo Santa Sofia.",
+    "notas_historicas_it": "Hagia Sophia è una chiesa situata nel sestiere di Cannaregio (quartiere) a Venezia, Italia. Va distinto dal palazzo Ca' d'Oro sul Canal Grande chiamato anche palazzo Santa Sofia.",
+    "notas_historicas_en": "Hagia Sophia is a church located in the Cannaregio sestiere (neighborhood) in Venice, Italy. It should be distinguished from the Ca' d'Oro palazzo on the Grand Canal which is also called Santa Sofia palazzo."
+  },
+  {
+    "id": 9544,
+    "nombre": "Chiesa dell'Ospedaletto",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia Ospedaletto, o Santa Maria dei Derelitti, es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello.",
+    "notas_historicas_it": "La chiesa dell'Ospedaletto, o Santa Maria dei Derelitti, è un edificio religioso della città di Venezia, situato nel sestiere di Castello.",
+    "notas_historicas_en": "The Ospedaletto church, or Santa Maria dei Derelitti, is a religious building in the city of Venice, located in the Castello district."
+  },
+  {
+    "id": 9545,
+    "nombre": "Sant' Aponal",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Aponal era un lugar de culto católico, hoy desconsagrado, situado en el barrio de San Polo de la ciudad de Venecia.",
+    "notas_historicas_it": "La chiesa di Sant'Aponal era un luogo di culto cattolico, oggi sconsacrato, situato nel sestiere di San Polo della città di Venezia.",
+    "notas_historicas_en": "The church of Sant'Aponal was a Catholic place of worship, now deconsecrated, located in the San Polo district of the city of Venice."
+  },
+  {
+    "id": 9546,
+    "nombre": "Chiesa di San Felice",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Felice es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Cannaregio. Domina la fundación del mismo nombre y da nombre al campo vecino, a caballo entre la Strada Nova, y al Río que domina.",
+    "notas_historicas_it": "La chiesa di San Felice è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio. Si affaccia sulla fondamenta omonima e dà il nome al campo limitrofo, a cavallo della Strada Nova, e al Rio su cui si affaccia.",
+    "notas_historicas_en": "The church of San Felice is a religious building in the city of Venice, located in the Cannaregio district. It overlooks the foundation of the same name and gives its name to the neighboring field, straddling the Strada Nova, and to the Rio it overlooks."
+  },
+  {
+    "id": 9547,
+    "nombre": "Santa Maria del Pianto",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa María del Pianto, o de los Siete Dolores, y el convento relacionado son un complejo de edificios religiosos cerrados al culto en la ciudad de Venecia ubicado en el distrito de Castello en Fondamente Nove, en la parte norte de la ciudad.",
+    "notas_historicas_it": "La chiesa di Santa Maria del Pianto, o dei Sette Dolori, e il relativo convento sono un complesso di edifici religiosi chiusi al culto della città di Venezia situato nel sestiere di Castello sulle Fondamente Nove, nella parte settentrionale della città.",
+    "notas_historicas_en": "The church of Santa Maria del Pianto, or of the Seven Sorrows, and the related convent are a complex of religious buildings closed to worship in the city of Venice located in the Castello district on the Fondamente Nove, in the northern part of the city."
+  },
+  {
+    "id": 9548,
+    "nombre": "Chiesa di San Giorgio dei Greci",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giorgio dei Greci es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello en la calle della Madonna, cerca de la iglesia de San Zaccaria. Aislado, el campanario se alza hacia Rio dei Greci.",
+    "notas_historicas_it": "La chiesa di San Giorgio dei Greci è un edificio religioso della città di Venezia, situato nel sestiere di Castello in calle della Madonna, nelle vicinanze della chiesa di San Zaccaria. Isolato, verso il rio dei Greci si erge il campanile.",
+    "notas_historicas_en": "The church of San Giorgio dei Greci is a religious building in the city of Venice, located in the Castello district in calle della Madonna, near the church of San Zaccaria. Isolated, the bell tower stands towards the Rio dei Greci."
+  },
+  {
+    "id": 9549,
+    "nombre": "Chiesa dei Santi Apostoli",
+    "idioma_origen": "es",
+    "notas_historicas": "La Chiesa dei Santi Apostoli di Cristo, comúnmente llamada Santi Apostoli, es una iglesia católica del siglo VII ubicada en el sestiere de Cannaregio de la ciudad italiana de Venecia. Es una de las iglesias más antiguas de la ciudad y ha sufrido numerosos cambios desde su fundación.",
+    "notas_historicas_it": "La Chiesa dei Santi Apostoli di Cristo, comunemente chiamata Santi Apostoli, è una chiesa cattolica del VII secolo situata nel sestiere di Cannaregio della città italiana di Venezia. È una delle chiese più antiche della città e dalla sua fondazione ha subito numerosi rimaneggiamenti.",
+    "notas_historicas_en": "The Chiesa dei Santi Apostoli di Cristo, commonly called Santi Apostoli, is a 7th-century Catholic church located in the Cannaregio sestiere of the Italian city of Venice. It is one of the oldest churches in the city and has undergone numerous changes since its foundation."
+  },
+  {
+    "id": 9550,
+    "nombre": "Chiesa di San Zulian",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia de San Julián, conocido en el dialecto local como San Zulian, es un lugar de culto católico de Venecia, que pertenece a la parroquia de San Salvador. Ella es ubicada en el campo del sestiere de San Marco, no lejos de la plaza homónima y de la Merceria, la principal calle comercial de la ciudad.",
+    "notas_historicas_it": "La Chiesa di San Giuliano, conosciuta nel dialetto locale come San Zulian, è un luogo di culto cattolico di Venezia, che appartiene alla parrocchia di San Salvatore. Si trova nelle campagne del sestiere San Marco, non lontano dall'omonima piazza e dalla Merceria, la principale via dello shopping della città.",
+    "notas_historicas_en": "The Church of Saint Julian, known in the local dialect as Saint Zulian, is a Catholic place of worship in Venice, which belongs to the parish of Saint Savior. It is located in the countryside of the San Marco sestiere, not far from the homonymous square and Merceria, the main shopping street of the city."
+  },
+  {
+    "id": 9551,
+    "nombre": "Chiesa di San Lazzaro dei Mendicanti",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Lazzaro dei Mendicanti es un edificio religioso de Venecia, ubicado en el distrito de Castello, con vistas al río del mismo nombre.",
+    "notas_historicas_it": "La chiesa di San Lazzaro dei Mendicanti è un edificio religioso di Venezia, situato nel sestiere di Castello, affacciato sul rio omonimo.",
+    "notas_historicas_en": "The church of San Lazzaro dei Mendicanti is a religious building in Venice, located in the Castello district, overlooking the river of the same name."
+  },
+  {
+    "id": 9552,
+    "nombre": "Oratorio della Beata Vergine Addolorata",
+    "idioma_origen": "es",
+    "notas_historicas": "Atribuida tradicionalmente a las fundaciones de San Magno, fue reconstruida en el siglo XVI con la llegada de las monjas agustinas y dotada de fachada en el XVII. Suprimida en 1810, su altar pasó a Sant'Aponal y el edificio se reconvirtió en escuela naval y actual instituto escolar.",
+    "notas_historicas_it": "Tradizionalmente attribuito alla fondazione di San Magno, fu ricostruito nel XVI secolo con l'arrivo delle monache Agostiniane e dotato di facciata nel XVII secolo. Soppresso nel 1810, il suo altare passò a Sant'Aponal e l'edificio fu trasformato in scuola navale e attuale istituto scolastico.",
+    "notas_historicas_en": "Traditionally attributed to the foundations of San Magno, it was rebuilt in the 16th century with the arrival of the Augustinian nuns and provided with a façade in the 17th century. Suppressed in 1810, its altar went to Sant'Aponal and the building was converted into a naval school and current school institute."
+  },
+  {
+    "id": 9553,
+    "nombre": "Chiesa di San Fantin",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Fantin es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de San Marco, frente al Gran Teatro La Fenice y al lado del Ateneo Veneto.",
+    "notas_historicas_it": "La chiesa di San Fantin è un edificio religioso della città di Venezia, situato nel sestiere di San Marco, di fronte al Gran Teatro La Fenice e di fianco all'Ateneo Veneto.",
+    "notas_historicas_en": "The church of San Fantin is a religious building in the city of Venice, located in the San Marco district, in front of the Gran Teatro La Fenice and next to the Ateneo Veneto."
+  },
+  {
+    "id": 9554,
+    "nombre": "Chiesa di San Canciano",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Canciano o San Canziano es una iglesia de Venecia, situado en el barrio de Cannaregio y con vistas a la pequeña plaza del mismo nombre.",
+    "notas_historicas_it": "La chiesa di San Canciano o San Canziano è una chiesa di Venezia, situata nel sestiere di Cannaregio e affacciata sulla piccola piazza omonima.",
+    "notas_historicas_en": "The church of San Canciano or San Canziano is a church in Venice, located in the Cannaregio neighborhood and overlooking the small square of the same name."
+  },
+  {
+    "id": 9555,
+    "nombre": "Ex Chiesa di San Biagio",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Biagio, también conocida como San Biagio dei Marinai, es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello. La iglesia, a pesar de estar en el territorio del Patriarcado de Venecia, está sujeta al ordinariato militar de Italia.",
+    "notas_historicas_it": "La chiesa di San Biagio, anche nota come San Biagio dei Marinai, è un edificio religioso della città di Venezia, situato nel sestiere di Castello. La chiesa, nonostante si trovi nel territorio del Patriarcato di Venezia, è soggetta all'ordinariato militare per l'Italia.",
+    "notas_historicas_en": "The church of San Biagio, also known as San Biagio dei Marinai, is a religious building in the city of Venice, located in the Castello district. The church, despite being in the territory of the Patriarchate of Venice, is subject to the military ordinariate for Italy."
+  },
+  {
+    "id": 9556,
+    "nombre": "Chiesa di San Lio",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Lio es un edificio de culto en la ciudad de Venecia, ubicado en el distrito de Castello. Se encuentra en el campo del mismo nombre, en dirección Rialto-San Zaccaria.",
+    "notas_historicas_it": "La chiesa di San Lio è un edificio di culto della città di Venezia, situato nel sestiere di Castello. Sorge sull'omonimo campo, nella direttrice Rialto-San Zaccaria.",
+    "notas_historicas_en": "The church of San Lio is a building of worship in the city of Venice, located in the Castello district. It stands on the field of the same name, in the Rialto-San Zaccaria direction."
+  },
+  {
+    "id": 9557,
+    "nombre": "Chiesa di Santa Maria della Pieta",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de la Pietà o de Santa Maria della Visitazione es una Iglesia católica de la ciudad de Venecia, del barrio de Castello.",
+    "notas_historicas_it": "La Chiesa della Pietà o Santa Maria della Visitazione è una chiesa cattolica della città di Venezia, nel sestiere di Castello.",
+    "notas_historicas_en": "The Church of the Pietà or Santa Maria della Visitazione is a Catholic Church in the city of Venice, in the Castello neighborhood."
+  },
+  {
+    "id": 9558,
+    "nombre": "Chiesa di Santa Maria della Consolazione",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Maria della Fava, originalmente Santa Maria della Consolazione, es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello.",
+    "notas_historicas_it": "La chiesa di Santa Maria della Fava, originariamente Santa Maria della Consolazione, è un edificio religioso della città di Venezia, situato nel sestiere di Castello.",
+    "notas_historicas_en": "The church of Santa Maria della Fava, originally Santa Maria della Consolazione, is a religious building in the city of Venice, located in the Castello district."
+  },
+  {
+    "id": 9559,
+    "nombre": "Chiesa di San Silvestro",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Silvestro papa es un edificio religioso de la ciudad de Venecia, ubicado en el campo del mismo nombre en el distrito de San Polo cerca de Rialto.",
+    "notas_historicas_it": "La chiesa di San Silvestro papa è un edificio religioso della città di Venezia, situato nell'omonimo campo del sestiere di San Polo nei pressi di Rialto.",
+    "notas_historicas_en": "The church of San Silvestro papa is a religious building in the city of Venice, located in the campo of the same name in the San Polo district near Rialto."
+  },
+  {
+    "id": 9560,
+    "nombre": "Chiesa di San Martino Vescovo",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Martino es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello, no lejos del Arsenal de Venecia.",
+    "notas_historicas_it": "La chiesa di San Martino è un edificio religioso della città di Venezia, situato nel sestiere di Castello, non lontano dall'Arsenale di Venezia.",
+    "notas_historicas_en": "The church of San Martino is a religious building in the city of Venice, located in the Castello district, not far from the Arsenal of Venice."
+  },
+  {
+    "id": 9561,
+    "nombre": "Chiesa di Santa Maria Assunta",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de Santa Maria Assunta, conocida como I Gesuiti, es un edificio religioso en Venecia, en el norte de Italia. Se encuentra en el sestiere de Cannaregio, en el Campo dei Gesuiti, no lejos de las Fondamenta Nuove.",
+    "notas_historicas_it": "La chiesa di Santa Maria Assunta, detta dei Gesuiti, è un edificio religioso a Venezia, nel nord Italia. Si trova nel sestiere di Cannaregio, nel Campo dei Gesuiti, non lontano dalle Fondamenta Nuove.",
+    "notas_historicas_en": "The church of Santa Maria Assunta, known as I Gesuiti, is a religious building in Venice, northern Italy. It is located in the Cannaregio sestiere, in the Campo dei Gesuiti, not far from the Fondamenta Nuove."
+  },
+  {
+    "id": 9562,
+    "nombre": "Chiesa di San Giuseppe di Castello",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giuseppe di Castello es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello, cerca de los jardines napoleónicos. La iglesia forma parte de la asociación Chorus Venezia.",
+    "notas_historicas_it": "La chiesa di San Giuseppe di Castello è un edificio religioso della città di Venezia, situato nel sestiere di Castello, nelle vicinanze dei giardini Napoleonici. La chiesa fa parte dell'associazione Chorus Venezia.",
+    "notas_historicas_en": "The church of San Giuseppe di Castello is a religious building in the city of Venice, located in the Castello district, near the Napoleonic gardens. The church is part of the Chorus Venezia association."
+  },
+  {
+    "id": 9563,
+    "nombre": "San Giovanni Grisostomo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de san Juan Crisóstomo (san Giovanni Crisostomo en italiano) es un templo de culto católico situado en el barrio (sestiere) de Cannaregio, en la ciudad de Venecia.",
+    "notas_historicas_it": "La Chiesa di San Giovanni Crisostomo (San Giovanni Crisostomo in italiano) è un tempio di culto cattolico situato nel quartiere (sestiere) di Cannaregio, nella città di Venezia.",
+    "notas_historicas_en": "The Church of Saint John Chrysostom (San Giovanni Crisostomo in Italian) is a temple of Catholic worship located in the neighborhood (sestiere) of Cannaregio, in the city of Venice."
+  },
+  {
+    "id": 9564,
+    "nombre": "San Francesco della Vigna",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Francesco della Vigna es un edificio religioso de la ciudad de Venecia, situada en el Campo San Francesco della Vigna, en el sestiere de Castello, no lejos del Arsenale. Construida para los franciscanos, fue y es la segunda gran iglesia de la compañía tras la Basílica de Santa María dei Frari.",
+    "notas_historicas_it": "La chiesa di San Francesco della Vigna è un edificio religioso della città di Venezia, situato nel campo San Francesco della Vigna, nel sestiere di Castello, non lontano dall'Arsenale. Costruita per i francescani, era ed è la seconda chiesa più grande dell'azienda dopo la Basilica di Santa Maria dei Frari.",
+    "notas_historicas_en": "The church of San Francesco della Vigna is a religious building in the city of Venice, located in the Campo San Francesco della Vigna, in the Castello sestiere, not far from the Arsenale. Built for the Franciscans, it was and is the company's second large church after the Basilica of Santa Maria dei Frari."
+  },
+  {
+    "id": 9565,
+    "nombre": "Chiesa delle Cappuccine",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de los Capuchinos es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Cannaregio. La iglesia está dedicada a María y San Francisco, pero toma su nombre del convento que, construido a principios del siglo XVII, fue derribado tras las supresiones napoleónicas.",
+    "notas_historicas_it": "La chiesa delle Cappuccine è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio. La chiesa è dedicata a Maria e a san Francesco, ma prende il nome dal convento che, realizzato all'inizio del XVII secolo, fu demolito in seguito alle soppressioni napoleoniche.",
+    "notas_historicas_en": "The Capuchin church is a religious building in the city of Venice, located in the Cannaregio district. The church is dedicated to Mary and Saint Francis, but takes its name from the convent which, built at the beginning of the 17th century, was demolished following the Napoleonic suppressions."
+  },
+  {
+    "id": 9567,
+    "nombre": "Chiesa di San Bonaventura",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Buenaventura es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Cannaregio.",
+    "notas_historicas_it": "La chiesa di San Bonaventura è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio.",
+    "notas_historicas_en": "The church of San Bonaventura is a religious building in the city of Venice, located in the Cannaregio district."
+  },
+  {
+    "id": 9568,
+    "nombre": "Chiesa di San Simeon Piccolo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de los Santos Simeón y Judas (en italiano: Chiesa dei Santi Simeone e Giuda, coloquialmente San Simeon Piccolo, es un edificio religioso situado en el sestiere de Santa Croce, en el Gran Canal de Venecia, Italia, a la derecha del Palazzo Adoldo y frente a la estación de Venecia Santa Lucia.",
+    "notas_historicas_it": "La Chiesa dei Santi Simeone e Giuda (italiano: Chiesa dei Santi Simeone e Giuda, colloquialmente San Simeon Piccolo, è un edificio religioso situato nel sestiere di Santa Croce, sul Canal Grande a Venezia, in Italia, a destra di Palazzo Adolfo e di fronte alla stazione di Venezia Santa Lucia.",
+    "notas_historicas_en": "The Church of Saints Simeon and Jude (Italian: Chiesa dei Santi Simeone e Giuda, colloquially San Simeon Piccolo, is a religious building located in the Santa Croce sestiere, on the Grand Canal in Venice, Italy, to the right of Palazzo Adoldo and opposite Venice Santa Lucia station."
+  },
+  {
+    "id": 9569,
+    "nombre": "Oratorio di Santa Maria dell'Addolorata",
+    "idioma_origen": "es",
+    "notas_historicas": "Oratorio del siglo XVIII junto al Rio de la Crea (Cannaregio), erigido por el abate Francesco Zanutti y reabierto hacia 1840 para la enseñanza doctrinal. Secolarizado en el siglo XX, hoy acoge actividades culturales.",
+    "notas_historicas_it": "Oratorio del XVIII secolo presso il Rio de la Crea (Cannaregio), eretto dall'abate Francesco Zanutti e riaperto intorno al 1840 all'insegnamento dottrinale. Secolarizzato nel XX secolo, oggi ospita attività culturali.",
+    "notas_historicas_en": "18th century oratory next to the Rio de la Crea (Cannaregio), erected by Abbe Francesco Zanutti and reopened around 1840 for doctrinal teaching. Secularized in the 20th century, today it hosts cultural activities."
+  },
+  {
+    "id": 9570,
+    "nombre": "Santa Teresa",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Terese o iglesia de Santa Teresa es una iglesia de la ciudad de Venecia, ubicada en el distrito de Dorsoduro, cerca de la iglesia de San Nicolò dei Mendicoli, de la que es filial.",
+    "notas_historicas_it": "La chiesa delle Terese o chiesa di Santa Teresa è una chiesa della città di Venezia, situata nel sestiere di Dorsoduro, in prossimità della chiesa di San Nicolò dei Mendicoli, di cui è sussidiaria.",
+    "notas_historicas_en": "The Terese church or church of Santa Teresa is a church in the city of Venice, located in the Dorsoduro district, near the church of San Nicolò dei Mendicoli, of which it is a subsidiary."
+  },
+  {
+    "id": 9571,
+    "nombre": "Chiesa di San Simeone Profeta",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Simeone Profeta, comúnmente conocida como San Simeone Grande o San Simeone Grando, es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Santa Croce.",
+    "notas_historicas_it": "La chiesa di San Simeone Profeta, vulgo San Simeone Grande o San Simeon Grando, è un edificio religioso della città di Venezia, situato nel sestiere di Santa Croce.",
+    "notas_historicas_en": "The church of San Simeone Profeta, commonly known as San Simeone Grande or San Simeon Grando, is a religious building in the city of Venice, located in the Santa Croce district."
+  },
+  {
+    "id": 9572,
+    "nombre": "Chiesa di San Giovanni Evangelista",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giovanni Evangelista es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de San Polo.",
+    "notas_historicas_it": "La chiesa di San Giovanni Evangelista è un edificio religioso della città di Venezia, situato nel sestiere di San Polo.",
+    "notas_historicas_en": "The church of San Giovanni Evangelista is a religious building in the city of Venice, located in the San Polo district."
+  },
+  {
+    "id": 9573,
+    "nombre": "Chiesa di San Samuele",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia de San Samuel es un lugar de culto católico de Venecia, en el Italia del norte, ubicada en el campo homónimo del sestiere de San Marco, cerca de Palacio Grassi y Palacio Malpiero.",
+    "notas_historicas_it": "La Chiesa di San Samuele è un luogo di culto cattolico a Venezia, nel nord Italia, situato nell'omonimo campo del sestiere di San Marco, vicino a Palazzo Grassi e Palazzo Malpiero.",
+    "notas_historicas_en": "The Church of San Samuel is a place of Catholic worship in Venice, in northern Italy, located in the homonymous field of the sestiere of San Marco, near Palazzo Grassi and Palazzo Malpiero."
+  },
+  {
+    "id": 9574,
+    "nombre": "San Nicola da Tolentino",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de san Nicolò da Tolentino, normalmente conocida como los Tolentini, es un templo católico en Venecia, norte de Italia, sede de la orden de los teatinos en la ciudad.",
+    "notas_historicas_it": "La Chiesa di San Nicolò da Tolentino, comunemente detta dei Tolentini, è un tempio cattolico a Venezia, nel nord Italia, sede dell'ordine dei Teatini in città.",
+    "notas_historicas_en": "The Church of San Nicolò da Tolentino, commonly known as the Tolentini, is a Catholic temple in Venice, northern Italy, headquarters of the Theatine order in the city."
+  },
+  {
+    "id": 9575,
+    "nombre": "San Nicolò dei Mendicoli",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Nicolò dei Mendicoli es una iglesia en el sestiere veneciano de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di San Nicolò dei Mendicoli è una chiesa nel sestiere veneziano di Dorsoduro.",
+    "notas_historicas_en": "The church of San Nicolò dei Mendicoli is a church in the Venetian sestiere of Dorsoduro."
+  },
+  {
+    "id": 9576,
+    "nombre": "San Cassiano",
+    "idioma_origen": "es",
+    "notas_historicas": "San Cassiano es una iglesia católica romana del siglo XIV en el sestiere de San Polo de la ciudad italiana de Venecia. Está ubicada en el Campo San Cassiano, sitio del primer teatro de ópera público del mundo, al oeste del Puente de Rialto y está abierta al público de martes a sábado por la mañana.",
+    "notas_historicas_it": "San Cassiano è una chiesa cattolica romana del XIV secolo nel sestiere San Polo della città italiana di Venezia. Si trova in Campo San Cassiano, sede del primo teatro lirico pubblico al mondo, a ovest del Ponte di Rialto ed è aperto al pubblico dal martedì al sabato mattina.",
+    "notas_historicas_en": "San Cassiano is a 14th-century Roman Catholic church in the San Polo sestiere of the Italian city of Venice. It is located on Campo San Cassiano, site of the world's first public opera house, west of the Rialto Bridge and is open to the public from Tuesday to Saturday mornings."
+  },
+  {
+    "id": 9577,
+    "nombre": "Chiesa del Nome di Gesù",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia del Nombre de Jesús es un edificio religioso de la ciudad de Venecia, ubicado en el barrio de Santa Croce, entre el primer tramo del Ponte della Libertà y la iglesia de Sant'Andrea della Zirada.",
+    "notas_historicas_it": "La chiesa del Nome di Gesù è un edificio religioso della città di Venezia, situato nel sestiere di Santa Croce, tra il primo tratto del Ponte della Libertà e la chiesa di Sant'Andrea della Zirada.",
+    "notas_historicas_en": "The church of the Name of Jesus is a religious building in the city of Venice, located in the Santa Croce district, between the first stretch of the Ponte della Libertà and the church of Sant'Andrea della Zirada."
+  },
+  {
+    "id": 9578,
+    "nombre": "San Giovanni Decollato",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giovanni Battista Decollato, comúnmente conocida como San Zan Degolà, es un edificio religioso de Venecia, ubicado en el distrito de Santa Croce.",
+    "notas_historicas_it": "La chiesa di San Giovanni Battista Decollato, vulgo San Zan Degolà, è un edificio religioso di Venezia, situato nel sestiere di Santa Croce.",
+    "notas_historicas_en": "The church of San Giovanni Battista Decollato, commonly known as San Zan Degolà, is a religious building in Venice, located in the Santa Croce district."
+  },
+  {
+    "id": 9579,
+    "nombre": "Chiesa di San Polo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Polo es un edificio religioso de la ciudad de Venecia (Italia), situado en el sestiere o distrito de San Polo, en el homónimo campo. Pertenece a la diócesis del Patriarcado de Venecia. Está construida en estilo gótico.",
+    "notas_historicas_it": "La chiesa di San Polo è un edificio religioso della città di Venezia (Italia), situato nel sestiere o quartiere di San Polo, nel campo omonimo. Appartiene alla diocesi del Patriarcato di Venezia. È costruito in stile gotico.",
+    "notas_historicas_en": "The church of San Polo is a religious building in the city of Venice (Italy), located in the sestiere or district of San Polo, in the homonymous field. It belongs to the diocese of the Patriarchate of Venice. It is built in Gothic style."
+  },
+  {
+    "id": 9580,
+    "nombre": "Chiesa di San Pantalon",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia de San Pantaleón es un edificio religioso situado en Campo San Pantalon en el sestiere de Dorsoduro, perteneciente al patriarcado de Venecia. La última reconstrucción se inició en 1668, consagrándose en 1745.",
+    "notas_historicas_it": "La Chiesa di San Pantaleón è un edificio religioso situato in Campo San Pantalon nel sestiere Dorsoduro, appartenente al Patriarcato di Venezia. L'ultima ricostruzione iniziò nel 1668, e fu consacrata nel 1745.",
+    "notas_historicas_en": "The Church of San Pantaleón is a religious building located in Campo San Pantalon in the Dorsoduro sestiere, belonging to the Patriarchate of Venice. The last reconstruction began in 1668, and was consecrated in 1745."
+  },
+  {
+    "id": 9581,
+    "nombre": "Chiesa di Santo Stefano",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Esteban es un gran edificio religioso de Venecia, en el extremo septentrional de campo Santo Stefano, en el sestiere de San Marco, no lejos del puente de la Academia.",
+    "notas_historicas_it": "La Chiesa di Santo Stefano è un grande edificio religioso di Venezia, all'estremità settentrionale di Campo Santo Stefano, nel sestiere San Marco, non lontano dal Ponte dell'Accademia.",
+    "notas_historicas_en": "The Church of Saint Stephen is a large religious building in Venice, at the northern end of Campo Santo Stefano, in the San Marco sestiere, not far from the Accademia Bridge."
+  },
+  {
+    "id": 9582,
+    "nombre": "Chiesa di Sant'Alvise",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Alvise es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Cannaregio, con vistas al campo del mismo nombre. La iglesia forma parte de la asociación Chorus Venezia.",
+    "notas_historicas_it": "La chiesa di Sant'Alvise è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio, affacciato nel campo omonimo. La chiesa fa parte dell'associazione Chorus Venezia.",
+    "notas_historicas_en": "The church of Sant'Alvise is a religious building in the city of Venice, located in the Cannaregio district, overlooking the campo of the same name. The church is part of the Chorus Venezia association."
+  },
+  {
+    "id": 9583,
+    "nombre": "La Maddalena",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de Santa María Magdalena (en italiano: chiesa di Santa Maria Maddalena, conocida habitualmente como La Maddalena, es una iglesia de Venecia situada en el sestiere de Cannaregio, que constituye uno de los ejemplos más conocidos de la arquitectura neoclásica veneciana.",
+    "notas_historicas_it": "La Chiesa di Santa Maria Maddalena (italiano: chiesa di Santa Maria Maddalena, comunemente conosciuta come La Maddalena, è una chiesa di Venezia situata nel sestiere di Cannaregio, che è uno degli esempi più noti di architettura neoclassica veneziana.",
+    "notas_historicas_en": "The Church of Saint Mary Magdalene (Italian: chiesa di Santa Maria Maddalena, commonly known as La Maddalena, is a church in Venice located in the Cannaregio sestiere, which is one of the best-known examples of Venetian neoclassical architecture."
+  },
+  {
+    "id": 9584,
+    "nombre": "Chiesa di San Vidal",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Vidal es una iglesia de la ciudad de Venecia, situada en el barrio de San Marco, no lejos del puente de la Academia. Pertenece a la asociación Chorus Venezia.",
+    "notas_historicas_it": "La chiesa di San Vidal è una chiesa della città di Venezia, situata nel quartiere San Marco, non lontano dal Ponte dell'Accademia. Fa parte dell'associazione Chorus Venezia.",
+    "notas_historicas_en": "The church of San Vidal is a church in the city of Venice, located in the San Marco neighborhood, not far from the Accademia Bridge. It belongs to the Chorus Venezia association."
+  },
+  {
+    "id": 9585,
+    "nombre": "Chiesa di Sant'Agnese",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Agnese es un edificio religioso de la ciudad de Venecia ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di Sant'Agnese è un edificio religioso della città di Venezia situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of Sant'Agnese is a religious building in the city of Venice located in the Dorsoduro district."
+  },
+  {
+    "id": 9586,
+    "nombre": "Chiesa di San Sebastian",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Sebastián es un edificio religioso que pertenece a la diócesis del Patriarcado de Venecia; se encuentra en el sestiere de Dorsoduro. La construcción comenzó en 1506, acabándose en 1548; fue consagrada en el año 1562 y pertenece al estilo renacentista.",
+    "notas_historicas_it": "La chiesa di San Sebastiano è un edificio religioso che appartiene alla diocesi del Patriarcato di Venezia; Si trova nel sestiere di Dorsoduro. La costruzione iniziò nel 1506 e terminò nel 1548; Fu consacrata nel 1562 e appartiene allo stile rinascimentale.",
+    "notas_historicas_en": "The church of San Sebastian is a religious building that belongs to the diocese of the Patriarchate of Venice; It is located in the Dorsoduro sestiere. Construction began in 1506, finishing in 1548; It was consecrated in 1562 and belongs to the Renaissance style."
+  },
+  {
+    "id": 9587,
+    "nombre": "San Raffaele Arcangelo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia del Arcángel Rafael es un edificio italiano destinado al culto cristiano, situado en el sestiere de Dorsoduro de Venecia.",
+    "notas_historicas_it": "La Chiesa dell'Arcangelo Raffaele è un edificio italiano destinato al culto cristiano, situato nel sestiere Dorsoduro di Venezia.",
+    "notas_historicas_en": "The Church of the Archangel Raphael is an Italian building intended for Christian worship, located in the Dorsoduro sestiere of Venice."
+  },
+  {
+    "id": 9588,
+    "nombre": "Chiesa di San Giobbe",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Job es una iglesia de culto católico de Venecia, dedicada al santo Job. Se encuentra en el barrio Cannaregio, con vistas al campo y al río del mismo nombre ; es conocida como Sant'Agiopo en Venecia; está ubicada en la margen izquierda del canal de Cannaregio muy cerca del Ponte dei Tre Archi.",
+    "notas_historicas_it": "La Chiesa di San Giobbe è una chiesa di culto cattolico a Venezia, dedicata a San Giobbe. Si trova nel sestiere di Cannaregio, affacciato sulla campagna e sull'omonimo fiume; A Venezia è conosciuto come Sant'Agiopo; Si trova sulla sponda sinistra del canale di Cannaregio molto vicino al Ponte dei Tre Archi.",
+    "notas_historicas_en": "The Church of Saint Job is a church of Catholic worship in Venice, dedicated to Saint Job. It is located in the Cannaregio neighborhood, overlooking the countryside and the river of the same name; It is known as Sant'Agiopo in Venice; It is located on the left bank of the Cannaregio canal very close to the Ponte dei Tre Archi."
+  },
+  {
+    "id": 9589,
+    "nombre": "Chiesa degli Ognissanti",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Ognissanti, o iglesia de Ognissanti, es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di Ognissanti, o chiesa degli Ognissanti, è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of Ognissanti, or church of Ognissanti, is a religious building in the city of Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9590,
+    "nombre": "Chiesa di Santa Maria di Nazareth",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia de Santa María de Nazareth o Iglesia de los Descalzos es una iglesia de la ciudad de Venecia, de principios del siglo XVIII, obra de Baldassare Longhena, situada en el sestiere del Cannaregio, en las proximidades de la estación de Venecia Santa Lucia.",
+    "notas_historicas_it": "La Chiesa di Santa Maria di Nazareth o Chiesa degli Scalzi è una chiesa della città di Venezia, degli inizi del XVIII secolo, opera di Baldassarre Longhena, situata nel sestiere di Cannaregio, vicino alla stazione di Venezia Santa Lucia.",
+    "notas_historicas_en": "The Church of Saint Mary of Nazareth or Church of the Barefoot is a church in the city of Venice, from the early 18th century, the work of Baldassare Longhena, located in the Cannaregio sestiere, near the Venice Santa Lucia station."
+  },
+  {
+    "id": 9591,
+    "nombre": "San Barnaba",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Barnaba es una iglesia de la ciudad de Venecia ubicado en el campo del mismo nombre, en el distrito de Dorsoduro, no lejos de Ca' Rezzonico y el Ponte dei Pugni.",
+    "notas_historicas_it": "La chiesa di San Barnaba è una chiesa della città di Venezia situata nel campo omonimo, nel sestiere Dorsoduro, non lontano da Ca' Rezzonico e dal Ponte dei Pugni.",
+    "notas_historicas_en": "The church of San Barnaba is a church in the city of Venice located in the field of the same name, in the Dorsoduro district, not far from Ca' Rezzonico and the Ponte dei Pugni."
+  },
+  {
+    "id": 9592,
+    "nombre": "Chiesa di San Leonardo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Leonardo es un edificio religioso de la ciudad de Venecia situado en el barrio de Cannaregio a lo largo de la Strada Nova.",
+    "notas_historicas_it": "La chiesa di San Leonardo è un edificio religioso della città di Venezia situato nel sestiere di Cannaregio lungo la Strada Nova.",
+    "notas_historicas_en": "The church of San Leonardo is a religious building in the city of Venice located in the Cannaregio neighborhood along Strada Nova."
+  },
+  {
+    "id": 9593,
+    "nombre": "Chiesa di San Giacomo dall'Orio",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Giacomo dall'Orio es una iglesia ubicada en el medio de un distrito residencial de Venecia. En la iglesia de San Giacomo dall'Orio se conserva la tumba de uno de los más grandes pintores de la historia del arte italiano Giambattista Pittoni que murió en Venecia el 6 de noviembre de 1767.",
+    "notas_historicas_it": "La chiesa di San Giacomo dall'Orio è una chiesa situata al centro di un quartiere residenziale di Venezia. Nella chiesa di San Giacomo dall'Orio è conservata la tomba di uno dei più grandi pittori della storia dell'arte italiana, Giambattista Pittoni, morto a Venezia il 6 novembre 1767.",
+    "notas_historicas_en": "The church of San Giacomo dall'Orio is a church located in the middle of a residential district of Venice. The tomb of one of the greatest painters in the history of Italian art, Giambattista Pittoni, who died in Venice on November 6, 1767, is preserved in the church of San Giacomo dall'Orio."
+  },
+  {
+    "id": 9594,
+    "nombre": "Chiesa San Marcuola",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Marcuola o iglesia de los santos Ermagora y Fortunato es un edificio religioso de Venecia situado en el barrio de Cannaregio y con vistas al Gran Canal, justo enfrente del Fondaco dei Turchi.",
+    "notas_historicas_it": "La chiesa di San Marcuola o chiesa dei santi Ermagora e Fortunato è un edificio religioso di Venezia situato nel sestiere di Cannaregio e affacciato sul Canal Grande, proprio di fronte al Fondaco dei Turchi.",
+    "notas_historicas_en": "The church of San Marcuola or church of saints Ermagora and Fortunato is a religious building in Venice located in the Cannaregio district and overlooking the Grand Canal, right in front of the Fondaco dei Turchi."
+  },
+  {
+    "id": 9595,
+    "nombre": "Chiesa dei Santi Geremia e Lucia",
+    "idioma_origen": "es",
+    "notas_historicas": "San Geremia, también llamada iglesia de los santos Jeremías y Lucía es un templo de culto católico en Venecia, que se encuentra en el sestiere de Cannaregio.",
+    "notas_historicas_it": "San Geremia, detta anche Chiesa dei Santi Geremia e Lucia, è un tempio di culto cattolico di Venezia, situato nel sestiere di Cannaregio.",
+    "notas_historicas_en": "San Geremia, also called the Church of Saints Jeremiah and Lucy, is a temple of Catholic worship in Venice, located in the Cannaregio sestiere."
+  },
+  {
+    "id": 9596,
+    "nombre": "Chiesa di San Stae",
+    "idioma_origen": "es",
+    "notas_historicas": "San Stae es una iglesia en el centro de Venecia, en el sestiere de Santa Croce.",
+    "notas_historicas_it": "San Stae è una chiesa nel centro di Venezia, nel sestiere di Santa Croce.",
+    "notas_historicas_en": "San Stae is a church in the center of Venice, in the Santa Croce sestiere."
+  },
+  {
+    "id": 9597,
+    "nombre": "Santa Maria dei Carmini",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Maria dei Carmini, también llamada Santa Maria del Carmelo o comúnmente \"i Carmini\" es una iglesia en Venecia, ubicada en el distrito de Dorsoduro y con vistas al Campo dei Carmini.",
+    "notas_historicas_it": "La chiesa di Santa Maria dei Carmini, anche chiamata Santa Maria del Carmelo o comunemente \"i Carmini\" è una chiesa di Venezia, ubicata nel sestiere di Dorsoduro e affacciata su campo dei Carmini.",
+    "notas_historicas_en": "The church of Santa Maria dei Carmini, also called Santa Maria del Carmelo or commonly \"i Carmini\" is a church in Venice, located in the Dorsoduro district and overlooking Campo dei Carmini."
+  },
+  {
+    "id": 9598,
+    "nombre": "San Michele in Isola",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Michele in Isola también conocida como San Michele di Murano dada su proximidad a la isla de Murano, es un edificio religioso de Venecia, ubicado en la isla de San Michele.",
+    "notas_historicas_it": "La chiesa di San Michele in Isola detta anche San Michele di Murano vista la vicinanza all'isola di Murano, è un edificio religioso di Venezia, situato sull'isola di San Michele.",
+    "notas_historicas_en": "The church of San Michele in Isola also known as San Michele di Murano given its proximity to the island of Murano, is a religious building in Venice, located on the island of San Michele."
+  },
+  {
+    "id": 9599,
+    "nombre": "Madonna dell'Orto",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de la Madonna dell'Orto se encuentra en Venecia, en el sestiere de Cannaregio.",
+    "notas_historicas_it": "La chiesa della Madonna dell'Orto si trova a Venezia, nel sestiere di Cannaregio.",
+    "notas_historicas_en": "The church of the Madonna dell'Orto is located in Venice, in the Cannaregio sestiere."
+  },
+  {
+    "id": 9600,
+    "nombre": "Chiesa di San Beneto",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia de San Benito es un lugar de culto católico ubicado en Venecia, en el norte de Italia. En el dialecto veneciano se la conoce generalmente como Iglesia de San Beneto, de la que también deriva el nombre de la plaza que tiene enfrente, Campo San Beneto.",
+    "notas_historicas_it": "La Chiesa di San Benedetto è un luogo di culto cattolico situato a Venezia, nel nord Italia. Nel dialetto veneziano è generalmente conosciuta come Chiesa di San Beneto, da cui deriva anche il nome della piazza antistante, Campo San Beneto.",
+    "notas_historicas_en": "The Church of Saint Benedict is a place of Catholic worship located in Venice, northern Italy. In the Venetian dialect it is generally known as the Church of San Beneto, from which the name of the square in front of it, Campo San Beneto, also derives."
+  },
+  {
+    "id": 9601,
+    "nombre": "Chiesa di San Maurizio",
+    "idioma_origen": "es",
+    "notas_historicas": "La Iglesia de San Mauricio es una iglesia, actualmente desconsagrada, de estilo neoclásico, ubicada en Venecia, en el sestiere de San Marco, en el campo homónimo. Su interior alberga el Museo de la música, vinculado al barroco veneciano.",
+    "notas_historicas_it": "La Chiesa di San Marco è una chiesa, attualmente sconsacrata, di stile neoclassico, situata a Venezia, nel sestiere di San Marco, nel campo omonimo. Al suo interno ospita il Museo della Musica, legato al Barocco veneziano.",
+    "notas_historicas_en": "The Church of San Marco is a church, currently deconsecrated, of neoclassical style, located in Venice, in the sestiere of San Marco, in the homonymous field. Its interior houses the Music Museum, linked to the Venetian Baroque."
+  },
+  {
+    "id": 9602,
+    "nombre": "Chiesa dello Spirito Santo",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia del Espíritu Santo es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa dello Spirito Santo è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of the Holy Spirit is a religious building in the city of Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9603,
+    "nombre": "Chiesa di Santa Maria della Visitazione",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Maria della Visitazione es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di Santa Maria della Visitazione è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of Santa Maria della Visitazione is a religious building in the city of Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9604,
+    "nombre": "Chiesa di San Lorenzo",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Lorenzo es una iglesia de la ciudad de Venecia, en el distrito de Castello ; formaba parte, junto con la capilla de San Sebastián, del monasterio benedictino femenino del mismo nombre. Hoy domina el campo que lleva el mismo nombre, no lejos de la iglesia de San Zacarías.",
+    "notas_historicas_it": "La chiesa di San Lorenzo è una chiesa della città di Venezia, nel sestiere di Castello; Faceva parte, insieme alla cappella di San Sebastián, dell'omonimo monastero benedettino femminile. Oggi domina il campo omonimo, non lontano dalla chiesa di San Zaccaria.",
+    "notas_historicas_en": "The church of San Lorenzo is a church in the city of Venice, in the Castello district; It was part, along with the chapel of San Sebastián, of the female Benedictine monastery of the same name. Today it dominates the field that bears the same name, not far from the church of Saint Zacharias."
+  },
+  {
+    "id": 9605,
+    "nombre": "Chiesa di Saint George",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Jorge es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di Saint George è un edificio religioso della città di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of Saint George is a religious building in the city of Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9606,
+    "nombre": "Chiesa di San Giovanni di Malta",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giovanni di Malta o San Giovanni al Tempio o también dei Furlani es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Castello.",
+    "notas_historicas_it": "La chiesa di San Giovanni di Malta o San Giovanni al Tempio o anche dei Furlani è un edificio religioso della città di Venezia, situato nel sestiere di Castello.",
+    "notas_historicas_en": "The church of San Giovanni di Malta or San Giovanni al Tempio or also dei Furlani is a religious building in the city of Venice, located in the Castello district."
+  },
+  {
+    "id": 9607,
+    "nombre": "Chiesa di Sant'Antonin",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Antonino mártir, comúnmente conocida como Sant'Antonin, es un edificio religioso de la ciudad de Venecia ubicado en el distrito de Castello, a lo largo de la salizada del mismo nombre.",
+    "notas_historicas_it": "La chiesa di Sant'Antonino martire, vulgo Sant'Antonin, è un edificio religioso della città di Venezia situato nel sestiere di Castello, lungo la salizada omonima.",
+    "notas_historicas_en": "The church of Sant'Antonino martyr, commonly known as Sant'Antonin, is a religious building in the city of Venice located in the Castello district, along the salizada of the same name."
+  },
+  {
+    "id": 9608,
+    "nombre": "Chiesa di San Francesco di Paola",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Francesco di Paola es un edificio religioso de Venecia, ubicado en el distrito de Castello. Tiene vistas a Via Garibaldi.",
+    "notas_historicas_it": "La chiesa di San Francesco di Paola è un edificio religioso di Venezia, situato nel sestiere di Castello. Si affaccia lungo Via Garibaldi.",
+    "notas_historicas_en": "The church of San Francesco di Paola is a religious building in Venice, located in the Castello district. It overlooks Via Garibaldi."
+  },
+  {
+    "id": 9609,
+    "nombre": "Chiesa di San Gallo",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Gallo es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de San Marco, no lejos de la Piazza San Marco.",
+    "notas_historicas_it": "La chiesa di San Gallo è un edificio religioso della città di Venezia, situato nel sestiere di San Marco, non lontano da Piazza San Marco.",
+    "notas_historicas_en": "The church of San Gallo is a religious building in the city of Venice, located in the San Marco district, not far from Piazza San Marco."
+  },
+  {
+    "id": 9610,
+    "nombre": "Chiesa di San Giovanni Nuovo",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giovanni Nuovo es un edificio religioso de la ciudad de Venecia, ubicado en el campo del mismo nombre, en el distrito de Castello, no lejos de la Piazza San Marco.",
+    "notas_historicas_it": "La chiesa di San Giovanni Nuovo è un edificio religioso della città di Venezia, situato nel campo omonimo, nel sestiere di Castello, poco distante da Piazza San Marco.",
+    "notas_historicas_en": "The church of San Giovanni Nuovo is a religious building in the city of Venice, located in the campo of the same name, in the Castello district, not far from Piazza San Marco."
+  },
+  {
+    "id": 9611,
+    "nombre": "Chiesa di Sant'Eufemia",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Sant'Eufemia es un edificio religioso en la ciudad de Venecia en la isla de Giudecca.",
+    "notas_historicas_it": "La chiesa di Sant'Eufemia è un edificio religioso della città di Venezia sull'isola della Giudecca.",
+    "notas_historicas_en": "The church of Sant'Eufemia is a religious building in the city of Venice on the island of Giudecca."
+  },
+  {
+    "id": 9612,
+    "nombre": "Chiesa di Santa Maria Mater Domini",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Maria Mater Domini es un edificio religioso católico de la ciudad de Venecia, ubicado en el distrito de Santa Croce.",
+    "notas_historicas_it": "La chiesa di Santa Maria Mater Domini è un edificio religioso cattolico della città di Venezia, situato nel sestiere di Santa Croce.",
+    "notas_historicas_en": "The church of Santa Maria Mater Domini is a Catholic religious building in the city of Venice, located in the Santa Croce district."
+  },
+  {
+    "id": 9613,
+    "nombre": "Chiesa di Santa Maria delle Penitenti",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de Santa María de los Penitentes es un templo de culto católico de Venecia, dedicado a santa María de los Penitentes.",
+    "notas_historicas_it": "La chiesa di Santa María de los Penitentes è un tempio di culto cattolico a Venezia, dedicato a Santa Maria dei Penitenti.",
+    "notas_historicas_en": "The church of Santa María de los Penitentes is a temple of Catholic worship in Venice, dedicated to Saint Mary of the Penitents."
+  },
+  {
+    "id": 9614,
+    "nombre": "Chiesa di Santa Croce degli Armeni",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de Santa Croce degli Armeni es un edificio religioso armenio-católico en la ciudad de Venecia, ubicado en el distrito de San Marco, no lejos de la Piazza San Marco.",
+    "notas_historicas_it": "La chiesa di Santa Croce degli Armeni è un edificio religioso armeno-cattolico della città di Venezia, situato nel sestiere di San Marco, non lontano da Piazza San Marco.",
+    "notas_historicas_en": "The church of Santa Croce degli Armeni is an Armenian-Catholic religious building in the city of Venice, located in the San Marco district, not far from Piazza San Marco."
+  },
+  {
+    "id": 9615,
+    "nombre": "Chiesa delle Eremite",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia del Eremita es un lugar de culto católico en la ciudad de Venecia, ubicada en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa delle Eremite è un luogo di culto cattolico della città di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of the Eremite is a Catholic place of worship in the city of Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9616,
+    "nombre": "Chiesa di San Marziale",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Marziale o San Marciliano es un edificio religioso de la ciudad de Venecia, ubicado en el distrito de Cannaregio.",
+    "notas_historicas_it": "La chiesa di San Marziale ovvero San Marcilliano è un edificio religioso della città di Venezia, situato nel sestiere di Cannaregio.",
+    "notas_historicas_en": "The church of San Marziale or San Marcilliano is a religious building in the city of Venice, located in the Cannaregio district."
+  },
+  {
+    "id": 9617,
+    "nombre": "Chiesa di Cristo Re alla Celestia",
+    "idioma_origen": "es",
+    "notas_historicas": "Área del histórico complejo de Santa Maria Assunta della Celestia en Castello (fundado en 1119 y reconstruido en el siglo XVII tras el incendio del Arsenal de 1569). Suprimido en 1810, parte del conjunto conventual se conserva integrado en usos civiles y educativos.",
+    "notas_historicas_it": "Area del complesso storico di Santa Maria Assunta della Celestia in Castello (fondato nel 1119 e ricostruito nel XVII secolo dopo l'incendio dell'Arsenale del 1569). Soppresso nel 1810, si conserva parte del complesso conventuale integrato con usi civili ed educativi.",
+    "notas_historicas_en": "Area of ​​the historic complex of Santa Maria Assunta della Celestia in Castello (founded in 1119 and rebuilt in the 17th century after the Arsenal fire of 1569). Suppressed in 1810, part of the convent complex is preserved integrated into civil and educational uses."
+  },
+  {
+    "id": 9618,
+    "nombre": "Chiesa di San Giovanni Elemosinario",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giovanni Elemosinario se encuentra en Venecia, en el barrio de San Polo, en la zona del mercado de Rialto.",
+    "notas_historicas_it": "La chiesa di San Giovanni Elemosinario si trova a Venezia, nel sestiere di San Polo, nella zona del mercato a Rialto.",
+    "notas_historicas_en": "The church of San Giovanni Elemosinario is located in Venice, in the San Polo district, in the Rialto market area."
+  },
+  {
+    "id": 9619,
+    "nombre": "Ex chiesa di Santa Maria Ausiliatrice (vulgo San Gioacchin)",
+    "idioma_origen": "es",
+    "notas_historicas": "De origen medieval y renovada en el siglo XVIII bajo la advocación de Santa Maria, fue suprimida durante el periodo napoleónico sin volver a abrirse al culto. A finales del siglo XX fue restaurada para albergar una sala de exposiciones en la antigua iglesia y una residencia de estudiantes en el hospicio anexo.",
+    "notas_historicas_it": "Di origine medievale e ristrutturata nel XVIII secolo sotto la dedicazione di Santa Maria, fu soppressa durante il periodo napoleonico senza essere riaperta al culto. Alla fine del XX secolo fu restaurato per ospitare una sala espositiva nell'antica chiesa e una residenza studentesca nell'annesso ospizio.",
+    "notas_historicas_en": "Of medieval origin and renovated in the 18th century under the dedication of Santa Maria, it was suppressed during the Napoleonic period without being reopened to worship. At the end of the 20th century it was restored to house an exhibition hall in the old church and a student residence in the annexed hospice."
+  },
+  {
+    "id": 9620,
+    "nombre": "Chiesa dei santi Rocco e Margherita",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de San Esteban es un gran edificio religioso de Venecia, en el extremo septentrional de campo Santo Stefano, en el sestiere de San Marco, no lejos del puente de la Academia.",
+    "notas_historicas_it": "La Chiesa di Santo Stefano è un grande edificio religioso di Venezia, all'estremità settentrionale di Campo Santo Stefano, nel sestiere San Marco, non lontano dal Ponte dell'Accademia.",
+    "notas_historicas_en": "The Church of Saint Stephen is a large religious building in Venice, at the northern end of Campo Santo Stefano, in the San Marco sestiere, not far from the Accademia Bridge."
+  },
+  {
+    "id": 9621,
+    "nombre": "Oratorio dell'Annunziata",
+    "idioma_origen": "en",
+    "notas_historicas": "San Angelo degli Zoppi es un oratorio o sala de oración de estilo gótico, ubicado en Campo Sant'Angelo en el Sestiere de San Marco, en Venecia, Italia.",
+    "notas_historicas_it": "San Angelo degli Zoppi è un oratorio o sala di preghiera in stile gotico, situato in Campo Sant'Angelo nel Sestiere di San Marco, a Venezia, Italia.",
+    "notas_historicas_en": "San Angelo degli Zoppi is a Gothic-style oratory or prayer hall, located in Campo Sant'Angelo in the Sestiere of San Marco, in Venice, Italy."
+  },
+  {
+    "id": 9622,
+    "nombre": "Oratorio della Madre di Dio",
+    "idioma_origen": "es",
+    "notas_historicas": "Antiguo oratorio del conjunto asistencial Contarini en San Giobbe (Cannaregio), autorizado en 1512 por el capítulo de San Geremia para celebrar misas en favor de los acogidos del hospicio contiguo.",
+    "notas_historicas_it": "Ex oratorio del complesso di cura Contarini a San Giobbe (Cannaregio), autorizzato nel 1512 dal capitolo di San Geremia a celebrare messe per gli ospitati nell'attiguo ospizio.",
+    "notas_historicas_en": "Former oratory of the Contarini care complex in San Giobbe (Cannaregio), authorized in 1512 by the chapter of San Geremia to celebrate masses for those sheltered in the adjacent hospice."
+  },
+  {
+    "id": 9623,
+    "nombre": "Chiesa di San Giovanni Battista ai Catecumeni",
+    "idioma_origen": "it",
+    "notas_historicas": "La iglesia de San Giovanni Battista ai Catecumeni comúnmente llamada dei Catecumeni es un edificio religioso de Venecia ubicado en el distrito de Dorsoduro.",
+    "notas_historicas_it": "La chiesa di San Giovanni Battista ai Catecumeni comunemente chiamata dei Catecumeni è un edificio religioso di Venezia situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The church of San Giovanni Battista ai Catechumeni commonly called dei Catechumeni is a religious building in Venice located in the Dorsoduro district."
+  },
+  {
+    "id": 9624,
+    "nombre": "Cappella di San Vio",
+    "idioma_origen": "es",
+    "notas_historicas": "La chiesa di San Vio era un edificio religioso di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_it": "La Chiesa di San Vio era un edificio religioso di Venezia, situato nel sestiere di Dorsoduro.",
+    "notas_historicas_en": "The Chiesa di San Vio was a religious building in Venice, located in the Dorsoduro district."
+  },
+  {
+    "id": 9625,
+    "nombre": "cappella del corpo di San Marco",
+    "idioma_origen": "es",
+    "notas_historicas": "Capilla histórica en el entorno de San Francesco della Vigna (Castello), erigida según la tradición veneciana en el lugar donde un ángel anunció a San Marcos el futuro reposo de su cuerpo en la laguna ('Pax tibi Marce').",
+    "notas_historicas_it": "Storica cappella nella zona di San Francesco della Vigna ( Castello), eretta secondo la tradizione veneziana nel luogo in cui un angelo annunciò a San Marco il futuro riposo del suo corpo in laguna (\"Pax tibi Marce\").",
+    "notas_historicas_en": "Historic chapel in the area of ​​San Francesco della Vigna (Castello), erected according to Venetian tradition in the place where an angel announced to Saint Mark the future repose of his body in the lagoon ('Pax tibi Marce')."
+  },
+  {
+    "id": 9626,
+    "nombre": "Oratorio Briati",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundado en 1752 por el célebre maestro vidriero Giuseppe Briati como hospicio para doce viudas de artesanos del vidrio de Murano. El conjunto conserva su estructura conventual con claustro y un oratorio interior dedicado a San Giuseppe.",
+    "notas_historicas_it": "Fondata nel 1752 dal famoso maestro vetraio Giuseppe Briati come ospizio per dodici vedove di artigiani del vetro di Murano. Il complesso conserva la struttura conventuale con chiostro e oratorio interno dedicato a San Giuseppe.",
+    "notas_historicas_en": "Founded in 1752 by the famous master glassmaker Giuseppe Briati as a hospice for twelve widows of Murano glass artisans. The complex preserves its convent structure with cloister and an interior oratory dedicated to San Giuseppe."
+  },
+  {
+    "id": 9627,
+    "nombre": "Le Zitelle",
+    "idioma_origen": "es",
+    "notas_historicas": "La iglesia de Santa María de la Presentación, llamada comúnmente iglesia de las Zitelle, es una iglesia situada en el extremo oriental de la isla de la Giudecca en Venecia, Italia.",
+    "notas_historicas_it": "La Chiesa di Santa Maria della Presentazione, comunemente chiamata Chiesa delle Zitelle, è una chiesa situata all'estremità orientale dell'isola della Giudecca a Venezia, in Italia.",
+    "notas_historicas_en": "The Church of Saint Mary of the Presentation, commonly called the Zitelle Church, is a church located on the eastern end of the island of Giudecca in Venice, Italy."
+  },
+  {
+    "id": 9938,
+    "nombre": "FONDAZIONE GIORGIO CINI",
+    "idioma_origen": "es",
+    "notas_historicas": "Institución cultural fundada en 1951 por Vittorio Cini en el conjunto monumental benedictino de la isla de San Giorgio Maggiore. Alberga archivos históricos, bibliotecas, institutos de investigación y exposiciones abiertas al público.",
+    "notas_historicas_it": "Istituzione culturale fondata nel 1951 da Vittorio Cini nel complesso monumentale benedettino dell'Isola di San Giorgio Maggiore. Ospita archivi storici, biblioteche, istituti di ricerca e mostre aperte al pubblico.",
+    "notas_historicas_en": "Cultural institution founded in 1951 by Vittorio Cini in the Benedictine monumental complex on the island of San Giorgio Maggiore. It houses historical archives, libraries, research institutes and exhibitions open to the public."
+  },
+  {
+    "id": 11911,
+    "nombre": "El gato de Ciòsa",
+    "idioma_origen": "es",
+    "notas_historicas": "Sobrenombre popular de la pequeña escultura del león alado de San Marcos que corona la columna de mármol griego y capitel bizantino de Piazzetta Vigo en Chioggia, célebre por sus diminutas proporciones y las leyendas de rivalidad con Venecia.",
+    "notas_historicas_it": "Soprannome popolare per la piccola scultura del leone alato di San Marco che corona la colonna in marmo greco e capitello bizantino di Piazzetta Vigo a Chioggia, famosa per le sue minuscole proporzioni e le leggende di rivalità con Venezia.",
+    "notas_historicas_en": "Popular nickname for the small sculpture of the winged lion of Saint Mark that crowns the Greek marble column and Byzantine capital of Piazzetta Vigo in Chioggia, famous for its tiny proportions and legends of rivalry with Venice."
+  },
+  {
+    "id": 12026,
+    "nombre": "Torre dell'Orologio",
+    "idioma_origen": "es",
+    "notas_historicas": "Torre cívica medieval situada en Piazza Ferretto (Mestre), documentada desde el siglo XIII (1200) como puerta de la antigua muralla y dotada de reloj público en 1573. Restaurada en el siglo XIX, hoy alberga un espacio museístico municipal abierto al público.",
+    "notas_historicas_it": "Torre civica medievale situata in piazza Ferretto (Mestre), documentata fin dal XIII secolo (1200) come porta dell'antica cinta muraria e dotata di orologio pubblico nel 1573. Restaurata nel XIX secolo, oggi ospita uno spazio museale comunale aperto al pubblico.",
+    "notas_historicas_en": "Medieval civic tower located in Piazza Ferretto (Mestre), documented since the 13th century (1200) as a gate to the old wall and equipped with a public clock in 1573. Restored in the 19th century, today it houses a municipal museum space open to the public."
+  },
+  {
+    "id": 17609,
+    "nombre": "Chiesa di Santa Maria dei Servi",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en 1316, la iglesia de Santa Maria dei Servi tardó más de 140 años en completarse (1474). Tras un grave incendio a finales del siglo XVIII y la supresión napoleónica de 1812, el complejo fue reconvertido en institución benéfica y hoy funciona como residencia de estudiantes, permaneciendo cerrada al público como iglesia.",
+    "notas_historicas_it": "Fondata nel 1316, la chiesa di Santa Maria dei Servi impiegò più di 140 anni per essere completata (1474). Dopo il grave incendio di fine Settecento e la soppressione napoleonica del 1812, il complesso fu trasformato in istituto di beneficenza e oggi funziona come residenza studentesca, rimanendo chiuso al pubblico come chiesa.",
+    "notas_historicas_en": "Founded in 1316, the church of Santa Maria dei Servi took more than 140 years to complete (1474). After a serious fire at the end of the 18th century and the Napoleonic suppression of 1812, the complex was converted into a charitable institution and today it functions as a student residence, remaining closed to the public as a church."
+  },
+  {
+    "id": 17610,
+    "nombre": "Chiesa di Santa Maria Elisabetta",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia parroquial de la isla del Lido, construida originalmente en el siglo XVI como oratorio y ampliada hasta su consagración en 1671. Su restauración más reciente se realizó en 1970, manteniendo el culto activo.",
+    "notas_historicas_it": "Chiesa parrocchiale dell'isola del Lido, edificata originariamente nel XVI secolo come oratorio e ampliata fino alla consacrazione nel 1671. Il suo ultimo restauro è stato effettuato nel 1970, mantenendo attivo il culto.",
+    "notas_historicas_en": "Parish church on the island of Lido, originally built in the 16th century as an oratory and expanded until its consecration in 1671. Its most recent restoration was carried out in 1970, maintaining active worship."
+  },
+  {
+    "id": 17611,
+    "nombre": "Chiesa di Santa Maria dell'Assunzione",
+    "idioma_origen": "es",
+    "notas_historicas": "De origen altomedieval (año 800), la iglesia de Santa Maria dell'Assunzione en Malamocco fue reconstruida en el siglo XV en estilo gótico y renovada en etapas posteriores. Conserva varias pinturas en su interior y sigue activa al culto.",
+    "notas_historicas_it": "Di origine altomedievale (800), la chiesa di Santa Maria dell'Assunzione a Malamocco fu ricostruita nel XV secolo in stile gotico e ristrutturata in fasi successive. Conserva al suo interno diversi dipinti ed il culto è ancora attivo.",
+    "notas_historicas_en": "Of early medieval origin (800), the church of Santa Maria dell'Assunzione in Malamocco was rebuilt in the 15th century in Gothic style and renovated in later stages. It preserves several paintings inside and the cult is still active."
+  },
+  {
+    "id": 17612,
+    "nombre": "Chiesa di Santa Fosca",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en el siglo IX-X en honor a Santa Fosca (cuyo cuerpo reposa en Torcello), su fachada actual fue levantada por Domenico Rossi en 1741. Tras el derrumbe del techo en 1761 y sucesivas reformas concluidas en 1847, sigue siendo una iglesia activa.",
+    "notas_historicas_it": "Fondata nel IX-X secolo in onore di Santa Fosca (il cui corpo riposa a Torcello), la sua facciata attuale fu realizzata da Domenico Rossi nel 1741. Dopo il crollo del tetto nel 1761 e i successivi rifacimenti terminati nel 1847, rimane una chiesa attiva.",
+    "notas_historicas_en": "Founded in the 9th-10th century in honor of Saint Fosca (whose body rests in Torcello), its current façade was built by Domenico Rossi in 1741. After the collapse of the roof in 1761 and successive renovations completed in 1847, it remains an active church."
+  },
+  {
+    "id": 17613,
+    "nombre": "Suore Dorotee",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundado en 1838 en Cannaregio, funciona actualmente como instituto religioso católico femenino.",
+    "notas_historicas_it": "Fondato nel 1838 a Cannaregio, attualmente funziona come istituto religioso cattolico femminile.",
+    "notas_historicas_en": "Founded in 1838 in Cannaregio, it currently functions as a female Catholic religious institute."
+  },
+  {
+    "id": 17614,
+    "nombre": "Chiesa di Santa Maria degli Angeli",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en 1188 junto a un convento en Murano y reconstruida en el siglo XVI, destaca por su interior cubierto de pinturas, incluido el techo. Actualmente es una iglesia católica activa.",
+    "notas_historicas_it": "Fondata nel 1188 accanto ad un convento di Murano e ricostruita nel XVI secolo, si distingue per i suoi interni ricoperti di dipinti, compreso il soffitto. Attualmente è una chiesa cattolica attiva.",
+    "notas_historicas_en": "Founded in 1188 next to a convent in Murano and rebuilt in the 16th century, it stands out for its interior covered in paintings, including the ceiling. It is currently an active Catholic church."
+  },
+  {
+    "id": 17615,
+    "nombre": "Chiesa di Santa Caterina di Mazzorbo",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia de estilo románico-gótico fundada en 1298 en la isla de Mazzorbo, cuya fachada conserva elementos originales del siglo XIV pese a las reformas del XVI y de los años veinte. Sigue activa al culto y muestra restos escultóricos del antiguo convento benedictino.",
+    "notas_historicas_it": "Chiesa in stile romanico-gotico fondata nel 1298 sull'isola di Mazzorbo, la cui facciata conserva elementi originali del XIV secolo nonostante le riforme del XVI e degli anni '20. Il culto è ancora attivo e mostra resti scultorei dell'antico convento benedettino.",
+    "notas_historicas_en": "Romanesque-Gothic style church founded in 1298 on the island of Mazzorbo, whose façade preserves original elements from the 14th century despite the reforms of the 16th and the 1920s. The cult is still active and shows sculptural remains of the old Benedictine convent."
+  },
+  {
+    "id": 17616,
+    "nombre": "Chiesa di Sant'Antonio (Pellestrina)",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia católica de Pellestrina fundada en 1346 que mantiene el culto activo.",
+    "notas_historicas_it": "Pellestrina Chiesa cattolica fondata nel 1346 che mantiene attivo il culto.",
+    "notas_historicas_en": "Pellestrina Catholic Church founded in 1346 that maintains active worship."
+  },
+  {
+    "id": 17617,
+    "nombre": "Chiesa di Santa Marta",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en 1315 junto a un convento benedictino y un hospital en Dorsoduro, fue reconstruida en el siglo XV y suprimida en 1805. Tras usarse como almacén militar y ferroviario, permanece en restauración parcial y cerrada al público.",
+    "notas_historicas_it": "Fondato nel 1315 accanto ad un convento benedettino e ad un ospedale di Dorsoduro, fu ricostruito nel XV secolo e demolito nel 1805. Dopo essere stato utilizzato come magazzino militare e ferroviario, rimane in parziale restauro e chiuso al pubblico.",
+    "notas_historicas_en": "Founded in 1315 next to a Benedictine convent and a hospital in Dorsoduro, it was rebuilt in the 15th century and removed in 1805. After being used as a military and railway warehouse, it remains under partial restoration and closed to the public."
+  },
+  {
+    "id": 17618,
+    "nombre": "Chiesa di Santa Maria della Carità",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en 1120 por frailes agustinos y reconstruida en el siglo XV tras convertirse en scuola, fue suprimida en el siglo XVIII y transformada en la sede de las Gallerie dell'Accademia, abiertas en 1817. Hoy alberga importantes colecciones de arte veneciano.",
+    "notas_historicas_it": "Fondata nel 1120 dai frati agostiniani e ricostruita nel XV secolo dopo essere divenuta scuola, fu soppressa nel XVIII secolo e trasformata nella sede delle Gallerie dell'Accademia, inaugurate nel 1817. Oggi ospita importanti collezioni d'arte veneziana.",
+    "notas_historicas_en": "Founded in 1120 by Augustinian friars and rebuilt in the 15th century after becoming a scuola, it was suppressed in the 18th century and transformed into the headquarters of the Gallerie dell'Accademia, opened in 1817. Today it houses important collections of Venetian art."
+  },
+  {
+    "id": 17619,
+    "nombre": "Chiesa di Santa Caterina",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en el siglo XI y cedida a monjas agustinas a finales del XIII (1274), fue suprimida por Napoleón en 1807 y reconvertida en escuela. Dañada en la Primera Guerra Mundial y en un incendio posterior, conserva su techumbre en forma de quilla de barco y permanece cerrada al público.",
+    "notas_historicas_it": "Fondato nell'XI secolo e ceduto alle monache agostiniane alla fine del XIII secolo (1274), fu soppresso da Napoleone nel 1807 e trasformato in scuola. Danneggiata durante la Prima Guerra Mondiale e in un successivo incendio, conserva il tetto a forma di chiglia di nave e rimane chiusa al pubblico.",
+    "notas_historicas_en": "Founded in the 11th century and handed over to Augustinian nuns at the end of the 13th century (1274), it was suppressed by Napoleon in 1807 and converted into a school. Damaged in the First World War and in a subsequent fire, it retains its roof in the shape of a ship's keel and remains closed to the public."
+  },
+  {
+    "id": 17620,
+    "nombre": "Chiesa della Croce (Giudecca)",
+    "idioma_origen": "es",
+    "notas_historicas": "Completada en el siglo XIII y reconstruida a inicios del XVI (1508–1511) con fachada toscana junto al histórico Giardino Eden en la Giudecca. En 1806 las monjas fueron trasladadas a San Zaccaria y el templo quedó cerrado al público.",
+    "notas_historicas_it": "Completato nel XIII secolo e ricostruito all'inizio del XVI secolo (1508–1511) con facciata toscana accanto allo storico Giardino Eden alla Giudecca. Nel 1806 le monache furono trasferite a San Zaccaria e il tempio fu chiuso al pubblico.",
+    "notas_historicas_en": "Completed in the 13th century and rebuilt at the beginning of the 16th century (1508–1511) with a Tuscan façade next to the historic Giardino Eden on the Giudecca. In 1806 the nuns were transferred to San Zaccaria and the temple was closed to the public."
+  },
+  {
+    "id": 17621,
+    "nombre": "Chiesa di San Donato (Murano)",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada originalmente en el siglo VII y dedicada a San Donato en el XII (cuando fue reconstruida con su célebre pavimento de mosaico), la basílica de Murano renovó su fachada en estilo barroco en el siglo XIX. Permanece activa al culto.",
+    "notas_historicas_it": "Fondata originariamente nel VII secolo e dedicata a San Donato nel XII (quando fu ricostruita con il suo famoso pavimento a mosaico), la Basilica di Murano rinnovò la sua facciata in stile barocco nel XIX secolo. Rimane attivo nel culto.",
+    "notas_historicas_en": "Originally founded in the 7th century and dedicated to San Donato in the 12th (when it was rebuilt with its famous mosaic pavement), the Basilica of Murano renovated its façade in the Baroque style in the 19th century. Remains active in the cult."
+  },
+  {
+    "id": 17622,
+    "nombre": "Chiesa di Sant'Anna",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en 1297 por agustinos en Castello y reconstruida en el siglo XVII, fue suprimida por Napoleón en 1807 sin volver a abrirse al culto. Posteriormente se destinó a usos navales y de almacén, por lo que permanece cerrada al público.",
+    "notas_historicas_it": "Fondata nel 1297 dagli Agostiniani a Castello e ricostruita nel XVII secolo, fu soppressa da Napoleone nel 1807 senza riaprire al culto. Successivamente venne utilizzato per scopi navali e di magazzino, motivo per cui rimane chiuso al pubblico.",
+    "notas_historicas_en": "Founded in 1297 by Augustinians in Castello and rebuilt in the 17th century, it was suppressed by Napoleon in 1807 without reopening to worship. It was later used for naval and warehouse purposes, which is why it remains closed to the public."
+  },
+  {
+    "id": 17623,
+    "nombre": "Chiesa di Sant'Erasmo",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia católica activa en la isla de Sant'Erasmo, construida en 1929.",
+    "notas_historicas_it": "Attiva chiesa cattolica sull'isola di Sant'Erasmo, costruita nel 1929.",
+    "notas_historicas_en": "Active Catholic church on the island of Sant'Erasmo, built in 1929."
+  },
+  {
+    "id": 17624,
+    "nombre": "Chiesa di Santa Maria di Valverde (La Misericordia)",
+    "idioma_origen": "es",
+    "notas_historicas": "Establecida como abadía en el siglo X (documentada en 1308), sufrió la peste en el siglo XIV y perdió su convento a inicios del XIX, aunque la iglesia sobrevivió a la supresión napoleónica. Celebró su última misa en 1967 y sigue cerrada al público pese a recientes trabajos exteriores.",
+    "notas_historicas_it": "Fondata come abbazia nel X secolo (documentata nel 1308), subì la peste nel XIV secolo e perse il convento all'inizio dell'Ottocento, anche se la chiesa sopravvisse alla soppressione napoleonica. Ha celebrato la sua ultima messa nel 1967 e rimane chiusa al pubblico nonostante i recenti lavori esterni.",
+    "notas_historicas_en": "Established as an abbey in the 10th century (documented in 1308), it suffered the plague in the 14th century and lost its convent at the beginning of the 19th, although the church survived Napoleonic suppression. It celebrated its last mass in 1967 and remains closed to the public despite recent exterior work."
+  },
+  {
+    "id": 17625,
+    "nombre": "Chiesa di San Nicolò del Lido",
+    "idioma_origen": "es",
+    "notas_historicas": "Consagrada en 1044 y renovada en más de seis ocasiones, conserva columnas y relieves de los siglos XVI y XVIII y una fachada barroca fruto de su pasado benedictino y franciscano. En ella fue elegido dux Domenico Selvo en 1071; hoy sigue activa al culto.",
+    "notas_historicas_it": "Consacrata nel 1044 e ristrutturata più di sei volte, conserva colonne e rilievi dei secoli XVI e XVIII e una facciata barocca frutto del suo passato benedettino e francescano. Nel 1071 vi fu eletto doge Domenico Selvo; Oggi il culto è ancora attivo.",
+    "notas_historicas_en": "Consecrated in 1044 and renovated more than six times, it preserves columns and reliefs from the 16th and 18th centuries and a baroque façade resulting from its Benedictine and Franciscan past. Doge Domenico Selvo was elected there in 1071; Today the cult is still active."
+  },
+  {
+    "id": 17626,
+    "nombre": "Chiesa di Sant'Erosia (Vignole)",
+    "idioma_origen": "es",
+    "notas_historicas": "Pequeña iglesia católica en la isla de Le Vignole, actualmente cerrada al público.",
+    "notas_historicas_it": "Piccola chiesa cattolica sull'isola delle Vignole, attualmente chiusa al pubblico.",
+    "notas_historicas_en": "Small Catholic church on the island of Le Vignole, currently closed to the public."
+  },
+  {
+    "id": 17627,
+    "nombre": "Chiesa dei Santi Cosma e Damiano",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada como convento en 1481 y consagrada en 1583, fue suprimida en época napoleónica y destinada a almacén, cuartel, hospicio y fábrica textil antes de albergar oficinas municipales. Está cerrada a las visitas, aunque parte de sus obras rotan en la Accademia.",
+    "notas_historicas_it": "Fondato come convento nel 1481 e consacrato nel 1583, fu soppresso in epoca napoleonica e adibito a magazzino, caserma, ospizio e opificio tessile prima di ospitare uffici comunali. È chiuso ai visitatori, anche se parte delle sue opere ruotano all'Accademia.",
+    "notas_historicas_en": "Founded as a convent in 1481 and consecrated in 1583, it was suppressed during the Napoleonic era and used as a warehouse, barracks, hospice and textile factory before housing municipal offices. It is closed to visitors, although part of his works rotate at the Accademia."
+  },
+  {
+    "id": 17628,
+    "nombre": "Chiesa di Santa Margherita",
+    "idioma_origen": "es",
+    "notas_historicas": "De origen altomedieval (853) y vinculada en el siglo XV a monjas cistercienses procedentes de Torcello, fue suprimida por Napoleón en 1806. Tras servir como escuela y residencia, hoy forma parte de las instalaciones de la Università Ca' Foscari.",
+    "notas_historicas_it": "Di origine altomedievale (853) e legato nel XV secolo alle monache cistercensi di Torcello, fu soppresso da Napoleone nel 1806. Dopo essere stato sede di scuola e residenza, oggi fa parte delle strutture dell'Università Ca' Foscari.",
+    "notas_historicas_en": "Of early medieval origin (853) and linked in the 15th century to Cistercian nuns from Torcello, it was suppressed by Napoleon in 1806. After serving as a school and residence, today it is part of the facilities of the Università Ca' Foscari."
+  },
+  {
+    "id": 17629,
+    "nombre": "Chiesa di San Pietro Apostolo",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia católica activa en San Pietro in Volta (isla de Pellestrina), con fundación documentada en 1090.",
+    "notas_historicas_it": "Attiva chiesa cattolica in San Pietro in Volta (isola di Pellestrina), con fondazione documentata nel 1090.",
+    "notas_historicas_en": "Active Catholic church in San Pietro in Volta (Pellestrina island), with documented foundation in 1090."
+  },
+  {
+    "id": 17630,
+    "nombre": "Chiesa di Sant'Antonio (Lido)",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia activa del Lido construida en 1936 en estilo véneto-bizantino siguiendo el modelo de los templos de Torcello.",
+    "notas_historicas_it": "Attiva chiesa del Lido costruita nel 1936 in stile veneto-bizantino su modello dei templi di Torcello.",
+    "notas_historicas_en": "Active church of the Lido built in 1936 in Veneto-Byzantine style following the model of the temples of Torcello."
+  },
+  {
+    "id": 17631,
+    "nombre": "Chiesa di San Tomà",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en el siglo X (917) en honor a Santo Tomás Apóstol y restaurada entre los siglos XIV y XVII, conserva una fachada sobria de finales del XVIII. Llegó a custodiar miles de reliquias antes de su cierre en 1984 y permanece cerrada al público.",
+    "notas_historicas_it": "Fondata nel X secolo (917) in onore di San Tommaso apostolo e restaurata tra il XIV e il XVII secolo, conserva una sobria facciata della fine del XVIII secolo. Ospitava migliaia di reliquie prima della sua chiusura nel 1984 e rimane chiuso al pubblico.",
+    "notas_historicas_en": "Founded in the 10th century (917) in honor of Saint Thomas the Apostle and restored between the 14th and 17th centuries, it preserves a sober façade from the late 18th century. It housed thousands of relics before its closure in 1984 and remains closed to the public."
+  },
+  {
+    "id": 17632,
+    "nombre": "Chiesa di Ognissanti di Pellestrina",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia católica activa en la isla de Pellestrina, fundada en 1472.",
+    "notas_historicas_it": "Attiva chiesa cattolica sull'isola di Pellestrina, fondata nel 1472.",
+    "notas_historicas_en": "Active Catholic church on the island of Pellestrina, founded in 1472."
+  },
+  {
+    "id": 17633,
+    "nombre": "Santuario dei Santi Vito e Modesto",
+    "idioma_origen": "es",
+    "notas_historicas": "Santuario católico fundado en 1595 en la isla de Pellestrina.",
+    "notas_historicas_it": "Santuario cattolico fondato nel 1595 sull'isola di Pellestrina.",
+    "notas_historicas_en": "Catholic sanctuary founded in 1595 on the island of Pellestrina."
+  },
+  {
+    "id": 17634,
+    "nombre": "Chiesa di Sant'Elena",
+    "idioma_origen": "es",
+    "notas_historicas": "Fundada en el siglo XIII (1250) para custodiar el cuerpo de Santa Elena y dotada de un monasterio benedictino en el XV, destaca por su fachada gótico-veneciana. Cerrada por Napoleón en 1807 y usada como cuartel, panadería y fundición, fue restaurada en 1915 y hoy es una iglesia activa.",
+    "notas_historicas_it": "Fondata nel XIII secolo (1250) per custodire il corpo di Sant'Elena e dotata di monastero benedettino nel XV, si distingue per la facciata gotico-veneziana. Chiusa da Napoleone nel 1807 e adibita a caserma, panificio e fonderia, fu restaurata nel 1915 ed è oggi una chiesa attiva.",
+    "notas_historicas_en": "Founded in the 13th century (1250) to guard the body of Saint Helena and equipped with a Benedictine monastery in the 15th, it stands out for its Gothic-Venetian façade. Closed by Napoleon in 1807 and used as a barracks, bakery and foundry, it was restored in 1915 and is today an active church."
+  },
+  {
+    "id": 17635,
+    "nombre": "Chiesa della Santissima Trinità (Giudecca)",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia católica situada en la Giudecca, actualmente cerrada al público.",
+    "notas_historicas_it": "Chiesa cattolica situata alla Giudecca, attualmente chiusa al pubblico.",
+    "notas_historicas_en": "Catholic church located in Giudecca, currently closed to the public."
+  },
+  {
+    "id": 17636,
+    "nombre": "Chiesa delle Suore Mantellate",
+    "idioma_origen": "es",
+    "notas_historicas": "Iglesia conventual católica ubicada en el sestiere de Castello.",
+    "notas_historicas_it": "Chiesa conventuale cattolica situata nel sestiere Castello.",
+    "notas_historicas_en": "Catholic conventual church located in the Castello sestiere."
+  },
+  {
+    "id": 17637,
+    "nombre": "Chiesa di Santa Maria Maggiore",
+    "idioma_origen": "es",
+    "notas_historicas": "Convento franciscano del siglo XV (1400) suprimido en 1805 y demolido parcialmente en 1900. La iglesia pasó a ser almacén de la fábrica de tabacos y en los años veinte fue integrada en el actual centro penitenciario de Santa Croce.",
+    "notas_historicas_it": "Convento francescano del XV secolo (1400) soppresso nel 1805 e parzialmente demolito nel 1900. La chiesa divenne magazzino della Manifattura Tabacchi e negli anni '20 fu integrata nell'attuale polo penitenziario di Santa Croce.",
+    "notas_historicas_en": "Franciscan convent from the 15th century (1400) suppressed in 1805 and partially demolished in 1900. The church became a warehouse for the tobacco factory and in the 1920s it was integrated into the current Santa Croce penitentiary center."
+  },
+  {
+    "id": 17638,
+    "nombre": "Chiesa di Sant'Angelo (Campanile di Sant'Angelo, Mazzorbo)",
+    "idioma_origen": "es",
+    "notas_historicas": "Antigua iglesia parroquial de San Michele Arcangelo (conocida como Sant'Anzolo) fundada en la isla de Mazzorbo en el siglo XI (1069) y demolida en el siglo XIX tras las supresiones napoleónicas. Hoy se conserva en pie su campanario del siglo XIV junto a los viñedos de Venissa.",
+    "notas_historicas_it": "Ex pieve di San Michele Arcangelo (detta Sant'Anzolo) fondata sull'isola di Mazzorbo nel XI secolo (1069) e demolita nel XIX secolo dopo le soppressioni napoleoniche. Oggi il suo campanile del XIV secolo svetta accanto ai vigneti di Venissa.",
+    "notas_historicas_en": "Former parish church of San Michele Arcangelo (known as Sant'Anzolo) founded on the island of Mazzorbo in the 11th century (1069) and demolished in the 19th century after the Napoleonic suppressions. Today its 14th century bell tower stands next to the Venissa vineyards."
+  }
+]

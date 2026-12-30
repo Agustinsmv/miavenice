@@ -1,0 +1,20 @@
+-- ============================================================================
+-- MiaVenice — Copia de seguridad del esquema PostgreSQL + PostGIS + RLS
+-- ============================================================================
+-- Pega aquí la exportación DDL actualizada de Supabase cuando realices cambios
+-- en tablas, índices espaciales, políticas RLS o funciones RPC.
+--
+-- Tablas previstas:
+--   - public.mareas_tiempo_real
+--   - public.alertas_sciopero
+--   - public.gtfs_stops
+--   - public.traghetti
+--   - public.banos_veritas
+--   - public.puentes_accesibles
+--
+-- Funciones RPC previstas:
+--   - public.buscar_lugares_cercanos(...)
+-- ============================================================================
+
+-- Habilitar extensión PostGIS (si no está ya activa)
+-- CREATE EXTENSION IF NOT EXISTS postgis;

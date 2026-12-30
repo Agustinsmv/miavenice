@@ -1,0 +1,22 @@
+# Variables de entorno y credenciales
+scripts/.env
+.env
+
+# Datos CSV, volcados y páginas guardadas locales
+datoscsv/
+CSV/
+csv_10_5/
+dat_venecia/
+dati/
+Documentos/
+*_files/
+/*.html
+/*.htm
+*.xlsx
+*.rar
+Nueva carpeta/
+.playwright-mcp/
+
+# Artefactos de Python
+__pycache__/
+*.pyc

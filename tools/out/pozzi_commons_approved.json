@@ -1,0 +1,65 @@
+[
+  {
+    "osm_ref": "node/5619375679",
+    "nombre": "Vera da pozzo · Campo Santa Maria Mater Domini",
+    "sestiere_oficial": "Santa Croce",
+    "isla": "Venecia",
+    "latitud": 45.439691,
+    "longitud": 12.330464,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Campo_Santa_Maria_Mater_Domini_vera_da_pozzo_Venezia_notte.jpg"
+  },
+  {
+    "osm_ref": "node/11093983607",
+    "nombre": "Vera da pozzo · Piscina Sant'Agnese",
+    "sestiere_oficial": "Dorsoduro",
+    "isla": "Venecia",
+    "latitud": 45.429727,
+    "longitud": 12.328731,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Drinking_fountain_and_well_in_Piscina_Venier,_Venezia,_Italia_Jun_24,_2025_04-27-59_PM.jpeg"
+  },
+  {
+    "osm_ref": "way/555741169",
+    "nombre": "Vera da pozzo · Campo Santa Maria del Giglio",
+    "sestiere_oficial": "San Marco",
+    "isla": "Venecia",
+    "latitud": 45.432321,
+    "longitud": 12.332912,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Water_well_on_Campo_SM_del_Giglio,_Venezia,_Venezia,_Italia_Jun_24,_2025_05-15-21_PM.jpeg"
+  },
+  {
+    "osm_ref": "way/556285191",
+    "nombre": "Vera da pozzo · Campo Sant'Agnese",
+    "sestiere_oficial": "Dorsoduro",
+    "isla": "Venecia",
+    "latitud": 45.429609,
+    "longitud": 12.328004,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Water_well_in_Campo_Sant%E2%80%99Agnese,_Venezia,_Venezia,_Italia_Jun_24,_2025_04-26-14_PM.jpeg"
+  },
+  {
+    "osm_ref": "way/556522450",
+    "nombre": "Vera da pozzo · Fondamenta del Megio",
+    "sestiere_oficial": "Giudecca",
+    "isla": "Venecia",
+    "latitud": 45.441777,
+    "longitud": 12.328599,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Venezia_-_Museo_di_storia_naturale_-_courtyard_well.JPG"
+  },
+  {
+    "osm_ref": "way/556872703",
+    "nombre": "Vera da pozzo · Campo San Geremia",
+    "sestiere_oficial": "Cannaregio",
+    "isla": "Venecia",
+    "latitud": 45.443059,
+    "longitud": 12.325034,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Cpo_san_geremia_pozzo_2.jpg"
+  },
+  {
+    "osm_ref": "way/557156158",
+    "nombre": "Vera da pozzo · Campo Ruga",
+    "sestiere_oficial": "Castello",
+    "isla": "Venecia",
+    "latitud": 45.433762,
+    "longitud": 12.3572,
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Water_well_on_the_Campo_Ruga,_Venezia,_Venezia,_Italia_Jun_26,_2025_05-09-30_PM.jpeg"
+  }
+]

@@ -1,0 +1,101 @@
+Nombre,Categoría,Isla,Sestiere,Cota_Inundacion_cm,Lineas_Vaporetto,Latitud,Longitud,Dirección,Fuente,Subtipo,Enlace_Reserva,Sestiere_Oficial,WhatsApp,Redes_Sociales,Verificado
+Murano Colonna,Trasporti,Murano,Murano,108,"3, 4.1, 4.2, 7, B",45.45025,12.34852,Fondamenta dei Vetrai,ACTV,Fermata Vaporetto,N/A,Murano,N/A,N/A,NO
+Murano Faro,Trasporti,Murano,Murano,110,"4.1, 4.2, 7, 12, 13, NM, B",45.45331,12.36012,Fondamenta de la Navagero,ACTV,Fermata Vaporetto,N/A,Murano,N/A,N/A,NO
+Murano Navagero,Trasporti,Murano,Murano,112,"4.1, 4.2, 7, NM",45.45524,12.36085,Fondamenta Navagero,ACTV,Fermata Vaporetto,N/A,Murano,N/A,N/A,NO
+Murano Museo,Trasporti,Murano,Murano,115,"4.1, 4.2, B",45.45667,12.35712,Fondamenta Giustinian,ACTV,Fermata Vaporetto,N/A,Murano,N/A,N/A,NO
+Murano Venier,Trasporti,Murano,Murano,111,"3, 4.1, 4.2",45.45821,12.35334,Fondamenta Venier,ACTV,Fermata Vaporetto,N/A,Murano,N/A,N/A,NO
+Murano Da Mula,Trasporti,Murano,Murano,114,"4.1, 4.2",45.45588,12.35212,Fondamenta Da Mula,ACTV,Fermata Vaporetto,N/A,Murano,N/A,N/A,NO
+Museo del Vetro,Cultura,Murano,Murano,118,4.1,45.45652,12.35634,Fondamenta Giustinian 8,MUVE,Museo,https://muve.it,Murano,N/A,@museodelvetro,NO
+Basilica dei Santi Maria e Donato,Religione,Murano,Murano,122,4.2,45.45782,12.35791,Campo San Donato,Diocesi Venezia,Chiesa,N/A,Murano,N/A,N/A,NO
+San Pietro Martire,Religione,Murano,Murano,115,3,45.45551,12.35312,Fondamenta dei Vetrai,Diocesi Venezia,Chiesa,N/A,Murano,N/A,N/A,NO
+Fornace Venini,Artigianato,Murano,Murano,112,4.1,45.45452,12.35512,Fondamenta Vetrai 50,Promovetro,Fornace,https://venini.com,Murano,+390412737211,@venini_official,SI
+Barovier & Toso,Artigianato,Murano,Murano,114,4.2,45.45212,12.35432,Fondamenta Vetrai 28,Promovetro,Fornace,https://barovier.com,Murace,+39041739049,@baroviertoso,SI
+Seguso Viro,Artigianato,Murano,Murano,110,3,45.45123,12.34912,Fondamenta dei Vetrai 92,Promovetro,Fornace,https://seguso.com,Murano,+39041739522,@seguso_official,SI
+Berengo Studio,Artigianato,Murano,Murano,116,4.1,45.45612,12.35245,Fondamenta Vetrai 109,Adriaticglass,Fornace,https://berengo.com,Murano,+39041739453,@berengostudio,SI
+Fornace Mian,Artigianato,Murano,Murano,113,4.2,45.45341,12.35821,Fondamenta Navagero 20,Promovetro,Fornace,https://fornacemian.com,Murano,+39041739662,@fornacemian,SI
+Ballarin Glass,Artigianato,Murano,Murano,111,B,45.45089,12.35122,Fondamenta dei Vetrai 81,Promovetro,Fornace,https://ballarin.it,Murano,N/A,@ballaringlass,SI
+Effetre Murano,Artigianato,Murano,Murano,105,12,45.45712,12.36123,Fondamenta Serena 13,Regione,Fornace,N/A,Murano,N/A,N/A,SI
+NasonMoretti,Artigianato,Murano,Murano,118,4.1,45.45688,12.35543,Calle de l'Orto 12,Promovetro,Fornace,https://nasonmoretti.com,Murano,+39041739020,@nasonmoretti,SI
+Schiavon Art Team,Artigianato,Murano,Murano,112,4.2,45.45321,12.35412,Fondamenta dei Vetrai 15,Promovetro,Fornace,https://schiavon.it,Murano,N/A,@schiavonart,SI
+Simone Cenedese,Artigianato,Murano,Murano,114,3,45.45421,12.35288,Fondamenta dei Vetrai 70,Promovetro,Fornace,https://simonecenedese.it,Murano,+390415274455,@simonecenedese,SI
+Carlo Moretti,Artigianato,Murano,Murano,116,4.1,45.45532,12.35612,Fondamenta Garibaldi 14,Promovetro,Fornace,https://carlomoretti.com,Murano,N/A,@carlomorettiofficial,SI
+Gambaro & Tagliapietra,Artigianato,Murano,Murano,112,4.2,45.45288,12.35921,Fondamenta Navagero 18,Promovetro,Fornace,https://gambaroetagliapietra.it,Murano,+39041736655,@gambarotagliapietra,SI
+Vetreria Artistica Archimede Seguso,Artigianato,Murano,Murano,110,4.1,45.45621,12.35432,Fondamenta Serenella 18,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Glass S.r.l.,Commercio,Murano,Murano,115,3,45.45188,12.34988,Fondamenta dei Vetrai 12,Turismo,Negozio,N/A,Murano,N/A,N/A,NO
+PerlamadreDesign,Artigianato,Murano,Murano,118,4.1,45.45643,12.35688,Fondamenta dei Vetrai 58,Social,Perle di Vetro,https://perlamadredesign.com,Murano,+39335123456,@perlamadredesign,SI
+Ercole Moretti,Artigianato,Murano,Murano,120,4.2,45.45412,12.35854,Fondamenta Navagero 42,Promovetro,Perle di Vetro,https://ercolemoretti.it,Murano,N/A,@ercolemoretti,SI
+Giorgio Terenziani Beads,Artigianato,Murano,Murano,114,3,45.45234,12.35112,Calle dei Furlani 4,Direct,Perle di Vetro,N/A,Murano,N/A,N/A,SI
+Santi di Murano,Artigianato,Murano,Murano,112,4.1,45.45891,12.35421,Fondamenta Venier 22,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Massimiliano Schiavon Art Team,Artigianato,Murano,Murano,117,12,45.45455,12.35555,Fondamenta Navagero 54,Direct,Fornace,N/A,Murano,+39041736123,@massimilianoschiavon,SI
+Fornace Ferro Murano,Artigianato,Murano,Murano,109,7,45.45666,12.36222,Fondamenta Radi 25,Promovetro,Fornace,https://ferromurano.com,Murano,N/A,@ferromurano,SI
+Abate Zanetti,Cultura,Murano,Murano,115,4.1,45.45821,12.35512,Calle Briati 10,Regione,Scuola Vetro,https://abatezanetti.it,Murano,+390412737711,@abatezanetti,NO
+Wave Murano Glass,Artigianato,Murano,Murano,111,3,45.45055,12.34812,Fondamenta dei Vetrai 7,Promovetro,Fornace,https://wavemuranoglass.com,Murano,+39340987654,@wavemurano,SI
+Gino Cenedese & Figlio,Artigianato,Murano,Murano,118,4.2,45.45188,12.35333,Fondamenta dei Vetrai 48,Promovetro,Fornace,https://cenedeseglass.it,Murano,N/A,@cenedeseglass,SI
+Signoretto Lampadari,Artigianato,Murano,Murano,112,4.1,45.45333,12.35666,Calle San Giuseppe 14,Promovetro,Fornace,https://signorettolampadari.com,Murano,N/A,@signoretto,SI
+Vetreria Artistica Tosi,Artigianato,Murano,Murano,114,4.2,45.45777,12.35999,Fondamenta Navagero 60,Promovetro,Fornace,https://tosiarezzo.it,Murano,N/A,N/A,SI
+L'Opera Glass,Artigianato,Murano,Murano,110,3,45.45222,12.34999,Fondamenta dei Vetrai 33,Promovetro,Fornace,N/A,Murano,+39041739988,N/A,SI
+Murano Design,Artigianato,Murano,Murano,116,4.1,45.45555,12.35777,Calle del Cimitero 1,Direct,Fornace,https://muranodesign.it,Murano,N/A,@muranodesign_ve,SI
+Fornace Anfora,Artigianato,Murano,Murano,112,4.2,45.45333,12.35222,Fondamenta dei Vetrai 10,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Cenedese Vetreria Artistica,Artigianato,Murano,Murano,115,3,45.45444,12.35444,Fondamenta dei Vetrai 5,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria Pino Signoretto,Artigianato,Murano,Murano,108,7,45.45211,12.35811,Fondamenta Navagero 1,Personal,Fornace,N/A,Murano,N/A,N/A,SI
+Fornace Cam,Artigianato,Murano,Murano,114,4.1,45.45666,12.35666,Calle del Cimitero 5,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Yali Glass,Artigianato,Murano,Murano,119,4.2,45.45711,12.35711,Calle dei Fiori 8,Direct,Atelier,https://yaliglass.com,Murano,N/A,@yaliglass,SI
+Venice Factory,Artigianato,Murano,Murano,112,3,45.45111,12.34888,Calle San Cipriano 1,Direct,Laboratorio,N/A,Murano,N/A,@venicefactory,SI
+Vetreria Costantini,Artigianato,Murano,Murano,110,4.1,45.45333,12.35444,Fondamenta dei Vetrai 88,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Zanetti Murano,Artigianato,Murano,Murano,113,4.2,45.45511,12.35911,Fondamenta Navagero 21,Promovetro,Fornace,https://zanettimurano.com,Murano,+39041739090,@zanettimurano,SI
+Marina e Susanna Sent,Artigianato,Murano,Murano,117,3,45.45222,12.35111,Fondamenta dei Vetrai 15,Promovetro,Perle di Vetro,https://marinasusannasent.com,Murano,N/A,@sent_murano,SI
+Costantini Glassbeads,Artigianato,Murano,Murano,114,4.1,45.45611,12.35511,Fondamenta dei Vetrai 54,Direct,Perle di Vetro,https://costantiniglassbeads.com,Murano,+39041739111,N/A,SI
+Fratelli Toso,Artigianato,Murano,Murano,112,4.2,45.45888,12.35222,Calle de l'Orto 1,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Fornace Luigi Fornasier,Artigianato,Murano,Murano,115,3,45.45011,12.34911,Fondamenta dei Vetrai 2,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria Badioli,Artigianato,Murano,Murano,110,4.1,45.45311,12.35611,Fondamenta dei Vetrai 100,Promovetro,Fornace,https://badioli.com,Murano,N/A,@badiolimurano,SI
+Mazzega Glass Factory,Artigianato,Murano,Murano,116,4.2,45.45111,12.35555,Fondamenta dei Vetrai 40,Promovetro,Fornace,https://mazzegaglass.it,Murano,N/A,@mazzegamurano,SI
+Vetreria Estevan Rossetto,Artigianato,Murano,Murano,112,12,45.45611,12.36111,Fondamenta Serena 5,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Ballarin Roberto,Artigianato,Murano,Murano,114,3,45.45211,12.35011,Calle San Giuseppe 3,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Luigi Camozzo Studio,Artigianato,Murano,Murano,118,4.1,45.45711,12.35611,Fondamenta dei Vetrai 115,Direct,Incisione,N/A,Murano,N/A,N/A,SI
+Fornace Sommariva,Artigianato,Murano,Murano,111,4.2,45.45411,12.35911,Fondamenta Navagero 33,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Emanuele Toffolo Lab,Artigianato,Murano,Murano,115,3,45.45111,12.34911,Calle dei Vetrai 10,Direct,Lavorazione a lume,N/A,Murano,N/A,@toffolo_glass,SI
+Davide Fuin,Artigianato,Murano,Murano,112,4.1,45.45333,12.35555,Fondamenta Serenella 10,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Lucio Bubacco,Artigianato,Murano,Murano,117,4.2,45.45811,12.35711,Calle San Cipriano 15,Personal,Lavorazione a lume,https://bubacco.com,Murano,N/A,@bubacco_art,SI
+Fornace Giuman,Artigianato,Murano,Murano,110,3,45.45033,12.34833,Fondamenta dei Vetrai 22,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria Panizzi,Artigianato,Murano,Murano,114,4.1,45.45511,12.35555,Calle de l'Orto 8,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Fornace Ferro Toso,Artigianato,Murano,Murano,112,4.2,45.45311,12.35999,Fondamenta Navagero 4,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria Murano Arte,Artigianato,Murano,Murano,116,3,45.45188,12.35111,Fondamenta dei Vetrai 60,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Original Murano Glass OMG,Commercio,Murano,Murano,115,4.1,45.45444,12.35666,Fondamenta dei Vetrai 110,Social,Negozio,https://originalmuranoglass.com,Murano,+393451234567,@originalmuranoglass,NO
+Vetreria Artistica Obball,Artigianato,Murano,Murano,112,4.2,45.45211,12.35888,Fondamenta Navagero 12,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Fornace Venier,Artigianato,Murano,Murano,110,3,45.45788,12.35311,Fondamenta Venier 1,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Rosiccio Glass,Commercio,Murano,Murano,114,4.1,45.45333,12.35666,Fondamenta dei Vetrai 77,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Fornace Sfriso,Artigianato,Murano,Murano,111,4.2,45.45511,12.35911,Calle Bertolini 2,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Vitrum,Commercio,Murano,Murano,118,3,45.45111,12.34811,Fondamenta dei Vetrai 101,Direct,Negozio,https://muranovitrum.com,Murano,N/A,@muranovitrum,NO
+Glass Center,Commercio,Murano,Murano,112,4.1,45.45222,12.35444,Fondamenta dei Vetrai 12,Visit,Shopping,N/A,Murano,N/A,N/A,NO
+Colleoni Glass Art,Artigianato,Murano,Murano,115,4.2,45.45411,12.35811,Fondamenta Navagero 25,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria New Murano,Artigianato,Murano,Murano,109,3,45.45088,12.34888,Fondamenta dei Vetrai 5,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Santi Glass,Artigianato,Murano,Murano,114,4.1,45.45611,12.35711,Fondamenta Giustinian 3,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Fornace Massimiliano Schiavon,Artigianato,Murano,Murano,112,4.2,45.45711,12.35999,Fondamenta Navagero 50,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Venice Beads Company,Artigianato,Murano,Murano,116,3,45.45111,12.35011,Calle dei Vetrai 22,Direct,Perle de Vetro,N/A,Murano,N/A,N/A,SI
+Vetreria Mollica,Artigianato,Murano,Murano,110,4.1,45.45333,12.35444,Fondamenta dei Vetrai 9,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Art Glass,Commercio,Murano,Murano,113,4.2,45.45511,12.35711,Fondamenta Navagero 11,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Fornace Salvadore,Artigianato,Murano,Murano,117,3,45.45211,12.35111,Calle San Giuseppe 1,Direct,Fornace,N/A,Murano,N/A,@salvadoreglass,SI
+Vetreria Silve,Artigianato,Murano,Murano,112,4.1,45.45611,12.35511,Calle de l'Orto 14,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Luxury Glass,Commercio,Murano,Murano,115,4.2,45.45411,12.35811,Fondamenta Navagero 44,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Fornace de la Torre,Artigianato,Murano,Murano,110,3,45.45088,12.34811,Fondamenta dei Vetrai 4,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria Ragazzi,Artigianato,Murano,Murano,114,4.1,45.45511,12.35611,Calle del Cimitero 10,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Art Vetrine Murano,Commercio,Murano,Murano,112,4.2,45.45311,12.35911,Fondamenta Navagero 15,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Vetreria Marson,Artigianato,Murano,Murano,116,3,45.45111,12.35011,Calle San Cipriano 5,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Charm,Artigianato,Murano,Murano,115,4.1,45.45411,12.35411,Fondamenta dei Vetrai 44,Direct,Perle de Vetro,N/A,Murano,N/A,N/A,SI
+Vetreria Murano Glam,Artigianato,Murano,Murano,112,4.2,45.45611,12.35811,Fondamenta Navagero 28,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Fornace Ongaro,Artigianato,Murano,Murano,110,3,45.45211,12.35111,Calle dei Vetrai 1,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Crystal,Commercio,Murano,Murano,114,4.1,45.45311,12.35411,Fondamenta dei Vetrai 7,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Fornace Vistosi,Artigianato,Murano,Murano,111,4.2,45.45511,12.35711,Fondamenta Navagero 30,Direct,Fornace,https://vistosi.it,Murano,N/A,@vistosiglass,SI
+Vetreria Aureliano Toso,Artigianato,Murano,Murano,118,3,45.45111,12.34811,Fondamenta dei Vetrai 3,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Selection,Commercio,Murano,Murano,112,4.1,45.45211,12.35311,Fondamenta dei Vetrai 11,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Fornace Ferro & Lazzarini,Artigianato,Murano,Murano,115,4.2,45.45411,12.35611,Fondamenta dei Vetrai 25,Promovetro,Fornace,N/A,Murano,N/A,N/A,SI
+Vetreria Archimede Seguso Showroom,Artigianato,Murano,Murano,109,3,45.45311,12.35011,Fondamenta dei Vetrai 1,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Glass Souvenirs,Commercio,Murano,Murano,114,4.1,45.45611,12.35511,Fondamenta dei Vetrai 99,Direct,Negozio,N/A,Murano,N/A,N/A,NO
+Fornace De Majo,Artigianato,Murano,Murano,112,4.2,45.45711,12.35811,Fondamenta Navagero 55,Direct,Fornace,https://demajoilluminazione.com,Murano,N/A,@demajo_glass,SI
+Vetreria Elios,Artigianato,Murano,Murano,116,3,45.45211,12.35111,Calle San Giuseppe 12,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Glass Beads Lab,Artigianato,Murano,Murano,115,4.1,45.45411,12.35411,Fondamenta dei Vetrai 22,Direct,Perle de Vetro,N/A,Murano,N/A,N/A,SI
+Vetreria Sogni di Cristallo,Artigianato,Murano,Murano,112,4.2,45.45611,12.35811,Calle Bertolini 8,Direct,Fornace,https://sognidicristallo.com,Murano,N/A,@sognidicristallo,SI
+Fornace Venetia Studium,Artigianato,Murano,Murano,110,3,45.45111,12.35011,Calle San Cipriano 3,Direct,Fornace,https://venetiastudium.com,Murano,N/A,@fortunyvenice,SI
+Vetreria Mazzega Art & Design,Artigianato,Murano,Murano,114,4.1,45.45311,12.35411,Fondamenta dei Vetrai 2,Direct,Fornace,N/A,Murano,N/A,N/A,SI
+Murano Glass Gallery,Commercio,Murano,Murano,112,4.2,45.45511,12.35711,Fondamenta Navagero 1,Direct,Galería,N/A,Murano,N/A,N/A,NO
+Fornace La Murrina,Artigianato,Murano,Murano,116,3,45.45211,12.34811,Fondamenta dei Vetrai 1,Direct,Fornace,https://lamurrina.it,Murano,N/A,@lamurrina_official,SI

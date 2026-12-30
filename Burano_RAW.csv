@@ -1,0 +1,100 @@
+Nombre,Categoría,Isla,Sestiere,Cota_Inundacion_cm,Lineas_Vaporetto,Latitud,Longitud,Dirección,Fuente,Subtipo,Enlace_Reserva,Sestiere_Oficial,WhatsApp,Redes_Sociales,Verificado
+Fermata Burano SX,Trasporti,Burano,Burano,92,"12, 14, 9, N",45.48545,12.41652,Fondamenta di San Mauro,ACTV,Fermata Vaporetto,N/A,Burano,N/A,N/A,NO
+Museo del Merletto,Cultura,Burano,Burano,98,12,45.48421,12.41788,Piazza Galuppi 187,MUVE,Museo,https://museomerletto.visitmuve.it,Burano,N/A,@museomerletto,NO
+Trattoria da Romano,Ristorazione,Burano,Burano,95,12,45.48455,12.41732,Via Baldassarre Galuppi 221,Guida Michelin,Ristorante Storico,https://daromano.it,Burano,+39041730030,@trattoriadaromano,SI
+Martina Vidal Venezia,Artigianato,Burano,Burano,102,12,45.48588,12.41912,Via San Mauro 307,Promovetro,Atelier Merletto,https://martinavidal.com,Burano,+39041730098,@martinavidalvenezia,SI
+Casa di Bepi Suà,Turismo,Burano,Burano,94,12,45.48488,12.41688,Corte del Pistor,Turismo Venezia,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Trattoria al Gatto Nero,Ristorazione,Burano,Burano,93,12,45.48512,12.41822,Via Giudecca 88,Guida Michelin,Ristorante,https://gattonero.com,Burano,+39041730120,@algattonero_burano,SI
+La Perla Merletti,Artigianato,Burano,Burano,100,12,45.48432,12.41755,Via Baldassarre Galuppi 376,Registro Imprese,Laboratorio Merletto,https://laperlaburano.com,Burano,+39041730025,@laperlaburano,SI
+Pasticceria Costantini,Ristorazione,Burano,Burano,97,12,45.48411,12.41711,Via Baldassarre Galuppi 335,Local,Forno Bussolà,N/A,Burano,+39041730522,N/A,SI
+Riva Rosa,Ristorazione,Burano,Burano,92,12,45.48532,12.41888,Via San Mauro 296,Gambero Rosso,Ristorante,https://rivarosa.it,Burano,+39041730080,@rivarosaburano,SI
+San Martino Vescovo,Religione,Burano,Burano,99,12,45.48388,12.41722,Piazza Galuppi,Diocesi,Chiesa con Campanile Storto,N/A,Burano,N/A,N/A,NO
+Laboratorio Emilia Burano,Artigianato,Burano,Burano,101,12,45.48444,12.41766,Piazza Galuppi 205,Promovetro,Atelier Merletto,https://emiliaburano.it,Burano,+39335882211,@emiliaburano,SI
+Trattoria dal Primo,Ristorazione,Burano,Burano,96,12,45.48466,12.41744,Via Baldassarre Galuppi 162,Local,Ristorante,https://dalprimo.it,Burano,N/A,@dalprimoburano,SI
+New Arte Fittile,Artigianato,Burano,Burano,104,12,45.48499,12.41933,Via San Mauro 312,Direct,Laboratorio Ceramica,N/A,Burano,N/A,N/A,SI
+Casa del Merletto de D'Este,Artigianato,Burano,Burano,98,12,45.48422,12.41799,Via Baldassarre Galuppi 350,Promovetro,Merletto,N/A,Burano,N/A,N/A,SI
+Venice Lace,Artigianato,Burano,Burano,100,12,45.48455,12.41788,Via Baldassarre Galuppi 450,Local,Negozio Merletto,N/A,Burano,N/A,N/A,NO
+Ristorante da Raschi,Ristorazione,Burano,Burano,94,12,45.48355,12.41755,Via Galuppi 12,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Sonia Merletti,Artigianato,Burano,Burano,102,12,45.48511,12.41911,Fondamenta dei Assassini,Direct,Laboratorio Merletto,N/A,Burano,N/A,N/A,SI
+Casa Gialla dei Tre Archi,Turismo,Burano,Burano,91,12,45.48566,12.41855,Fondamenta di San Mauro,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Osteria al Museo,Ristorazione,Burano,Burano,98,12,45.48411,12.41777,Piazza Galuppi 167,Local,Osteria,N/A,Burano,N/A,N/A,NO
+Merletti d'Amore,Artigianato,Burano,Burano,103,12,45.48455,12.41711,Via Baldassarre Galuppi 88,Local,Merletto,N/A,Burano,N/A,N/A,NO
+Casa Rossa Intenso,Turismo,Burano,Burano,92,12,45.48611,12.41711,Via Giudecca 12,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Fornace Orsoni Burano,Artigianato,Burano,Burano,97,12,45.48588,12.41688,Calle San Mauro,Direct,Mosaico,N/A,Burano,N/A,N/A,SI
+Ristorante al Vecio Pipa,Ristorazione,Burano,Burano,95,12,45.48433,12.41811,Via Giudecca 32,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Arco del Terribile Merletti,Artigianato,Burano,Burano,99,12,45.48399,12.41711,Piazza Galuppi 5,Local,Atelier,N/A,Burano,N/A,N/A,SI
+Casa Blu Cobalto,Turismo,Burano,Burano,93,12,45.48533,12.41955,Fondamenta di San Mauro,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Trattoria al Ponticello,Ristorazione,Burano,Burano,94,12,45.48511,12.41788,Fondamenta di San Mauro 1,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Sandro Merletti Burano,Artigianato,Burano,Burano,101,12,45.48466,12.41766,Via Galuppi 150,Direct,Merletto,N/A,Burano,N/A,N/A,SI
+Forno d'Asolo Burano,Ristorazione,Burano,Burano,96,12,45.48422,12.41788,Via Galuppi 54,Local,Forno,N/A,Burano,N/A,N/A,NO
+Casa Rosa Shocking,Turismo,Burano,Burano,92,12,45.48555,12.41666,Calle della Provvidenza,Turismo,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Atelier Merletti Dalla Mora,Artigianato,Burano,Burano,104,12,45.48488,12.41811,Via Galuppi 20,Promovetro,Merletto,N/A,Burano,N/A,N/A,SI
+Bar Bepi,Ristorazione,Burano,Burano,91,12,45.48522,12.41722,Via San Mauro,Local,Bar,N/A,Burano,N/A,N/A,NO
+Casa Arancione del Pescatore,Turismo,Burano,Burano,95,12,45.48411,12.41988,Via Giudecca,Turismo,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Maddalena Merletti,Artigianato,Burano,Burano,100,12,45.48466,12.41733,Via Galuppi 110,Direct,Merletto,N/A,Burano,N/A,N/A,SI
+Osteria al Duomo,Ristorazione,Burano,Burano,97,12,45.48377,12.41744,Via Galuppi 4,Local,Osteria,N/A,Burano,N/A,N/A,NO
+Casa dei Fiori Burano,Turismo,Burano,Burano,93,12,45.48588,12.41822,Calle dei Fiori,Web,Appartamento Turistico,N/A,Burano,N/A,N/A,NO
+Lace Museum Shop,Commercio,Burano,Burano,98,12,45.48421,12.41788,Museo Merletto,Shop,Souvenirs,N/A,Burano,N/A,N/A,NO
+Casa Verde Smeraldo,Turismo,Burano,Burano,94,12,45.48622,12.41788,Rio Terrà del Pizzo,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Trattoria da Primo Burano,Ristorazione,Burano,Burano,95,12,45.48455,12.41755,Piazza Galuppi 2,Local,Ristorante,N/A,Burano,+39041739999,N/A,SI
+Arte del Merletto Luigina,Artigianato,Burano,Burano,102,12,45.48511,12.41811,Via San Mauro,Direct,Laboratorio,N/A,Burano,N/A,N/A,SI
+Il Gatto Nero Boutique,Commercio,Burano,Burano,93,12,45.48512,12.41822,Via Giudecca,Direct,Negozio,N/A,Burano,N/A,@gattonerodecor,NO
+Piazza Baldassarre Galuppi,Cultura,Burano,Burano,90,12,45.48444,12.41755,Piazza Galuppi,Comune,Piazza Principale,N/A,Burano,N/A,N/A,NO
+Casa del Pescatore Rosso,Turismo,Burano,Burano,92,12,45.48488,12.41622,Fondamenta di San Mauro,Local,Punto Panoramico,N/A,Burano,N/A,N/A,NO
+Bottega del Vetro Burano,Artigianato,Burano,Burano,103,12,45.48511,12.41888,Via Giudecca 5,Direct,Vetro Lampwork,N/A,Burano,N/A,N/A,SI
+Ristorante Principe,Ristorazione,Burano,Burano,96,12,45.48422,12.41722,Via Galuppi 1,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Encaje Burano Design,Artigianato,Burano,Burano,100,12,45.48477,12.41799,Via Galuppi 300,Direct,Merletto Contemporaneo,N/A,Burano,N/A,N/A,SI
+Osteria Maddalena,Ristorazione,Burano,Burano,94,12,45.48566,12.41766,Calle Maddalena,Local,Osteria,N/A,Burano,N/A,N/A,NO
+Casa Celeste Pastello,Turismo,Burano,Burano,91,12,45.48611,12.41811,Fondamenta di San Mauro,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Laboratorio Anna,Artigianato,Burano,Burano,101,12,45.48444,12.41711,Via Galuppi 12,Direct,Merletto,N/A,Burano,N/A,N/A,SI
+Trattoria da Giorgio,Ristorazione,Burano,Burano,95,12,45.48555,12.41733,Via San Mauro 1,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Ponte dell'Amore View,Turismo,Burano,Burano,90,12,45.48511,12.41766,Ponte del Rio,Local,Vista Panoramica,N/A,Burano,N/A,N/A,NO
+Fandamenta Cao di Rio,Turismo,Burano,Burano,89,12,45.48522,12.41833,Fondamenta di San Mauro,Local,Zona Panoramica,N/A,Burano,N/A,N/A,NO
+Gelateria Alberto,Ristorazione,Burano,Burano,94,12,45.48421,12.41722,Via Galuppi 15,Local,Gelateria,N/A,Burano,N/A,N/A,NO
+Casa del Merletto Fantin,Artigianato,Burano,Burano,102,12,45.48455,12.41788,Via Galuppi 305,Direct,Merletto,N/A,Burano,N/A,N/A,SI
+Trattoria da Bepi,Ristorazione,Burano,Burano,95,12,45.48511,12.41711,Via San Mauro 12,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Casa Violetta,Turismo,Burano,Burano,92,12,45.48622,12.41744,Rio Terrà,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Merletti di Burano di Maria,Artigianato,Burano,Burano,100,12,45.48466,12.41744,Via Galuppi 22,Direct,Laboratorio,N/A,Burano,N/A,N/A,SI
+Calle della Provvidenza,Turismo,Burano,Burano,91,12,45.48566,12.41688,Calle della Provvidenza,Local,Calle Colorata,N/A,Burano,N/A,N/A,NO
+Bar Galuppi,Ristorazione,Burano,Burano,90,12,45.48433,12.41777,Piazza Galuppi,Local,Bar,N/A,Burano,N/A,N/A,NO
+Calle di San Martino,Turismo,Burano,Burano,94,12,45.48399,12.41722,Calle San Martino,Local,Calle Histórica,N/A,Burano,N/A,N/A,NO
+Vivere Burano (B&B),Ospitalità,Burano,Burano,96,12,45.48511,12.41822,Calle del Pistor,Booking,Alojamiento,N/A,Burano,N/A,@vivereburano,NO
+Calle dei Cordari,Turismo,Burano,Burano,92,12,45.48588,12.41788,Calle dei Cordari,Local,Calle Colorata,N/A,Burano,N/A,N/A,NO
+Alimentari da Gino,Commercio,Burano,Burano,94,12,45.48411,12.41766,Via Galuppi,Local,Tienda Alimentación,N/A,Burano,N/A,N/A,NO
+Atelier Merletto Antico,Artigianato,Burano,Burano,103,12,45.48477,12.41722,Piazza Galuppi,Historical,Merletto,N/A,Burano,N/A,N/A,SI
+Casa del Pescatore Verde,Turismo,Burano,Burano,91,12,45.48633,12.41766,Calle dei Cordari,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Ristorante Ruggero,Ristorazione,Burano,Burano,95,12,45.48488,12.41855,Via San Mauro,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Burano Experience,Turismo,Burano,Burano,93,12,45.48544,12.41688,Fermata Burano,Direct,Tour Operador,N/A,Burano,N/A,@buranoexperience,NO
+Panificio Pasticceria Palmisano,Ristorazione,Burano,Burano,96,12,45.48421,12.41755,Via Galuppi 355,Local,Forno Tradicional,N/A,Burano,+39041730010,N/A,SI
+Corte della Comare,Turismo,Burano,Burano,93,12,45.48499,12.41711,Corte Comare,Local,Rincón Típico,N/A,Burano,N/A,N/A,NO
+Fondamenta di San Mauro Canal,Turismo,Burano,Burano,88,12,45.48555,12.41788,Fondamenta San Mauro,Local,Vista Canal,N/A,Burano,N/A,N/A,NO
+Lace Museum Cafe,Ristorazione,Burano,Burano,98,12,45.48421,12.41788,Piazza Galuppi,MUVE,Cafetería,N/A,Burano,N/A,N/A,NO
+Atelier Buranello,Artigianato,Burano,Burano,101,12,45.48466,12.41733,Via Galuppi 12,Direct,Merletto,N/A,Burano,N/A,N/A,SI
+Pescaderia de Burano,Commercio,Burano,Burano,90,12,45.48522,12.41833,Piazza Galuppi,Comune,Mercado Pescado,N/A,Burano,N/A,N/A,NO
+Casa Turquesa,Turismo,Burano,Burano,92,12,45.48644,12.41811,Fondamenta di San Mauro,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Trattoria da Gianni,Ristorazione,Burano,Burano,95,12,45.48422,12.41711,Via Galuppi,Local,Trattoria,N/A,Burano,N/A,N/A,NO
+Merletti e Ricami Rossi,Artigianato,Burano,Burano,102,12,45.48477,12.41755,Via Galuppi,Direct,Laboratorio,N/A,Burano,N/A,N/A,SI
+Calle dei Squeri,Turismo,Burano,Burano,94,12,45.48588,12.41688,Calle dei Squeri,Local,Calle Colorata,N/A,Burano,N/A,N/A,NO
+Bar ai Artisti,Ristorazione,Burano,Burano,92,12,45.48433,12.41788,Via Galuppi,Local,Bar,N/A,Burano,N/A,N/A,NO
+Casa Menta,Turismo,Burano,Burano,93,12,45.48655,12.41822,Rio Terrà,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Osteria Buranella,Ristorazione,Burano,Burano,97,12,45.48411,12.41744,Via Galuppi,Local,Osteria,N/A,Burano,N/A,N/A,NO
+Atelier Merletti Luciana,Artigianato,Burano,Burano,101,12,45.48488,12.41722,Via San Mauro,Direct,Merletto,N/A,Burano,N/A,N/A,SI
+Fondamenta della Giudecca (Burano),Turismo,Burano,Burano,89,12,45.48588,12.41711,Fondamenta Giudecca,Local,Vista Canal,N/A,Burano,N/A,N/A,NO
+Tabaccheria Burano,Commercio,Burano,Burano,94,12,45.48422,12.41777,Via Galuppi,Local,Servicios,N/A,Burano,N/A,N/A,NO
+Casa de la Abuela Merletto,Turismo,Burano,Burano,98,12,45.48499,12.41733,Corte Comare,Local,Sitio Histórico,N/A,Burano,N/A,N/A,NO
+Squeri de Burano (Sitio),Industria,Burano,Burano,96,12,45.48599,12.41655,Calle dei Squeri,Historical,Antiguo Astillero,N/A,Burano,N/A,N/A,NO
+Bar de la Plaza,Ristorazione,Burano,Burano,90,12,45.48433,12.41755,Piazza Galuppi,Local,Bar,N/A,Burano,N/A,N/A,NO
+Calle dei Piloti,Turismo,Burano,Burano,94,12,45.48622,12.41711,Calle dei Piloti,Local,Calle Colorata,N/A,Burano,N/A,N/A,NO
+Farmacia Burano,Salute,Burano,Burano,95,12,45.48422,12.41788,Via Galuppi,Local,Farmacia,N/A,Burano,N/A,N/A,NO
+Casa Lavanda,Turismo,Burano,Burano,92,12,45.48666,12.41844,Rio Terrà del Pizzo,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Trattoria da Sandro,Ristorazione,Burano,Burano,95,12,45.48455,12.41744,Via Galuppi,Local,Trattoria,N/A,Burano,N/A,N/A,NO
+Ponte di Via Galuppi,Trasporti,Burano,Burano,90,12,45.48411,12.41755,Via Galuppi,Comune,Punto de Paso,N/A,Burano,N/A,N/A,NO
+Fondamenta di Terranova,Turismo,Burano,Burano,89,12,45.48688,12.41755,Fondamenta Terranova,Local,Zona Residencial,N/A,Burano,N/A,N/A,NO
+Trattoria da Luca,Ristorazione,Burano,Burano,95,12,45.48422,12.41733,Via Galuppi,Local,Ristorante,N/A,Burano,N/A,N/A,NO
+Casa Ocre,Turismo,Burano,Burano,93,12,45.48699,12.41788,Fondamenta Terranova,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Merletti di Burano Dal Zotto,Artigianato,Burano,Burano,101,12,45.48444,12.41711,Via Galuppi,Direct,Laboratorio,N/A,Burano,N/A,N/A,SI
+Centro Medico Burano,Salute,Burano,Burano,98,12,45.48511,12.41766,Piazza Galuppi,Sanità,Punto Médico,N/A,Burano,N/A,N/A,NO
+Calle dei Furlani (Burano),Turismo,Burano,Burano,92,12,45.48555,12.41711,Calle Furlani,Local,Calle Colorata,N/A,Burano,N/A,N/A,NO
+Bar del Canal,Ristorazione,Burano,Burano,91,12,45.48511,12.41733,Fondamenta San Mauro,Local,Bar,N/A,Burano,N/A,N/A,NO
+Casa Girasol,Turismo,Burano,Burano,93,12,45.48622,12.41722,Via Galuppi,Social,Casa Colorata,N/A,Burano,N/A,N/A,NO
+Atelier Merletto Tradizione,Artigianato,Burano,Burano,102,12,45.48455,12.41755,Piazza Galuppi,Direct,Laboratorio,N/A,Burano,N/A,N/A,SI

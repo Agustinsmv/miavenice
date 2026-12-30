@@ -1,0 +1,6 @@
+# 4. Palazzo Dandolo a S. Moisè (poscia Pubblico Ridotto)
+
+*Parte I. Palazzi ed Edifici Principali*
+
+* **Origini:** Sebbene i Dandolo possedessero beni a S. Moisè già nel 1362 (Benedetto q. Pietro Dandolo), l'erezione del palazzo è attribuita, secondo Girolamo Priuli, a Marco Dandolo q. Benedetto, che fece testamento il 3 ottobre 1443 e morì il 24 novembre 1444. I suoi discendenti, tra cui i senatori Marco e Matteo Dandolo nel secolo XVI, vi risiedettero prima di affittarlo.
+* **Episodio diplomatico del 1542:** Dotato di un giardino prospiciente il Canal Grande, il palazzo fu residenza di Guglielmo Pellicier, vescovo di Rodez e ambasciatore di Francia a Venezia. Nell'agosto del 1542, il traditore veronese Agostino Abondio — che filtrava segreti della Repubblica verso la Porta Ottomana — si rifugiò nel palazzo avvalendosi dell'immunità diplomatica. L'*avvogador di Comun* Bernardo Zorzi accorse con il *bargello* e i suoi uomini, scatenando un violento scontro nel cortile e dai tetti (da cui i servi dell'ambasciatore lanciavano tegole), finché il Consiglio e il Collegio inviarono i procuratori Alessandro Contarini e Vincenzo Grimani per esigere la consegna di Abondio sotto minaccia di assalto.

@@ -1,0 +1,6 @@
+# 4. Palazzo Dandolo a S. Moisè (poscia Pubblico Ridotto)
+
+*Part I. Principal Palaces and Buildings*
+
+* **Origins:** Although the Dandolo family held property in S. Moisè as early as 1362 (Benedetto q. Pietro Dandolo), the erection of the palace is attributed, according to Girolamo Priuli, to Marco Dandolo q. Benedetto, who made his will on 3 October 1443 and died on 24 November 1444. His descendants, including the senators Marco and Matteo Dandolo in the 16th century, resided there before renting it out.
+* **Diplomatic episode of 1542:** Featuring a garden facing the Grand Canal, the palace was the residence of Guillaume Pellicier, Bishop of Rodez and French ambassador to Venice. In August 1542, the Veronese traitor Agostino Abondio—who was leaking secrets of the Republic to the Ottoman Porte—took refuge in the palace under diplomatic immunity. The *avvogador di Comun* Bernardo Zorzi arrived with the *bargello* and his men, sparking a violent clash in the courtyard and from the rooftops (from which the ambassador's servants hurled roof tiles), until the Council and the Collegio sent the procurators Alessandro Contarini and Vincenzo Grimani to demand Abondio's surrender under threat of storming the building.

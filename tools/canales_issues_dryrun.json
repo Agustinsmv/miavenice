@@ -1,0 +1,135 @@
+{
+  "total_json": 230,
+  "records_in_load_draft": 182,
+  "shape_stats": {
+    "null": 182,
+    "geojson_polygon": 40,
+    "geojson_multipolygon": 8
+  },
+  "centroid_rescued_from_shape": 1,
+  "in_bbox_count": 176,
+  "named_without_orig_coords_count": 5,
+  "named_without_orig_coords": [
+    {
+      "birth_id": "MADO",
+      "Name": "Rio della Madonnetta",
+      "rescued_lat": 45.43755344,
+      "rescued_lng": 12.33047566,
+      "coords_origen": "shape_centroid"
+    },
+    {
+      "birth_id": "SCOM",
+      "Name": "Canal de la Scomenzera",
+      "rescued_lat": null,
+      "rescued_lng": null,
+      "coords_origen": null
+    },
+    {
+      "birth_id": "CELE",
+      "Name": "Rielo drio la Celestia o de l'Arsenal",
+      "rescued_lat": null,
+      "rescued_lng": null,
+      "coords_origen": null
+    },
+    {
+      "birth_id": "DGIO",
+      "Name": "Darsena San Giorgio",
+      "rescued_lat": null,
+      "rescued_lng": null,
+      "coords_origen": null
+    },
+    {
+      "birth_id": "GRAN",
+      "Name": "Canal Grande",
+      "rescued_lat": null,
+      "rescued_lng": null,
+      "coords_origen": null
+    }
+  ],
+  "case_2fis": {
+    "birth_id": "2FIS",
+    "Name": "Rio secondo de Sacca Fisola",
+    "raw_lat": 45.42600077,
+    "raw_lng": 45.42600077,
+    "rescued_lat": null,
+    "rescued_lng": null,
+    "coords_origen": null
+  },
+  "empty_records_count": 48,
+  "empty_records_ids": [
+    "CTIA",
+    "VETR",
+    "BEAT",
+    "SSER",
+    "SCUO",
+    "CAND",
+    "TASS",
+    "SECO",
+    "LEPA",
+    "CTEO",
+    "DROM",
+    "TRNC",
+    "ONGA",
+    "CGRA",
+    "MAVA",
+    "VEMA",
+    "PARM",
+    "NAVI",
+    "CSER",
+    "TPER",
+    "DEM1",
+    "CIMI",
+    "TERR",
+    "DELE",
+    "BACI",
+    "CALA",
+    "DEMU",
+    "CDON",
+    "CANA",
+    "CATM",
+    "CANT",
+    "AMAV",
+    "DEM2",
+    "TEOD",
+    "FNUO",
+    "GIUD",
+    "ASSA",
+    "COLE",
+    "PONT",
+    "BASS",
+    "MALA",
+    "FUOC",
+    "ROVI",
+    "SVEV",
+    "FORT",
+    "NICL",
+    "FALB",
+    "CDIE"
+  ],
+  "encoding_ufffd_after_clean": {
+    "name": 5,
+    "intro_it": 118,
+    "intro_en": 125
+  },
+  "with_ismar_links": 180,
+  "proposed_schema": {
+    "table_or_extension": "public.canales (tabla dedicada) o extension de public.lugares + geometrias",
+    "recommended_columns": [
+      "ck_id text PRIMARY KEY",
+      "birth_id text UNIQUE",
+      "gis_id text",
+      "nombre text",
+      "latitud double precision",
+      "longitud double precision",
+      "geom geometry(Point, 4326)",
+      "shape_geom geometry(MultiPolygon, 4326) (si existe shape)",
+      "length_m double precision",
+      "area_m2 double precision",
+      "average_depth_m double precision",
+      "target_depth_cm double precision",
+      "insula_number text",
+      "ismar_links jsonb/text",
+      "intro_it text"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+[
+  {
+    "id": 9449,
+    "nombre": "Chiesa Santo Spirito",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "Diocesi di Chioggia / Parrocchia Spirito Santo Sottomarina",
+    "notas_historicas": "Iglesia moderna de ladrillo visto en Sottomarina (Chioggia), construida entre 1956 y 1958 durante la expansión de Borgo Nuovo y erigida en parroquia en 1965. Alberga en su interior una gran tela de la Pentecostés de Federico Bellomi."
+  },
+  {
+    "id": 9453,
+    "nombre": "Chiesa di Santa Croce",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "Diocesi di Chioggia / Patrimonio Chioggia",
+    "notas_historicas": "Templo del centro histórico de Chioggia de origen trecentista y reconstruido en 1481 como sede de la Confraternita dei Bianchi, reconocible por la cruz blanca de mármol en su fachada. Suprimida en época napoleónica, hoy alberga dependencias de la Capitaneria di Porto."
+  },
+  {
+    "id": 9483,
+    "nombre": "Oratorio della Santissima Trinità",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "Patriarcato di Venezia / BeWeB",
+    "notas_historicas": "Oratorio subsidiario en Carpenedo (Mestre) dependiente de la parroquia de la Santissima Trinità, catalogado en el repertorio diocesano del Patriarcado de Venecia."
+  },
+  {
+    "id": 9497,
+    "nombre": "Convento dei Cappuccini",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "BeWeB / Frati Minori Cappuccini del Triveneto",
+    "notas_historicas": "Conjunto conventual de Mestre fundado entre 1612 y 1613 con iglesia consagrada en 1619 bajo la advocación de San Carlo Borromeo. Alberga la Curia y el Archivo Provincial de los Capuchinos del Triveneto junto a su histórica obra asistencial."
+  },
+  {
+    "id": 9529,
+    "nombre": "Bet Chabad",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "JewishVenice / Chabad Venezia",
+    "notas_historicas": "Centro comunitario, sinagoga y punto de acogida de la comunidad judía en el histórico Ghetto de Venecia (Cannaregio), el gueto más antiguo del mundo."
+  },
+  {
+    "id": 9569,
+    "nombre": "Oratorio di Santa Maria dell'Addolorata",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "BeWeB / Conoscere Venezia",
+    "notas_historicas": "Oratorio del siglo XVIII junto al Rio de la Crea (Cannaregio), erigido por el abate Francesco Zanutti y reabierto hacia 1840 para la enseñanza doctrinal. Secolarizado en el siglo XX, hoy acoge actividades culturales."
+  },
+  {
+    "id": 9622,
+    "nombre": "Oratorio della Madre di Dio",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "BeWeB / Conoscere Venezia",
+    "notas_historicas": "Antiguo oratorio del conjunto asistencial Contarini en San Giobbe (Cannaregio), autorizado en 1512 por el capítulo de San Geremia para celebrar misas en favor de los acogidos del hospicio contiguo."
+  },
+  { "id": 9625, "nombre": "cappella del corpo di San Marco", "categoria_probable": "templos_oratorios_historicos", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9445, "nombre": "Chiesa della Madonna di Lourdes e Santa Maria Goretti", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9446, "nombre": "Salesiani di Chioggia", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9452, "nombre": "Parrocchia San Giovanni Battista", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9459, "nombre": "Madonna della Salute", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9461, "nombre": "Sala del Regno dei Testimoni di Geova", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9463, "nombre": "Chiesa Cristiana Evangelica A.D.I.", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9464, "nombre": "Santa Maria della Pace", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9465, "nombre": "Chiesa della Resurrezione", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9468, "nombre": "Chiesa Avventista del Settimo Giorno", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9469, "nombre": "Chiesa evangelica valdese", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9471, "nombre": "Santa Maria Immacolata di Lourdes", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9472, "nombre": "Sacro Cuore", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9473, "nombre": "Chiesa Ortodossa di Santa Agata Sita", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  {
+    "id": 9474,
+    "nombre": "Chiesa di Santa Rita da Cascia",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB (beweb.chiesacattolica.it)",
+    "notas_historicas": "Parroquia de Mestre erigida en 1957 tras segregarse de San Lorenzo. El templo, proyectado por el arquitecto Marino Meo e iniciado ese mismo año, presenta nave única con techo artesonado."
+  },
+  {
+    "id": 9477,
+    "nombre": "Parrocchia di Santa Maria Ausiliatrice in Gazzera",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "Patriarcato di Venezia / Parrocchia Gazzera",
+    "notas_historicas": "Iglesia parroquial del barrio de Gazzera (Mestre), integrada en la red pastoral del Patriarcato de Venecia con actividad litúrgica, educativa y comunitaria."
+  },
+  {
+    "id": 9480,
+    "nombre": "Chiesa Parrocchiale di San Pio X",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB (beweb.chiesacattolica.it)",
+    "notas_historicas": "Parroquia de Marghera instituida en 1956 por el cardenal Angelo Roncalli. Su templo actual, de planta hexagonal en hormigón armado, fue construido entre 1964 y 1966 y consagrado en 1972 por el patriarca Albino Luciani."
+  },
+  {
+    "id": 9481,
+    "nombre": "Chiesa di San Michele Arcangelo",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB / Annuario Cattolico",
+    "notas_historicas": "Iglesia parroquial principal del barrio de Marghera, construida entre 1950 y 1954 según proyecto del arquitecto Brenno Del Giudice."
+  },
+  {
+    "id": 9482,
+    "nombre": "San Lorenzo Giustiniani",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB (beweb.chiesacattolica.it)",
+    "notas_historicas": "Iglesia parroquial del barrio de Cipressina (Mestre), edificada entre 1959 y 1962 por iniciativa de Juan XXIII en memoria del primer patriarca de Venecia, con líneas navales de Marino Meo y campanario curvilíneo."
+  },
+  { "id": 9485, "nombre": "Chiesa di San Pietro Orseolo", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9488, "nombre": "Chiesa di San Giuseppe", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9496, "nombre": "Chiesa Parrocchiale del Corpus Domini", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  {
+    "id": 9498,
+    "nombre": "Chiesa del Cuore Immacolato di Maria",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB (beweb.chiesacattolica.it)",
+    "notas_historicas": "Conocida como 'La Pellegrina' en el barrio Altobello de Mestre, fue iniciada en 1950 por Renato Renosto y consagrada en 1955 por el patriarca Angelo Roncalli; está confiada a los Padres Somascos."
+  },
+  { "id": 9566, "nombre": "Testimoni di Geova", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null }
+]

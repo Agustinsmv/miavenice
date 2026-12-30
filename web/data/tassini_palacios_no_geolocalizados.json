@@ -1,0 +1,38 @@
+[
+  {
+    "numero": 47,
+    "slug": "palazzo-piacentini-a-s-giovanni-nuovo",
+    "nombre_es": "Palazzo Piacentini (a S. Giovanni Nuovo)",
+    "nombre_en": "Palazzo Piacentini (a S. Giovanni Nuovo)",
+    "nombre_it": "Palazzo Piacentini (a S. Giovanni Nuovo)",
+    "descripcion_es": "* **Ubicación:** Calle Piasentini, N. A. 4392.\n* **Reseña:** Edificado en el siglo XIV por los Michiel, restaurado en el XV por los Baffo y poseído luego por los Molin, pasando por matrimonio a los Piacentini. Cicogna ilustró lápidas y bajorrelieves de su interior.",
+    "descripcion_en": "* **Location:** Calle Piasentini, N. A. 4392.\n* **Overview:** Built in the 14th century by the Michiel, restored in the 15th by the Baffo, and later owned by the Molin, passing by marriage to the Piacentini. Cicogna illustrated plaques and bas-reliefs from its interior.",
+    "descripcion_it": "* **Ubicazione:** Calle Piasentini, N. A. 4392.\n* **Scheda:** Edificato nel secolo XIV dai Michiel, restaurato nel XV dai Baffo e posseduto poi dai Molin, passando per matrimonio ai Piacentini. Cicogna illustrò lapidi e bassorilievi del suo interno.",
+    "sestiere": "Castello",
+    "parroquia": "S. Giovanni Nuovo",
+    "numero_anagrafico": "4392",
+    "canal_o_calle_principal": "Calle Piasentini",
+    "ubicacion_exacta": "Calle Piasentini | N. A. 4392",
+    "estado_fisico": "demolido",
+    "estado_revision": "no_existe",
+    "notas": "Confirmado manualmente como desaparecido | Antiguo Castello N.A. 4392, Calle Piasentini (S. Giovanni Nuovo); ref. cívico 4392a en OSM: 45.4354591, 12.3404506"
+  },
+  {
+    "numero": 76,
+    "slug": "palazzo-bembo-a-s-ternita",
+    "nombre_es": "Palazzo Bembo (a S. Ternita)",
+    "nombre_en": "Palazzo Bembo (a S. Ternita)",
+    "nombre_it": "Palazzo Bembo (a S. Ternita)",
+    "descripcion_es": "* **Ubicación:** Calle Magno, N. A. 2963.\n* **Reseña:** Célebre por su escalera descubierta en el patio, considerada por Selvatico uno de los monumentos más graciosos de la arquitectura ojival del siglo XIV. Perteneció quizá a los Dalle Boccole y en el siglo XVIII a Ottaviano Contarini, pasando en parte a los Bembo por el matrimonio en 1760 de Laura Contarini con Vincenzo Bembo.",
+    "descripcion_en": "* **Location:** Calle Magno, N. A. 2963.\n* **Overview:** Famous for its open staircase in the courtyard, considered by Selvatico one of the most graceful monuments of 14th-century pointed-arch architecture. It may have belonged to the Dalle Boccole and in the 18th century to Ottaviano Contarini, passing in part to the Bembo through the 1760 marriage of Laura Contarini to Vincenzo Bembo.",
+    "descripcion_it": "* **Ubicazione:** Calle Magno, N. A. 2963.\n* **Scheda:** Celebre per la scala scoperta nel cortile, considerata dal Selvatico uno dei monumenti più graziosi dell'architettura ogivale del secolo XIV. Appartenne forse ai Dalle Boccole e nel secolo XVIII a Ottaviano Contarini, passando in parte ai Bembo per il matrimonio nel 1760 di Laura Contarini con Vincenzo Bembo.",
+    "sestiere": "Castello",
+    "parroquia": "S. Ternita",
+    "numero_anagrafico": "2963",
+    "canal_o_calle_principal": "Calle Magno",
+    "ubicacion_exacta": "Calle Magno | N. A. 2963",
+    "estado_fisico": "sin_confirmar",
+    "estado_revision": "pendiente",
+    "notas": "Dejado pendiente manualmente: Castello, Calle Magno N.A. 2963 (S. Ternita), sin cívico exacto en OSM/Wikidata"
+  }
+]

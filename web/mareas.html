@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiaVenice — Mareas y Simulador de Acqua Alta</title>
+  <meta name="description" content="Estaciones de marea CPSM en tiempo real y simulador orientativo de cotas de acqua alta en Venecia.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="./css/mobile.css" media="(max-width: 768px)">
+</head>
+<body data-page="mareas">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">MV</span>
+        <div>
+          <h1 class="brand-title">MiaVenice</h1>
+          <p class="brand-subtitle" data-i18n="mareas.subtitle">Estaciones de marea CPSM y simulador de acqua alta</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="header-link" href="index.html" data-i18n="nav.map">Mapa</a>
+        <a class="header-link" href="guias.html" data-i18n="nav.guides">Guías</a>
+        <a class="header-link" href="vaporetto.html" data-i18n="nav.vaporetto">Vaporetto</a>
+        <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a class="header-link" href="alojamientos.html" data-i18n="nav.lodgingShort">Alojamientos</a>
+        <nav class="lang-switcher" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="mareas-page">
+    <aside class="mareas-panel" aria-label="Panel de mareas y simulación">
+      <section class="mareas-card mareas-live-card">
+        <div class="mareas-card-header">
+          <span class="status-label" data-i18n="mareas.liveTitle">Marea actual (Punta Salute)</span>
+          <button type="button" id="btn-sync-live" class="mareas-pill-btn" data-i18n="mareas.useLive">Usar actual</button>
+        </div>
+        <div class="mareas-live-row">
+          <strong id="mareas-live-val" class="mareas-live-val">-- cm</strong>
+          <span id="mareas-live-badge" class="mareas-level-badge">Normal</span>
+        </div>
+        <p id="mareas-live-meta" class="mareas-meta-text">Cargando estaciones CPSM...</p>
+      </section>
+
+      <section class="mareas-card mareas-forecast-card">
+        <div class="mareas-card-header">
+          <span class="status-label" data-i18n="mareas.forecastTitle">Previsión orientativa (48 h)</span>
+          <strong id="mareas-forecast-peak" class="mareas-forecast-peak">--</strong>
+        </div>
+        <div id="mareas-forecast-chart" class="mareas-forecast-chart">Cargando previsión...</div>
+        <p id="mareas-forecast-note" class="mareas-disclaimer" data-i18n="mareas.forecastNote">
+          Tendencia Open-Meteo Marine calibrada con Punta Salute. No modela cierres del MOSE. Haz clic en una hora para simularla.
+        </p>
+      </section>
+
+      <section class="mareas-card mareas-sim-card">
+        <div class="mareas-card-header">
+          <label for="mareas-slider" class="status-label" data-i18n="mareas.simTitle">Simulador de marea (ZMPS)</label>
+          <strong id="mareas-sim-val" class="mareas-sim-val">+22 cm</strong>
+        </div>
+
+        <input id="mareas-slider" class="mareas-slider" type="range" min="0" max="165" step="5" value="22">
+
+        <div class="mareas-presets" role="group" aria-label="Escenarios de marea">
+          <button type="button" class="mareas-preset-btn" data-cm="80">+80</button>
+          <button type="button" class="mareas-preset-btn" data-cm="100">+100</button>
+          <button type="button" class="mareas-preset-btn" data-cm="110">+110</button>
+          <button type="button" class="mareas-preset-btn" data-cm="120">+120</button>
+          <button type="button" class="mareas-preset-btn" data-cm="140">+140</button>
+          <button type="button" class="mareas-preset-btn" data-cm="160">+160</button>
+        </div>
+
+        <div class="mareas-impact-box">
+          <div class="mareas-impact-stat">
+            <span data-i18n="mareas.cityAffected">Superficie ciudad afectada (CPSM)</span>
+            <strong id="mareas-cpsm-pct">0%</strong>
+          </div>
+          <div class="mareas-impact-bar"><div id="mareas-cpsm-bar" class="mareas-impact-fill"></div></div>
+          <p id="mareas-sim-summary" class="mareas-meta-text"></p>
+        </div>
+
+        <div class="mareas-toggles">
+          <label class="mareas-check"><input type="checkbox" id="chk-stations" checked> <span data-i18n="mareas.showStations">Estaciones CPSM (14)</span></label>
+          <label class="mareas-check"><input type="checkbox" id="chk-zones" checked> <span data-i18n="mareas.showZones">Zonas y campi (DTM)</span></label>
+        </div>
+      </section>
+
+      <section class="mareas-card mareas-zones-card">
+        <div class="mareas-card-header">
+          <h2 class="mareas-section-title" data-i18n="mareas.zonesTitle">Zonas clave según cota</h2>
+          <span id="mareas-affected-count" class="results-count">0</span>
+        </div>
+        <div id="mareas-zones-list" class="mareas-zones-list"></div>
+      </section>
+
+      <section class="mareas-card mareas-links-card">
+        <div class="mareas-official-links">
+          <a class="mareas-ext-link" href="https://www.comune.venezia.it/maree" target="_blank" rel="noopener noreferrer" data-i18n="mareas.cpsmChart">Portal previsión CPSM ↗</a>
+          <a class="mareas-ext-link" href="https://www.comune.venezia.it/it/content/percorsi-su-passerelle" target="_blank" rel="noopener noreferrer" data-i18n="mareas.passerelle">Atlante delle Passerelle ↗</a>
+        </div>
+        <p class="mareas-disclaimer" data-i18n="mareas.disclaimer">
+          Orientativo: estaciones en tiempo real CPSM y cotas DTM 5 m (Regione del Veneto, conversión aprox. +24 cm ZMPS).
+        </p>
+      </section>
+    </aside>
+
+    <section class="mareas-map-wrap" aria-label="Mapa de estaciones y zonas de marea">
+      <div id="mareas-map"></div>
+      <div class="mareas-legend" aria-label="Leyenda">
+        <span><i class="dot dot-dry"></i> <span data-i18n="mareas.legDry">Seco (+15 cm margen)</span></span>
+        <span><i class="dot dot-warn"></i> <span data-i18n="mareas.legWarn">Al límite (0 a 15 cm)</span></span>
+        <span><i class="dot dot-flood"></i> <span data-i18n="mareas.legFlood">Afectado</span></span>
+        <span><i class="dot dot-station"></i> <span data-i18n="mareas.legStation">Estación CPSM</span></span>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/mareas.js"></script>
+</body>
+</html>

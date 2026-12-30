@@ -1,0 +1,396 @@
+{
+  "fuente": "Regione del Veneto IDT - rv:DTM_RV_5m_3003 (mediana 5 puntos, 5m) + conversión aproximada ZMPS (+24 cm)",
+  "nota": "Cotas orientativas para simulación. En calli estrechas o junto a edificios el DTM 5m puede variar respecto al levantamiento RAMSES.",
+  "puntos": [
+    {
+      "id": "ref-20",
+      "nombre": "Burano (Piazza Galuppi)",
+      "tipo": "Campi",
+      "sestiere": "Burano",
+      "lat": 45.4852,
+      "lon": 12.4176,
+      "quota_mslm": 0.482,
+      "cota_zmps_cm": 72
+    },
+    {
+      "id": "ref-0",
+      "nombre": "Piazza San Marco (Basílica)",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4342,
+      "lon": 12.3385,
+      "quota_mslm": 0.583,
+      "cota_zmps_cm": 82
+    },
+    {
+      "id": "ref-19",
+      "nombre": "Strada Nova (San Felice)",
+      "tipo": "Calle",
+      "sestiere": "Cannaregio",
+      "lat": 45.4426,
+      "lon": 12.3338,
+      "quota_mslm": 0.721,
+      "cota_zmps_cm": 96
+    },
+    {
+      "id": "ref-12",
+      "nombre": "Punta della Dogana",
+      "tipo": "Riva",
+      "sestiere": "Dorsoduro",
+      "lat": 45.4309,
+      "lon": 12.3362,
+      "quota_mslm": 0.729,
+      "cota_zmps_cm": 97
+    },
+    {
+      "id": "ref-x-5",
+      "nombre": "Campo dei Frari",
+      "tipo": "Campi",
+      "sestiere": "San Polo",
+      "lat": 45.4368,
+      "lon": 12.3266,
+      "quota_mslm": 0.762,
+      "cota_zmps_cm": 100
+    },
+    {
+      "id": "ref-7",
+      "nombre": "Erberia / Rialto Mercato",
+      "tipo": "Campi",
+      "sestiere": "San Polo",
+      "lat": 45.4391,
+      "lon": 12.3346,
+      "quota_mslm": 0.788,
+      "cota_zmps_cm": 103
+    },
+    {
+      "id": "ref-x-14",
+      "nombre": "Campo San Giovanni in Bragora",
+      "tipo": "Campi",
+      "sestiere": "Castello",
+      "lat": 45.4349,
+      "lon": 12.3449,
+      "quota_mslm": 0.811,
+      "cota_zmps_cm": 105
+    },
+    {
+      "id": "ref-11",
+      "nombre": "Zattere ai Gesuati",
+      "tipo": "Fondamenta",
+      "sestiere": "Dorsoduro",
+      "lat": 45.4293,
+      "lon": 12.3282,
+      "quota_mslm": 0.822,
+      "cota_zmps_cm": 106
+    },
+    {
+      "id": "ref-x-15",
+      "nombre": "Campo San Pietro di Castello",
+      "tipo": "Campi",
+      "sestiere": "Castello",
+      "lat": 45.4345,
+      "lon": 12.3596,
+      "quota_mslm": 0.843,
+      "cota_zmps_cm": 108
+    },
+    {
+      "id": "ref-x-16",
+      "nombre": "Fondamenta della Misericordia",
+      "tipo": "Fondamenta",
+      "sestiere": "Cannaregio",
+      "lat": 45.4446,
+      "lon": 12.3323,
+      "quota_mslm": 0.89,
+      "cota_zmps_cm": 113
+    },
+    {
+      "id": "ref-x-21",
+      "nombre": "Lido (Piazzale Santa Maria Elisabetta)",
+      "tipo": "Plaza",
+      "sestiere": "Lido",
+      "lat": 45.4176,
+      "lon": 12.3694,
+      "quota_mslm": 0.894,
+      "cota_zmps_cm": 113
+    },
+    {
+      "id": "ref-x-0",
+      "nombre": "Campo San Luca",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4359,
+      "lon": 12.3347,
+      "quota_mslm": 0.935,
+      "cota_zmps_cm": 117
+    },
+    {
+      "id": "ref-x-9",
+      "nombre": "Campo Sant Alvise",
+      "tipo": "Campi",
+      "sestiere": "Cannaregio",
+      "lat": 45.4472,
+      "lon": 12.3292,
+      "quota_mslm": 0.928,
+      "cota_zmps_cm": 117
+    },
+    {
+      "id": "ref-9",
+      "nombre": "Campo San Polo",
+      "tipo": "Campi",
+      "sestiere": "San Polo",
+      "lat": 45.4373,
+      "lon": 12.3299,
+      "quota_mslm": 0.94,
+      "cota_zmps_cm": 118
+    },
+    {
+      "id": "ref-x-7",
+      "nombre": "Campo Sant Aponal",
+      "tipo": "Campi",
+      "sestiere": "San Polo",
+      "lat": 45.4378,
+      "lon": 12.3324,
+      "quota_mslm": 0.938,
+      "cota_zmps_cm": 118
+    },
+    {
+      "id": "ref-x-12",
+      "nombre": "Campo San Francesco della Vigna",
+      "tipo": "Campi",
+      "sestiere": "Castello",
+      "lat": 45.4383,
+      "lon": 12.3484,
+      "quota_mslm": 0.943,
+      "cota_zmps_cm": 118
+    },
+    {
+      "id": "ref-6",
+      "nombre": "Campo San Bartolomeo (Rialto)",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4374,
+      "lon": 12.3364,
+      "quota_mslm": 0.999,
+      "cota_zmps_cm": 124
+    },
+    {
+      "id": "ref-14",
+      "nombre": "Via Garibaldi",
+      "tipo": "Calle",
+      "sestiere": "Castello",
+      "lat": 45.4305,
+      "lon": 12.3536,
+      "quota_mslm": 1.003,
+      "cota_zmps_cm": 124
+    },
+    {
+      "id": "ref-8",
+      "nombre": "Campo Santa Margherita",
+      "tipo": "Campi",
+      "sestiere": "Dorsoduro",
+      "lat": 45.4337,
+      "lon": 12.3239,
+      "quota_mslm": 1.007,
+      "cota_zmps_cm": 125
+    },
+    {
+      "id": "ref-17",
+      "nombre": "Campo San Giacomo dell Orio",
+      "tipo": "Campi",
+      "sestiere": "Santa Croce",
+      "lat": 45.4402,
+      "lon": 12.3277,
+      "quota_mslm": 1.021,
+      "cota_zmps_cm": 126
+    },
+    {
+      "id": "ref-x-4",
+      "nombre": "Campo San Giacomo da l Orio",
+      "tipo": "Campi",
+      "sestiere": "Santa Croce",
+      "lat": 45.4402,
+      "lon": 12.3277,
+      "quota_mslm": 1.021,
+      "cota_zmps_cm": 126
+    },
+    {
+      "id": "ref-x-8",
+      "nombre": "Campo dei Mori",
+      "tipo": "Campi",
+      "sestiere": "Cannaregio",
+      "lat": 45.4461,
+      "lon": 12.3328,
+      "quota_mslm": 1.033,
+      "cota_zmps_cm": 127
+    },
+    {
+      "id": "ref-21",
+      "nombre": "Murano (Campo San Donato)",
+      "tipo": "Campi",
+      "sestiere": "Murano",
+      "lat": 45.4573,
+      "lon": 12.3563,
+      "quota_mslm": 1.067,
+      "cota_zmps_cm": 131
+    },
+    {
+      "id": "ref-x-10",
+      "nombre": "Campo San Geremia",
+      "tipo": "Campi",
+      "sestiere": "Cannaregio",
+      "lat": 45.4426,
+      "lon": 12.3249,
+      "quota_mslm": 1.068,
+      "cota_zmps_cm": 131
+    },
+    {
+      "id": "ref-1",
+      "nombre": "Piazzetta San Marco (Molo)",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4332,
+      "lon": 12.3396,
+      "quota_mslm": 1.081,
+      "cota_zmps_cm": 132
+    },
+    {
+      "id": "ref-10",
+      "nombre": "Campo Santi Giovanni e Paolo",
+      "tipo": "Campi",
+      "sestiere": "Castello",
+      "lat": 45.4392,
+      "lon": 12.3415,
+      "quota_mslm": 1.161,
+      "cota_zmps_cm": 140
+    },
+    {
+      "id": "ref-18",
+      "nombre": "Campo Santo Stefano",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4333,
+      "lon": 12.3304,
+      "quota_mslm": 1.163,
+      "cota_zmps_cm": 140
+    },
+    {
+      "id": "ref-x-18",
+      "nombre": "Giudecca (Redentore)",
+      "tipo": "Fondamenta",
+      "sestiere": "Giudecca",
+      "lat": 45.4252,
+      "lon": 12.3324,
+      "quota_mslm": 1.163,
+      "cota_zmps_cm": 140
+    },
+    {
+      "id": "ref-x-13",
+      "nombre": "Campo Santa Maria Formosa",
+      "tipo": "Campi",
+      "sestiere": "Castello",
+      "lat": 45.437,
+      "lon": 12.3411,
+      "quota_mslm": 1.205,
+      "cota_zmps_cm": 144
+    },
+    {
+      "id": "ref-x-2",
+      "nombre": "Campo San Maurizio",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4332,
+      "lon": 12.3317,
+      "quota_mslm": 1.214,
+      "cota_zmps_cm": 145
+    },
+    {
+      "id": "ref-x-20",
+      "nombre": "Accademia (Campo della Carità)",
+      "tipo": "Campi",
+      "sestiere": "Dorsoduro",
+      "lat": 45.4314,
+      "lon": 12.3282,
+      "quota_mslm": 1.216,
+      "cota_zmps_cm": 146
+    },
+    {
+      "id": "ref-x-6",
+      "nombre": "Campo San Tomà",
+      "tipo": "Campi",
+      "sestiere": "San Polo",
+      "lat": 45.4361,
+      "lon": 12.3276,
+      "quota_mslm": 1.268,
+      "cota_zmps_cm": 151
+    },
+    {
+      "id": "ref-x-11",
+      "nombre": "Campo dei Gesuiti",
+      "tipo": "Campi",
+      "sestiere": "Cannaregio",
+      "lat": 45.4435,
+      "lon": 12.3388,
+      "quota_mslm": 1.302,
+      "cota_zmps_cm": 154
+    },
+    {
+      "id": "ref-15",
+      "nombre": "Sant Elena (Viale)",
+      "tipo": "Jardín",
+      "sestiere": "Castello",
+      "lat": 45.4268,
+      "lon": 12.362,
+      "quota_mslm": 1.32,
+      "cota_zmps_cm": 156
+    },
+    {
+      "id": "ref-x-1",
+      "nombre": "Campo Sant Angelo",
+      "tipo": "Campi",
+      "sestiere": "San Marco",
+      "lat": 45.4342,
+      "lon": 12.3316,
+      "quota_mslm": 1.331,
+      "cota_zmps_cm": 157
+    },
+    {
+      "id": "ref-x-3",
+      "nombre": "Campo San Barnaba",
+      "tipo": "Campi",
+      "sestiere": "Dorsoduro",
+      "lat": 45.4334,
+      "lon": 12.3249,
+      "quota_mslm": 1.398,
+      "cota_zmps_cm": 164
+    },
+    {
+      "id": "ref-13",
+      "nombre": "Arsenale (Campo)",
+      "tipo": "Campi",
+      "sestiere": "Castello",
+      "lat": 45.4348,
+      "lon": 12.3499,
+      "quota_mslm": 1.505,
+      "cota_zmps_cm": 175
+    },
+    {
+      "id": "ref-4",
+      "nombre": "Piazzale Roma",
+      "tipo": "Plaza",
+      "sestiere": "Santa Croce",
+      "lat": 45.4379,
+      "lon": 12.3186,
+      "quota_mslm": 2.096,
+      "cota_zmps_cm": 234
+    },
+    {
+      "id": "ref-5",
+      "nombre": "Stazione Santa Lucia (Explanada)",
+      "tipo": "Plaza",
+      "sestiere": "Cannaregio",
+      "lat": 45.4411,
+      "lon": 12.321,
+      "quota_mslm": 2.214,
+      "cota_zmps_cm": 245
+    }
+  ]
+}

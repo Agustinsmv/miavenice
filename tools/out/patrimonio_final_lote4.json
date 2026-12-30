@@ -1,0 +1,34 @@
+[
+  {
+    "id": 9625,
+    "nombre": "cappella del corpo di San Marco",
+    "categoria_probable": "templos_oratorios_historicos",
+    "fuente_url_o_catalogo": "Conoscere Venezia / San Francesco della Vigna",
+    "notas_historicas": "Capilla histórica en el entorno de San Francesco della Vigna (Castello), erigida según la tradición veneciana en el lugar donde un ángel anunció a San Marcos el futuro reposo de su cuerpo en la laguna ('Pax tibi Marce')."
+  },
+  {
+    "id": 9459,
+    "nombre": "Madonna della Salute",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB (beweb.chiesacattolica.it)",
+    "notas_historicas": "Parroquia de la localidad de Catene (Marghera) instituida en 1953 por el cardenal Angelo Roncalli. El templo actual fue construido entre 1963 y 1966 según proyecto del ingeniero C. Sacchi y consagrado en 1980."
+  },
+  {
+    "id": 9471,
+    "nombre": "Santa Maria Immacolata di Lourdes",
+    "categoria_probable": "parroquias_mestre_marghera_islas",
+    "fuente_url_o_catalogo": "BeWeB (beweb.chiesacattolica.it)",
+    "notas_historicas": "Iglesia parroquial de estilo neorrománico en ladrillo visto en Mestre, edificada entre 1948 y 1952 según diseño de Renato Renosto y consagrada en 1952 en sustitución del templo de 1925 destruido en la Segunda Guerra Mundial."
+  },
+  { "id": 9472, "nombre": "Sacro Cuore", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9485, "nombre": "Chiesa di San Pietro Orseolo", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9488, "nombre": "Chiesa di San Giuseppe", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  { "id": 9496, "nombre": "Chiesa Parrocchiale del Corpus Domini", "categoria_probable": "parroquias_mestre_marghera_islas", "fuente_url_o_catalogo": null, "notas_historicas": null },
+  {
+    "id": 11911,
+    "nombre": "El gato de Ciòsa",
+    "categoria_probable": "esculturas_menores_ambiguos",
+    "fuente_url_o_catalogo": "Patrimonio Chioggia / Piazzetta Vigo",
+    "notas_historicas": "Sobrenombre popular de la pequeña escultura del león alado de San Marcos que corona la columna de mármol griego y capitel bizantino de Piazzetta Vigo en Chioggia, célebre por sus diminutas proporciones y las leyendas de rivalidad con Venecia."
+  }
+]

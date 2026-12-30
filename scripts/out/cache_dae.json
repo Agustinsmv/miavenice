@@ -1,0 +1,920 @@
+[
+  {
+    "id": "osm-dae-node-4732427079",
+    "nombre": "Aivia",
+    "categoria": "dae",
+    "subtipo": "sulla sinistra dell'ufficio \"Venezia unica\" - on the left of the entrance to \"Venezia unica\" office",
+    "zona": "centro_historico",
+    "lat": 45.438549,
+    "lon": 12.318574,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/4732427079",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-4734443440",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "centro_historico",
+    "lat": 45.440263,
+    "lon": 12.306379,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4734443440",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-4748615219",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "centro_historico",
+    "lat": 45.443037,
+    "lon": 12.340698,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4748615219",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-4779015384",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "centro_historico",
+    "lat": 45.436935,
+    "lon": 12.334744,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4779015384",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-4779036721",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "centro_historico",
+    "lat": 45.438875,
+    "lon": 12.335198,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/4779036721",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-4803970069",
+    "nombre": "Approdo Ferrovia",
+    "categoria": "dae",
+    "subtipo": "Installato a muro presso il punto d'imbarco dei Vaporetti Stazione",
+    "zona": "centro_historico",
+    "lat": 45.441056,
+    "lon": 12.322028,
+    "direccion": "Fondamenta Santa Lucia, Venezia",
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/4803970069",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5604962821",
+    "nombre": "Palasport Giobatta Gianquinto",
+    "categoria": "dae",
+    "subtipo": "yes",
+    "zona": "centro_historico",
+    "lat": 45.432658,
+    "lon": 12.350653,
+    "direccion": "Calle San Biasio, Venezia",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5604962821",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5656743638",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Capanno di primo soccorso n. 1 - Zona Faro fronte camping Jesolo International",
+    "zona": "islas",
+    "lat": 45.48125,
+    "lon": 12.587063,
+    "direccion": null,
+    "horario_nota": "May-Sep \"please call\"",
+    "fuente": "Overpass / OpenStreetMap node/5656743638",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5656743644",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Discoteca Il Muretto",
+    "zona": "islas",
+    "lat": 45.494158,
+    "lon": 12.590193,
+    "direccion": null,
+    "horario_nota": "May-Sep \"please call 0421/371310\"",
+    "fuente": "Overpass / OpenStreetMap node/5656743644",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5656743657",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Piazza Tommaso Nember",
+    "zona": "islas",
+    "lat": 45.487224,
+    "lon": 12.59708,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/5656743657",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5656743658",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Piazza Faro",
+    "zona": "islas",
+    "lat": 45.481119,
+    "lon": 12.583918,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/5656743658",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5675757685",
+    "nombre": "Regione del Veneto",
+    "categoria": "dae",
+    "subtipo": "l'apparato è installato all'interno della portineria della Regione Veneto",
+    "zona": "centro_historico",
+    "lat": 45.442585,
+    "lon": 12.321062,
+    "direccion": "Calle Priuli dei Cavaletti 99, Venezia",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5675757685",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-dae-node-5801724167",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "On the outside of the building, beside the door.",
+    "zona": "centro_historico",
+    "lat": 45.435346,
+    "lon": 12.324026,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5801724167",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-6113555685",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Installato all'angolotra Via Palazzo e Via San PioX",
+    "zona": "tierra_firme",
+    "lat": 45.495174,
+    "lon": 12.243198,
+    "direccion": "Via Palazzo, Mestre",
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/6113555685",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name"
+    ]
+  },
+  {
+    "id": "osm-dae-node-6622871884",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "L'apparato è installato a sinistra dell'ingresso dell'asilo nido.",
+    "zona": "islas",
+    "lat": 45.318925,
+    "lon": 12.316722,
+    "direccion": "Via dei Botta 323, San Pietro in Volta",
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/6622871884",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name"
+    ]
+  },
+  {
+    "id": "osm-dae-node-6623463958",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "islas",
+    "lat": 45.275019,
+    "lon": 12.301305,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/6623463958",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-6722614237",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "in Boat Terminal",
+    "zona": "islas",
+    "lat": 45.487393,
+    "lon": 12.41642,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/6722614237",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-7215100755",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "tierra_firme",
+    "lat": 45.485831,
+    "lon": 12.269281,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/7215100755",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-7984174618",
+    "nombre": "Piazzale Bucintoro",
+    "categoria": "dae",
+    "subtipo": "L'apparato è installato presso l'ingresso alla spiaggia n. 10",
+    "zona": "islas",
+    "lat": 45.414533,
+    "lon": 12.376508,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/7984174618",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-8770114543",
+    "nombre": "Hotel Ca' Pisani",
+    "categoria": "dae",
+    "subtipo": "all'interno dell'hotel",
+    "zona": "centro_historico",
+    "lat": 45.4305,
+    "lon": 12.328139,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/8770114543",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-9212346257",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "in Hapimag Resort",
+    "zona": "islas",
+    "lat": 45.473622,
+    "lon": 12.551953,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9212346257",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-9230390943",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Extérieur",
+    "zona": "islas",
+    "lat": 45.451209,
+    "lon": 12.349012,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9230390943",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-9556204320",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "sul muro dei bagni pubblici",
+    "zona": "centro_historico",
+    "lat": 45.426513,
+    "lon": 12.360076,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/9556204320",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-9846015081",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "tierra_firme",
+    "lat": 45.491222,
+    "lon": 12.23943,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/9846015081",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-9952741971",
+    "nombre": "Actv",
+    "categoria": "dae",
+    "subtipo": "alla destra della biglietteria Venezia unica",
+    "zona": "islas",
+    "lat": 45.41775,
+    "lon": 12.368694,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/9952741971",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-9979212037",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Passati i tornelli, a sinistra dell'entrata",
+    "zona": "tierra_firme",
+    "lat": 45.510687,
+    "lon": 12.235359,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9979212037",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-10180960706",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "yes",
+    "zona": "centro_historico",
+    "lat": 45.429741,
+    "lon": 12.358438,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10180960706",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-10591401011",
+    "nombre": "Museo Correr",
+    "categoria": "dae",
+    "subtipo": "all'entrata degli uffici del museo Correr sulla destra. at the entrance to the Correr Museum offices on the right",
+    "zona": "centro_historico",
+    "lat": 45.43367,
+    "lon": 12.338542,
+    "direccion": "San Marco 52",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10591401011",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-dae-node-11215634687",
+    "nombre": "Università Ca' Foscari",
+    "categoria": "dae",
+    "subtipo": "all'entrata dell'università Ca' Foscari",
+    "zona": "centro_historico",
+    "lat": 45.429936,
+    "lon": 12.324937,
+    "direccion": null,
+    "horario_nota": "Mo-Fr 09:00-24:00; Sa 09:00-20:00; Su 14:00-24:00",
+    "fuente": "Overpass / OpenStreetMap node/11215634687",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-11288782709",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "external wall",
+    "zona": "islas",
+    "lat": 45.423079,
+    "lon": 12.385137,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11288782709",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-11328817856",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "tierra_firme",
+    "lat": 45.476233,
+    "lon": 12.269337,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11328817856",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-11331509393",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "tierra_firme",
+    "lat": 45.189087,
+    "lon": 12.277941,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/11331509393",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-11818555239",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "yes",
+    "zona": "tierra_firme",
+    "lat": 45.578834,
+    "lon": 12.548891,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11818555239",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-11928549169",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "centro_historico",
+    "lat": 45.437497,
+    "lon": 12.335596,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11928549169",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12033884430",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Entrata sottopassaggio: binario 2",
+    "zona": "tierra_firme",
+    "lat": 45.561133,
+    "lon": 12.232588,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12033884430",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12066031089",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "on the wall near the escalators",
+    "zona": "islas",
+    "lat": 45.501457,
+    "lon": 12.336426,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/12066031089",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12422231001",
+    "nombre": "Dae AED",
+    "categoria": "dae",
+    "subtipo": "Dae",
+    "zona": "tierra_firme",
+    "lat": 45.491411,
+    "lon": 12.164651,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12422231001",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12471782701",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Hu CAMPING",
+    "zona": "tierra_firme",
+    "lat": 45.471375,
+    "lon": 12.211852,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12471782701",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12744102082",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "In front of the station entrance",
+    "zona": "tierra_firme",
+    "lat": 45.482596,
+    "lon": 12.232144,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12744102082",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12759217776",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Next to the supermarket entrance",
+    "zona": "islas",
+    "lat": 45.439305,
+    "lon": 12.444498,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12759217776",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12791579602",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "yes",
+    "zona": "islas",
+    "lat": 45.483973,
+    "lon": 12.419324,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12791579602",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12817291244",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "tierra_firme",
+    "lat": 45.42473,
+    "lon": 12.254973,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12817291244",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12818871401",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "yes",
+    "zona": "islas",
+    "lat": 45.428415,
+    "lon": 12.380752,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12818871401",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-12892576730",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "tierra_firme",
+    "lat": 45.419655,
+    "lon": 12.256319,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/12892576730",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-13017441120",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "On the wall",
+    "zona": "centro_historico",
+    "lat": 45.440193,
+    "lon": 12.322862,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13017441120",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-13033320901",
+    "nombre": "Union Lido",
+    "categoria": "dae",
+    "subtipo": "Strandbar Union Lido",
+    "zona": "islas",
+    "lat": 45.464908,
+    "lon": 12.534247,
+    "direccion": null,
+    "horario_nota": "08:00 - 23:00",
+    "fuente": "Overpass / OpenStreetMap node/13033320901",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-13247505569",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "DAE",
+    "zona": "centro_historico",
+    "lat": 45.436934,
+    "lon": 12.338935,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13247505569",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-13286678802",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "Farmacia",
+    "zona": "centro_historico",
+    "lat": 45.426288,
+    "lon": 12.326591,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13286678802",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-13286681701",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "farmacia",
+    "zona": "centro_historico",
+    "lat": 45.42782,
+    "lon": 12.314286,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13286681701",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-13352251821",
+    "nombre": "Biblioteca Comunale di Spinea",
+    "categoria": "dae",
+    "subtipo": "Entrando in fondo a destra, dietro al bancone",
+    "zona": "tierra_firme",
+    "lat": 45.492655,
+    "lon": 12.16137,
+    "direccion": null,
+    "horario_nota": "Mo-Fr 09:00-19:30; Sa 09:00-18:00; Jun-Aug Sa 09:00-13:00; PH off",
+    "fuente": "Overpass / OpenStreetMap node/13352251821",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-14148443458",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "centro_historico",
+    "lat": 45.440849,
+    "lon": 12.325178,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/14148443458",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-dae-node-14354311600",
+    "nombre": "Desfibrilador (DAE)",
+    "categoria": "dae",
+    "subtipo": "no",
+    "zona": "tierra_firme",
+    "lat": 45.556327,
+    "lon": 12.574541,
+    "direccion": null,
+    "horario_nota": "24/7",
+    "fuente": "Overpass / OpenStreetMap node/14354311600",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  }
+]

@@ -1,0 +1,496 @@
+﻿Nombre,Categoría,Isla,Sestiere,Cota_Inundacion_cm,Lineas_Vaporetto,Latitud,Longitud,Dirección,Fuente,Subtipo,Enlace_Reserva,Sestiere_Oficial,WhatsApp,Redes_Sociales,Verificado
+Esso,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.210839,12.29077,Dirección no especificada,OpenStreetMap API,Fuel,N/A,Chioggia,N/A,N/A,SI
+Major,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.200659,12.285851,Dirección no especificada,OpenStreetMap API,Fuel,N/A,Chioggia,N/A,N/A,SI
+Q8,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.204426,12.276347,Via Granatieri di Sardegna,OpenStreetMap API,Fuel,N/A,Chioggia,N/A,N/A,SI
+Chioggia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210294,12.275277,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Hotel Grande Italia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223391,12.280418,Piazzetta Vigo,OpenStreetMap API,Hotel,https://www.hotelgrandeitalia.com,Chioggia,+39 041 400515,N/A,SI
+Pasticeria Di Giorgio,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.221314,12.280606,Dirección no especificada,OpenStreetMap API,Bakery,N/A,Chioggia,N/A,N/A,SI
+Ristorante Pizzeria Al Porto,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222564,12.278292,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Vecio Foghero,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221361,12.278976,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Ristorante La Grapia,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221791,12.278814,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Ostaria No 2,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222242,12.278432,Calle Fattorini 255,OpenStreetMap API,Restaurant,N/A,Chioggia,+39 041 404795; +39 334 8046 1981,N/A,SI
+Bristol,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.212682,12.294468,Lungomare Adriatico 46,OpenStreetMap API,Hotel,https://www.hotelbristol.net,Chioggia,+39 041 5540389,N/A,SI
+Farmacia Al Lido,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.213321,12.292051,Dirección no especificada,OpenStreetMap API,Pharmacy,N/A,Chioggia,N/A,N/A,SI
+Arena,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.208489,12.294535,Dirección no especificada,OpenStreetMap API,Theatre,N/A,Chioggia,N/A,N/A,SI
+PassaParola,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214288,12.294787,Dirección no especificada,OpenStreetMap API,Pub,N/A,Chioggia,N/A,N/A,SI
+Havana Pub,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.210221,12.296016,Lungomare Adriatico,OpenStreetMap API,Pub,N/A,Chioggia,+39 041 492970,N/A,SI
+Le Tegnùe,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.211678,12.294729,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Pizzeria DaLeo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.214292,12.292861,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Bar italia,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214784,12.292618,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Milano Wine Bar,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.212084,12.293871,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Piccadilly,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215007,12.292656,Dirección no especificada,OpenStreetMap API,Pub,N/A,Chioggia,N/A,N/A,SI
+Al Naviglio,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.207108,12.299012,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Park,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.202893,12.299453,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Pam,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.204208,12.294046,Dirección no especificada,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+EuroSpin,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.210803,12.274316,Dirección no especificada,OpenStreetMap API,Supermarket,https://www.eurospin.it/punti-vendita/chioggia/,Chioggia,N/A,N/A,SI
+Bellini,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.21915,12.278401,Dirección no especificada,OpenStreetMap API,Pub,N/A,Chioggia,N/A,N/A,SI
+Flora,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219398,12.278544,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Istituto Cavanis,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.214868,12.276005,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+Fronte del Porto,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.223771,12.279098,Dirección no especificada,OpenStreetMap API,Pub,N/A,Chioggia,N/A,N/A,SI
+Park,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.203032,12.299417,Lungomare Adriatico 74,OpenStreetMap API,Hotel,https://www.parkhotel.bio,Chioggia,+39 041 490740,N/A,SI
+Bar Pasticceria Ceolin,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214472,12.292613,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+EuroBar,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.212743,12.295486,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Pepenero,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.213224,12.295476,Lungomare Adriatico 41,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Point Break,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.211622,12.296878,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Piscine Clodia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.212798,12.296342,Dirección no especificada,OpenStreetMap API,Swimming pool,N/A,Chioggia,N/A,N/A,SI
+Centro Sportivo Clodia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.212813,12.296363,Dirección no especificada,OpenStreetMap API,Sports centre,N/A,Chioggia,N/A,N/A,SI
+Al Padoan,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.22309,12.298232,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Piscine Astoria,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215443,12.296123,Dirección no especificada,OpenStreetMap API,Sports centre,N/A,Chioggia,N/A,N/A,SI
+Caffè Degli Artisti,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.212941,12.292078,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+FastFood,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.215085,12.292796,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Clodia Sport,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.213883,12.292341,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Isola dell'Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216998,12.284571,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Minerva,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219397,12.296573,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Bistro`,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214641,12.294634,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Tavernetta,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.213147,12.294886,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Cassa di Risparmio di Venezia,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.204062,12.294358,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Tigotà,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.203181,12.294996,Dirección no especificada,OpenStreetMap API,Chemist,N/A,Chioggia,N/A,N/A,SI
+Ecocentro Chioggia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.206857,12.273013,Dirección no especificada,OpenStreetMap API,Recycling,N/A,Chioggia,N/A,N/A,SI
+Bar Delta,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.216033,12.274751,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Mordi e fuggi,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.21707,12.277904,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Forpen,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.215082,12.294614,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Carturan,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.213726,12.292275,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Commissariato di P.S.,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.217849,12.277832,Dirección no especificada,OpenStreetMap API,Police,N/A,Chioggia,N/A,N/A,SI
+Facecook,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214644,12.29415,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Airone,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.2111,12.294751,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Al Faro,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.218608,12.273363,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Baruffino,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.223356,12.280507,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Pizzeria Vigo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.223068,12.2808,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Tiffany,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.211903,12.29275,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Veterinaria Dupis Annalisa,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.211962,12.293231,Dirección no especificada,OpenStreetMap API,Veterinary,N/A,Chioggia,N/A,N/A,SI
+Pasticceria Serenissima,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.200325,12.277212,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+In's Mercato,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.216937,12.275556,Dirección no especificada,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+Pizzeria per asporto,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.217043,12.275349,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Macelleria,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.221174,12.280111,Dirección no especificada,OpenStreetMap API,Butcher,N/A,Chioggia,N/A,N/A,SI
+Bragozzo Ulisse,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.223491,12.28078,Dirección no especificada,OpenStreetMap API,Bicycle rental,http://www.giteinlaguna.com/noleggio-bici,Chioggia,+39 347 8652845,N/A,SI
+Alta Marea,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.207457,12.298177,Lungomare Adriatico,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Cocoloco,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.207386,12.298852,Dirección no especificada,OpenStreetMap API,Nightclub,N/A,Chioggia,N/A,N/A,SI
+Chioggia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210298,12.275199,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210265,12.275439,Dirección no especificada,OpenStreetMap API,Station,N/A,Chioggia,N/A,N/A,SI
+Gelateria /Yogurteria Arte del Gelato,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215112,12.292984,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Dario,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.211924,12.292975,Dirección no especificada,OpenStreetMap API,Hairdresser,N/A,Chioggia,N/A,N/A,SI
+Tabaccheria - Cartoleria,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.211831,12.293782,Dirección no especificada,OpenStreetMap API,Yes,N/A,Chioggia,N/A,N/A,SI
+Antica Osteria al Cavallo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222983,12.279534,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Bacaro la Baia dei Porci,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222952,12.280174,Corso del Popolo 1347,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Sugar cafè,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221474,12.279343,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Le Sirene,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222643,12.279979,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Gelateria Portici,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221377,12.279311,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Pasticceria Ruggero,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222636,12.279639,Dirección no especificada,OpenStreetMap API,Bakery,N/A,Chioggia,N/A,N/A,SI
+Gelateria yogurt,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222227,12.279714,Dirección no especificada,OpenStreetMap API,Ice cream,https://www.yoyogurt.com/,Chioggia,N/A,N/A,SI
+Sant'Andrea,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221582,12.27939,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Tabacchi,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.222659,12.278323,Dirección no especificada,OpenStreetMap API,Vending machine,N/A,Chioggia,N/A,N/A,SI
+Scelte,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222332,12.279727,Dirección no especificada,OpenStreetMap API,Jewelry,N/A,Chioggia,N/A,N/A,SI
+Pedavena,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221034,12.279185,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Flamingo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221274,12.27926,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Antico Toro,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220871,12.279581,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Farmacia Nicolini,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.220528,12.279036,Corso del Popolo 1494,OpenStreetMap API,Pharmacy,N/A,Chioggia,+39 041 400223,N/A,SI
+Centrum,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220597,12.279052,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+UniCredit Bank,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.216546,12.276183,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Ombradeldomo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217322,12.277256,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Cucina tipica chioggiotta Barinto,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.218995,12.27873,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Tommy's,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215094,12.292309,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Due Piedi,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.215201,12.291838,Dirección no especificada,OpenStreetMap API,Shoes,N/A,Chioggia,N/A,N/A,SI
+Erboristeria,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.212521,12.293333,Dirección no especificada,OpenStreetMap API,Yes,N/A,Chioggia,N/A,N/A,SI
+TIM,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214871,12.29249,Viale Veneto 32,OpenStreetMap API,Telecommunication,N/A,Chioggia,N/A,N/A,SI
+Vodafone,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214708,12.293115,Dirección no especificada,OpenStreetMap API,Telecommunication,N/A,Chioggia,N/A,N/A,SI
+Pizza Piu`,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.201033,12.277261,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Catozzo Autoricambi,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.200832,12.277281,Dirección no especificada,OpenStreetMap API,Car parts,N/A,Chioggia,N/A,N/A,SI
+Zanzibar,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.22358,12.298033,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Il Gabbiano 2,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214475,12.29412,Viale Trieste 31,OpenStreetMap API,Restaurant,http://www.gruppogabbiano.it/,Chioggia,+39 041 5541174,N/A,SI
+Residenza Domus Clugiae,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.219252,12.280473,Calle Luccarini 825,OpenStreetMap API,Guest house,https://domusclugiae.it/,Chioggia,+39 041 5500973,N/A,SI
+Hotel Nuova Doel,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.205308,12.294074,Viale Marco Polo 46,OpenStreetMap API,Hotel,https://www.sottomarina.net/doel/index.htm,Chioggia,+39 041 493157; +39 320 2728823,N/A,SI
+Tre Leoni,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.205074,12.294448,Viale Ionio 56,OpenStreetMap API,Restaurant,N/A,Chioggia,+39 041 5541384,N/A,SI
+Bazar Mela Toys,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.205643,12.298574,Viale Ionio 1,OpenStreetMap API,Toys,N/A,Chioggia,N/A,N/A,SI
+Rosticceria Canguro,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.205361,12.296936,Viale Cristoforo Colombo 84,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Lung. Adriatico - Fronte Camping Adriatico / Hotel Park,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203917,12.299685,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Ristorante La Sgura,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.22102,12.279926,Fondamenta Marangoni 1295,OpenStreetMap API,Restaurant,https://lasgura.it/,Chioggia,+39 041 403232,N/A,SI
+Padova,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.210057,12.29421,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Europa,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.210396,12.296444,Dirección no especificada,OpenStreetMap API,Bicycle rental,https://www.campeggioeuropa.net/,Chioggia,+39 041 5540300,N/A,SI
+Grom,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.213131,12.295532,Dirección no especificada,OpenStreetMap API,Ice cream,https://www.grom.it/,Chioggia,N/A,N/A,SI
+Spaccio Europa,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.210423,12.29668,Dirección no especificada,OpenStreetMap API,Convenience,N/A,Chioggia,+39 041 4965799,N/A,SI
+Chioggia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.223694,12.28069,Dirección no especificada,OpenStreetMap API,Ferry terminal,N/A,Chioggia,N/A,N/A,SI
+Da Momolo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219705,12.295325,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Point Break Beach,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.207377,12.299016,Lungomare Adriatico,OpenStreetMap API,Restaurant,www.pointbreak.it,Chioggia,N/A,N/A,SI
+Guardia Costiera,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.223318,12.281622,Dirección no especificada,OpenStreetMap API,Police,N/A,Chioggia,N/A,N/A,SI
+El Fontego,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.21963,12.27924,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Tabacchi,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.213137,12.29481,Dirección no especificada,OpenStreetMap API,Convenience,N/A,Chioggia,N/A,N/A,SI
+Alberto capo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.22309,12.280628,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Hotel del Mar,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.22042,12.293478,Via San Felice 287,OpenStreetMap API,Hotel,https://www.hotelsottomarina.com,Chioggia,+39 041 401619,N/A,SI
+Fischrestaurant Ai Casoni,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.228218,12.270174,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Isola dell'Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217082,12.284329,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Isola dell'Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217074,12.284609,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Isola dell'Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217153,12.284377,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Isola dell'Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.21724,12.284677,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Trattoria Laterna Blu,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221001,12.274665,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Restaurant Aurora,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.208339,12.289635,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Lidl,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.200429,12.286875,Strada Madonna Marina 407,OpenStreetMap API,Supermarket,https://www.lidl.it,Chioggia,+39 800480048,N/A,SI
+BNL,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.22095,12.279603,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Poste Italiane,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.21935,12.278925,Dirección no especificada,OpenStreetMap API,Post office,N/A,Chioggia,N/A,N/A,SI
+Carige,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.217457,12.277667,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Tabaccheria n°3,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222011,12.279581,Corso del Popolo 1363,OpenStreetMap API,Tobacco,N/A,Chioggia,N/A,N/A,SI
+Hotel Jonni,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.211453,12.294352,Viale Trento 11,OpenStreetMap API,Hotel,https://www.hoteljonnisottomarina.it/,Chioggia,+39 041 493993,N/A,SI
+Il Tavernino,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215075,12.293399,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,+39 041 5500822,N/A,SI
+Motonave Anna,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222621,12.280319,Corso del Popolo 1329,OpenStreetMap API,Travel agency,N/A,Chioggia,N/A,N/A,SI
+Altromercato Commercio equo e sociale,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.218067,12.278332,Corso del Popolo 931,OpenStreetMap API,Gift,https://www.altromercato.it,Chioggia,N/A,N/A,SI
+Nuovi Sapori da Laura e Elena,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.21504,12.293474,Viale Veneto 35a,OpenStreetMap API,Deli,N/A,Chioggia,N/A,N/A,SI
+Smarthotel Mediterraneo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.218075,12.294524,Lungomare Adriatico 6,OpenStreetMap API,Hotel,https://www.hotelmediterraneochioggia.it/,Chioggia,N/A,N/A,SI
+Pizza Fantasy,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215035,12.295284,Lungomare Adriatico,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Punto Imbarco 1,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.226017,12.293442,Dirección no especificada,OpenStreetMap API,Marina,N/A,Chioggia,N/A,N/A,SI
+Punto imbarco 2,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.227144,12.291469,Dirección no especificada,OpenStreetMap API,Marina,N/A,Chioggia,N/A,N/A,SI
+Ingresso porto ( suonare campanello),Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.226005,12.29454,Dirección no especificada,OpenStreetMap API,Common,N/A,Chioggia,N/A,N/A,SI
+Coop,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.219254,12.278453,Dirección no especificada,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+"Trattoria ""Ai Marinai"" da Laura",Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222202,12.281185,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+El gato de Ciòsa,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223198,12.280581,Dirección no especificada,OpenStreetMap API,Artwork,N/A,Chioggia,N/A,N/A,SI
+Museo Torre dell'Orologio,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.221644,12.279918,Dirección no especificada,OpenStreetMap API,Museum,N/A,Chioggia,N/A,N/A,SI
+B&B Elettronica,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.201762,12.298534,Dirección no especificada,OpenStreetMap API,Electronics,N/A,Chioggia,N/A,N/A,SI
+Edicola,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.218955,12.293161,Dirección no especificada,OpenStreetMap API,Newsagent,N/A,Chioggia,N/A,N/A,SI
+Torre di Sant'Andrea,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.221663,12.27989,Dirección no especificada,OpenStreetMap API,Viewpoint,N/A,Chioggia,N/A,N/A,SI
+Pizzeria Bon Bocon,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.216448,12.291595,Viale San Marco 1141,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Alimentari Chio,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222243,12.293657,Dirección no especificada,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+Hotel Pineta,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217167,12.294415,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+La Forcola,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.21984,12.281864,Calle Santa Caterina 1116,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Intesa Sanpaolo,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.202021,12.277417,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Farmacia (San Giovanni),Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.201965,12.277097,Dirección no especificada,OpenStreetMap API,Pharmacy,N/A,Chioggia,N/A,N/A,SI
+"Chioggia, Val da Rio",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204129,12.273457,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+La Lepre,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.207076,12.289108,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Hotel Fortuna,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.218896,12.294005,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Farmacia del Mare,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.218505,12.292778,Viale San Marco 629,OpenStreetMap API,Pharmacy,N/A,Chioggia,+39 041 400066,N/A,SI
+Lavanderia Wash,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214595,12.290541,Dirección no especificada,OpenStreetMap API,Laundry,N/A,Chioggia,N/A,N/A,SI
+Mosella,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223989,12.294457,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Hotel Baviera,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.218408,12.293805,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Ambulatorio Al Centro,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.213653,12.291095,Dirección no especificada,OpenStreetMap API,Doctors,N/A,Chioggia,N/A,N/A,SI
+NKD,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214158,12.290604,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Armonia,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214002,12.291253,Dirección no especificada,OpenStreetMap API,Beauty,N/A,Chioggia,N/A,N/A,SI
+Residence Villa Grazia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215773,12.293631,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Hotel Leon d'oro,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.218001,12.293489,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Albergo Arcobaleno,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.21852,12.29346,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Cichito,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217202,12.293556,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Hotel Nettuno,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216253,12.294037,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Tecnorete,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.215235,12.291155,Dirección no especificada,OpenStreetMap API,Estate agent,N/A,Chioggia,N/A,N/A,SI
+BNL,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.215054,12.29177,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Conad City,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.215093,12.291041,Viale San Marco 35,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+L'angolo delle primizie,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214416,12.290682,Dirección no especificada,OpenStreetMap API,Greengrocer,N/A,Chioggia,N/A,N/A,SI
+Banco San Marco,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.215152,12.292083,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Hotel Medusa,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.213189,12.293819,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Ottica Express,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214697,12.293118,Dirección no especificada,OpenStreetMap API,Optician,N/A,Chioggia,N/A,N/A,SI
+Albergo Felice,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.213372,12.29381,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Albergo Paris,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.2107,12.293998,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Hotel Ambasciatori,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.214545,12.294601,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Edison Hotel,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.213493,12.294797,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Ice and Fire,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.214801,12.295191,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Pizza Smile,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.215359,12.294711,Lungomare Adriatico 28/2,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Bancadria,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.216373,12.2946,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Lotus,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.213713,12.29481,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Hotel Ariston,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.213133,12.29484,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Mora Mora,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.212894,12.295531,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Hotel Touring,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.212958,12.294802,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Ideal,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.214029,12.294743,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Yuxi,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215431,12.2947,Lungomare Adriatico 28,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Albergo Lorella,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216283,12.29321,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Nando,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216223,12.291486,Viale San Marco 1175,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Lieviti-amo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.216371,12.289259,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Trattoria da Momolo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221817,12.293491,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Albergo Edera,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216083,12.293212,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Hotel Post,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217382,12.292949,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Farmacia Santo Spirito,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.204931,12.288302,Dirección no especificada,OpenStreetMap API,Pharmacy,N/A,Chioggia,N/A,N/A,SI
+Aloha,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.215465,12.295151,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Food & Drink Valentino,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.218425,12.295185,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Cimitero,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204023,12.287788,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chiosco,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220917,12.298951,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Hotel Metropol,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.218753,12.294606,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+The Palm,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.213822,12.295298,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Aldi,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.21228,12.296397,Lungomare Adriatico 41 a,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+Parafarmacia Sanilandia,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.215067,12.292418,Dirección no especificada,OpenStreetMap API,Pharmacy,N/A,Chioggia,N/A,N/A,SI
+Autoscuola Brenta,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.213433,12.290981,Dirección no especificada,OpenStreetMap API,Driving school,N/A,Chioggia,N/A,N/A,SI
+Café Marconi,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.216193,12.277298,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Café Mood,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222225,12.280122,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Hotel Caldin's,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216411,12.276492,Dirección no especificada,OpenStreetMap API,Hotel,http://www.hotelcaldins.com/,Chioggia,N/A,N/A,SI
+Piccola Venezia Room,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223108,12.279451,Dirección no especificada,OpenStreetMap API,Guest house,N/A,Chioggia,N/A,N/A,SI
+Aurora,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.21858,12.278222,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Al Redentore,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.218995,12.278355,Corso del Popolo 1228,OpenStreetMap API,Pharmacy,N/A,Chioggia,+39 041 400091,N/A,SI
+Duomo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.21705,12.277976,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Refugium Peccatorum,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216507,12.277141,Dirección no especificada,OpenStreetMap API,Artwork,N/A,Chioggia,N/A,N/A,SI
+"Museo di zoologia marina ""Giuseppe Olivi""",Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.222446,12.281014,Dirección no especificada,OpenStreetMap API,Museum,N/A,Chioggia,N/A,N/A,SI
+Cafe Vittoria,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219885,12.278816,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Mora,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222265,12.294679,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Palazzo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220127,12.278661,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Trattoria La Nassa,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222011,12.280251,Stradale Ponte Caneva 625,OpenStreetMap API,Restaurant,https://trattorialanassachioggia.it/,Chioggia,+39041400861,N/A,SI
+Pam,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.218797,12.278695,Dirección no especificada,OpenStreetMap API,Supermarket,N/A,Chioggia,N/A,N/A,SI
+Budapest,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.212497,12.293054,Dirección no especificada,OpenStreetMap API,Pub,N/A,Chioggia,N/A,N/A,SI
+Lungomare Piemonte,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216954,12.294752,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Pasticceria Nelly's,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.203318,12.276583,Dirección no especificada,OpenStreetMap API,Pastry,N/A,Chioggia,N/A,N/A,SI
+MammaMia,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.202497,12.298157,Viale Cristoforo Colombo 206,OpenStreetMap API,Restaurant,N/A,Chioggia,+390417792544,N/A,SI
+"Sottomarina, Piazzale Europa",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.212412,12.29198,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+"Sottomarina, Piazzale Europa",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.21244,12.291895,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+"Sottomarina, Pisani",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.2034,12.299722,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+"Sottomarina, Pisani",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203396,12.299659,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia De Nicola,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.20353,12.276789,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia De Nicola,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203525,12.276676,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Park Lusenzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.207863,12.275853,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Borgo San Giovanni,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.207859,12.275717,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia Stazione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210166,12.27608,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia FS,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210175,12.276031,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+"Chioggia, Naccari",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216137,12.273718,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+"Chioggia, Naccari",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216104,12.273716,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+"Chioggia, Val da Rio",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204118,12.273509,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Isola dell' Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217255,12.284493,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Isola dell' Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217199,12.284437,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Domenico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218344,12.281426,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Domenico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218328,12.281422,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Giacomo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218817,12.278412,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Giacomo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218791,12.278528,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Campo Marconi,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.215162,12.276971,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia Campo Marconi,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.215145,12.277083,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Stazione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.209714,12.275854,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia FS,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.209697,12.275936,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Park Lusenzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.207686,12.275685,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Borgo San Giovanni,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.207694,12.275755,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia De Nicola,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203714,12.276584,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia De Nicola,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203722,12.276642,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Cimitero,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204048,12.287729,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina San Marco,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210433,12.290885,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina San Marco,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210456,12.290823,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Piemonte,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217072,12.292869,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Piemonte,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217068,12.292841,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Isonzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218833,12.293312,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Isonzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218834,12.293263,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Lungomare Adriatico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.221353,12.29464,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Lungomare Adriatico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.22141,12.294658,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Lungomare Isonzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218553,12.294824,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Lungomare Isonzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218563,12.294874,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Lungomare Piemonte,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216942,12.294826,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Veneto,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.215328,12.291381,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Veneto,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.215266,12.29134,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Parcheggio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216393,12.287137,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Parcheggio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216447,12.287181,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Parcheggio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.21654,12.287254,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Parcheggio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216522,12.287246,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Veneto,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.215229,12.291319,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Centro Anziani,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.208691,12.292003,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Centro Anziani,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.208692,12.292049,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Calliope,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204024,12.294496,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Calliope,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.20403,12.294559,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Mad Marina Cimitero,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203553,12.288666,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Mad Marina Cimitero,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203516,12.288648,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Nenni,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.201339,12.27713,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia Nenni,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.201338,12.277033,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Berlinguer,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.205574,12.27634,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia Berlinguer,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.205574,12.276268,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Granatieri di Sardegna - Stadio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.211541,12.276361,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Granatieri di Sardegna - Stadio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.211543,12.276301,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia Campo Marconi,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.21461,12.276974,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chiogia Campo Marconi,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.214612,12.27694,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Giacomo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218669,12.278536,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Giacomo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218686,12.278479,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Chiogga San Domenico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218411,12.280979,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Chiogga San Domenico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218434,12.280999,Dirección no especificada,OpenStreetMap API,Stop position,N/A,Chioggia,N/A,N/A,SI
+Club Alpino Italiano - Sezione Chioggia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.215822,12.273172,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+Generali,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.21527,12.294718,Dirección no especificada,OpenStreetMap API,Insurance,N/A,Chioggia,N/A,N/A,SI
+Rendez vous Fantasia - Ufficio,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.21572,12.289998,Via Roma 1445,OpenStreetMap API,Boat rental,https://www.rendez-vous-fantasia.com,Chioggia,+39 041 5510400,N/A,SI
+Rendez vous Fantasia - Base Nautica,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.217629,12.284415,Isola dell'Unione,OpenStreetMap API,Boat rental,https://www.charterboat.it/,Chioggia,N/A,N/A,SI
+Dall'Imbriagon,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221883,12.280843,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Hotel Ragno d'Oro,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215345,12.293011,Viale Venezia 4,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Palazzo Grassi,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.222535,12.280978,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Chiesa dei Filippini,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.219677,12.279797,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Palazzo Goldoni,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217905,12.278629,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Ponte Scarpa,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217956,12.278936,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Palazzo Ravagnan,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216449,12.278185,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Museo del Calcio,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.21653,12.278283,Dirección no especificada,OpenStreetMap API,Museum,N/A,Chioggia,N/A,N/A,SI
+Coro Popolare Chioggiotto,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216504,12.27827,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+Banda Musicale Cittadina di Chioggia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216485,12.278273,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+Associazione Linneo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.21647,12.27826,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+Cinema Teatro Don Bosco,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.21586,12.278679,Dirección no especificada,OpenStreetMap API,Cinema,https://www.salesianichioggia.it,Chioggia,N/A,N/A,SI
+Porta Garibaldi Già di Santa Maria Corso del Popolo - Piazza,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216465,12.27763,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Tempio di San Martino - Chiesa di San Pieretto - Oratorio di San Francesco alle Stimmate,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217245,12.277525,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Cattedrale antica di Santa Maria,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216976,12.27769,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Campanile del Duomo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217292,12.277062,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+"Museo Civico ""San Francesco fuori le mura"" e Archivio Storico",Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215418,12.277578,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Museo Diocesano,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216818,12.27625,Dirección no especificada,OpenStreetMap API,Museum,N/A,Chioggia,+39 041 550 7477,N/A,SI
+Putto che si bagna,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216573,12.277337,Dirección no especificada,OpenStreetMap API,Artwork,N/A,Chioggia,N/A,N/A,SI
+Refugium Peccatorum e Museo Diocesano,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216657,12.276882,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Farmacia al Duomo,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.217964,12.278266,Corso del Popolo 993,OpenStreetMap API,Pharmacy,https://chioggiafarmacia.it/,Chioggia,+39 041 400453,N/A,SI
+Pinacoteca,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.219591,12.27942,Dirección no especificada,OpenStreetMap API,Museum,N/A,Chioggia,+39 041 550 7477,N/A,SI
+Il Gazzettino,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.21924,12.278575,Dirección no especificada,OpenStreetMap API,Newsagent,N/A,Chioggia,N/A,N/A,SI
+Ubik,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.21977,12.278724,Dirección no especificada,OpenStreetMap API,Books,N/A,Chioggia,N/A,N/A,SI
+Loggia dei Bandi - Ex Monte di Pietà e Stendardo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.219699,12.279065,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Intesa Sanpaolo,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.218847,12.278254,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Associazione Marinai d'Italia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219548,12.279017,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+05 Corso del Popolo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219744,12.279328,Dirección no especificada,OpenStreetMap API,Bicycle rental,N/A,Chioggia,N/A,N/A,SI
+Chiesa e Campanile di Sant'Andrea,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.22156,12.279811,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Chiesa di San Domenico,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.222639,12.283488,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Farmacia Cutulakis,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.218894,12.279565,Fondamenta Riva Vena 1146,OpenStreetMap API,Pharmacy,N/A,Chioggia,+39 041 400546,N/A,SI
+Bar da Bruno,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222691,12.282339,Calle San Domenico 1165,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Centro culturale Clodia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.222995,12.281475,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+Colonna di Vigo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223097,12.280338,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Tigotà,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220305,12.278939,Dirección no especificada,OpenStreetMap API,Chemist,N/A,Chioggia,N/A,N/A,SI
+Palazzo Comunale,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.220196,12.279334,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Chiesa della santissima Trinità - Oratorio dei Rossi,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.21961,12.279475,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Dai romani,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221739,12.279449,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+La Ciosà,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221532,12.28072,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Bar Lux,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217993,12.282017,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Banca Patavina,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.217961,12.282204,Dirección no especificada,OpenStreetMap API,Bank,N/A,Chioggia,N/A,N/A,SI
+Bar Bac,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219596,12.27862,Corso del Popolo 1242,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+PD Chioggia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.218774,12.277148,Dirección no especificada,OpenStreetMap API,Association,N/A,Chioggia,N/A,N/A,SI
+San Giacomo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.219244,12.278937,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Chiesa di Santa Caterina,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.21996,12.280715,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Bistrot Straneria,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217834,12.278963,Via Riva Vena 915a,OpenStreetMap API,Restaurant,https://www.leggimenu.it/menu/straneria,Chioggia,N/A,N/A,SI
+NonSoloSport,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.205997,12.276319,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Expert city,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.206587,12.273696,Dirección no especificada,OpenStreetMap API,Electronics,N/A,Chioggia,N/A,N/A,SI
+Schilla,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.214584,12.288978,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Gloria Acconciature,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.219117,12.279751,Dirección no especificada,OpenStreetMap API,Hairdresser,N/A,Chioggia,N/A,N/A,SI
+Al Canton,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217857,12.282701,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+BaRiva Vena,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219478,12.279747,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+L'isola della Piadina,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216327,12.287258,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Vane,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.219955,12.279979,Dirección no especificada,OpenStreetMap API,Tattoo,N/A,Chioggia,N/A,N/A,SI
+Mercato ittico Chioggia,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.218753,12.282561,Dirección no especificada,OpenStreetMap API,Seafood,N/A,Chioggia,N/A,N/A,SI
+Panificio da Bigoli,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220374,12.280177,Dirección no especificada,OpenStreetMap API,Bakery,N/A,Chioggia,N/A,N/A,SI
+Osteria Gusto',Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222642,12.281044,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Do Lire,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220035,12.280005,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Al Ciketo,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220806,12.279113,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Clodia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.219344,12.28155,Dirección no especificada,OpenStreetMap API,Hotel,N/A,Chioggia,N/A,N/A,SI
+Villan,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220899,12.279144,Dirección no especificada,OpenStreetMap API,Bakery,N/A,Chioggia,N/A,N/A,SI
+Nuvola Air,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.221248,12.279721,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Falcone,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221048,12.27964,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Epperte,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219049,12.281501,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Crema & Cioccolato,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221187,12.279693,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Dream beach tour,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222738,12.280392,Dirección no especificada,OpenStreetMap API,Travel agency,N/A,Chioggia,N/A,N/A,SI
+Bar Granaio,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220628,12.279601,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Art oro D' Arrigo,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.221319,12.279749,Dirección no especificada,OpenStreetMap API,Jewelry,N/A,Chioggia,N/A,N/A,SI
+La Cambusa dei Briganti,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222126,12.279672,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+La bottega arcobaleno,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222263,12.280124,Dirección no especificada,OpenStreetMap API,Stationery,N/A,Chioggia,N/A,N/A,SI
+Skin Lab,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222558,12.280284,Dirección no especificada,OpenStreetMap API,Hairdresser supply,N/A,Chioggia,N/A,N/A,SI
+El Gato,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221766,12.27998,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Tour Panoramico,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222303,12.280145,Dirección no especificada,OpenStreetMap API,Travel agency,N/A,Chioggia,N/A,N/A,SI
+Al Vecio Orelogio,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.221832,12.279515,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+1 Classe,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.222066,12.27963,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Tagliati x il successo,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.222826,12.280446,Dirección no especificada,OpenStreetMap API,Hairdresser,N/A,Chioggia,N/A,N/A,SI
+"Gelateria Gelatiamo,",Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.221135,12.279227,Dirección no especificada,OpenStreetMap API,Clothes,N/A,Chioggia,N/A,N/A,SI
+Perini,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220386,12.279026,Dirección no especificada,OpenStreetMap API,Jewelry,N/A,Chioggia,N/A,N/A,SI
+Perini,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220336,12.278962,Dirección no especificada,OpenStreetMap API,Jewelry,N/A,Chioggia,N/A,N/A,SI
+La Torre,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.21944,12.27855,Dirección no especificada,OpenStreetMap API,Optician,N/A,Chioggia,N/A,N/A,SI
+D'Alessandro,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220267,12.278944,Dirección no especificada,OpenStreetMap API,Optician,N/A,Chioggia,N/A,N/A,SI
+Idea,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.217468,12.275727,Dirección no especificada,OpenStreetMap API,Variety store,N/A,Chioggia,N/A,N/A,SI
+La Cinzia,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217768,12.275695,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+Civico475,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216152,12.279713,Calle Donaggio 475,OpenStreetMap API,Guest house,N/A,Chioggia,N/A,N/A,SI
+Famila Superstore,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.210621,12.291708,Via del Boschetto,OpenStreetMap API,Supermarket,https://www.famila.it/punti-vendita/veneto/famila-superstore-sottomarina,Chioggia,+39 0418942178,N/A,SI
+Centro Copie,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220296,12.278357,Dirección no especificada,OpenStreetMap API,Copyshop,N/A,Chioggia,N/A,N/A,SI
+In Diga,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.229464,12.299402,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+In Diga,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.229482,12.299114,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Bacaro Fryto,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219845,12.279948,Riva Vena 1158,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Dò ombre,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.223211,12.278693,1421C 1421C,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Pizzeria al Scotadeo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.202652,12.276992,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Panificio Spiga d'Oro,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.203059,12.276656,Dirección no especificada,OpenStreetMap API,Bakery,N/A,Chioggia,N/A,N/A,SI
+Bar Solaris,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217589,12.278236,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Casa Celestino,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.220477,12.293091,Via S. Felice 304,OpenStreetMap API,Apartment,N/A,Chioggia,+39 347 663 6007,N/A,SI
+Osteria AI Coppi,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220182,12.278812,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+SCUFIOT M&C Sottomarina,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.218025,12.293048,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Trattoria al Capitello,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220168,12.276755,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Trattoria Al Bersagliere,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.219663,12.278292,Via Cesare Battisti 293,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Studio Dentistico Vianello,Salud,Chioggia,Chioggia,110,Linea 11/Bus,45.21432,12.293121,Dirección no especificada,OpenStreetMap API,Dentist,https://www.studiodentisticovianello.com/,Chioggia,N/A,N/A,SI
+InPost,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.207191,12.275516,Dirección no especificada,OpenStreetMap API,Parcel locker,https://inpost.it/locker-chioggia-itchi035497f-via-rebosola/,Chioggia,N/A,N/A,SI
+Maxì,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.214415,12.290538,Viale San Marco 1622,OpenStreetMap API,Supermarket,https://www.maxisupermercati.it/,Chioggia,+39 041405172,N/A,SI
+In's Mercato,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.20301,12.296276,Viale Amerigo Vespucci 158,OpenStreetMap API,Supermarket,https://www.insmercato.it/,Chioggia,+39 3755602190,N/A,SI
+Peccati di Gola,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.20744,12.291542,Dirección no especificada,OpenStreetMap API,Cafe,N/A,Chioggia,N/A,N/A,SI
+OBD ricambi snc,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.204837,12.290902,Viale Ionio 120,OpenStreetMap API,Car parts,https://obdricambi.it/,Chioggia,+39 041 8959920,N/A,SI
+Europa,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.211483,12.296675,Via Lungomare Adriatico,OpenStreetMap API,Camp site,https://www.campeggioeuropa.net/,Chioggia,+39 041 5540300,N/A,SI
+Area Sosta Camper 2 Palme,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.221798,12.295698,Lungomare Adriatico 400,OpenStreetMap API,Caravan site,N/A,Chioggia,N/A,N/A,SI
+Campo Parrocchiale,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215604,12.278566,Dirección no especificada,OpenStreetMap API,Pitch,N/A,Chioggia,N/A,N/A,SI
+Ponte Vigo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223201,12.280974,Dirección no especificada,OpenStreetMap API,Yes,N/A,Chioggia,N/A,N/A,SI
+Rezeption,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.224957,12.296648,Dirección no especificada,OpenStreetMap API,Reception desk,N/A,Chioggia,N/A,N/A,SI
+Max Market,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.224431,12.296938,Dirección no especificada,OpenStreetMap API,Convenience,N/A,Chioggia,N/A,N/A,SI
+Al Porto,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.224998,12.297828,Viale San Felice 10G,OpenStreetMap API,Camp site,https://www.campingalporto.com/,Chioggia,+39 041 405715,N/A,SI
+Bruno Caccin,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.20748,12.293618,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+Victoria Parfums,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.216414,12.295116,Dirección no especificada,OpenStreetMap API,Cosmetics,N/A,Chioggia,N/A,N/A,SI
+Joe Bar,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.220527,12.293784,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Direzione Stabilimento Balneare Nuova Marina Sirenella,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217375,12.29577,Dirección no especificada,OpenStreetMap API,Information,N/A,Chioggia,N/A,N/A,SI
+Kalypso,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.216316,12.295151,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Pizzeria Da Mela,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.205954,12.29891,Dirección no especificada,OpenStreetMap API,Fast food,N/A,Chioggia,N/A,N/A,SI
+Emotions,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.218933,12.295306,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Biglietteria Arriva Veneto,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.212316,12.292939,Piazzale Europa 5/6,OpenStreetMap API,Ticket,https://www.arrivaveneto.it,Chioggia,N/A,N/A,SI
+Tomato,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.212725,12.297523,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Al solito posto,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.223137,12.294904,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Bora Bora,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.217296,12.295221,Dirección no especificada,OpenStreetMap API,Restaurant,N/A,Chioggia,N/A,N/A,SI
+Chiesa della Madonna di Lourdes e Santa Maria Goretti,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219557,12.294729,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Campo Sportivo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.202056,12.275498,Dirección no especificada,OpenStreetMap API,Pitch,N/A,Chioggia,N/A,N/A,SI
+De Conti,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.200735,12.283401,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+ITIS A. Righi,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.200738,12.280605,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+Salesiani di Chioggia,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.215586,12.278986,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Vigili del Fuoco,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.217359,12.274143,Dirección no especificada,OpenStreetMap API,Fire station,N/A,Chioggia,N/A,N/A,SI
+Guardia di Finanza,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.22294,12.283507,Dirección no especificada,OpenStreetMap API,Police,N/A,Chioggia,N/A,N/A,SI
+Chiesa San Martino Vescovo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.215318,12.290218,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Santa Caterina,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219838,12.281025,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+San Giacomo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219106,12.279077,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Chiesa Santo Spirito,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.205245,12.288588,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Tempio di San Martino,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.217302,12.277496,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Campanile di Sant'Andrea,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.221659,12.279938,Dirección no especificada,OpenStreetMap API,Attraction,N/A,Chioggia,N/A,N/A,SI
+Pescheria,Compras,Chioggia,Chioggia,110,Linea 11/Bus,45.220563,12.279815,Dirección no especificada,OpenStreetMap API,Seafood,http://www.chioggiapesca.it/it/mercato-ittico-al-minuto-di-chioggia,Chioggia,N/A,N/A,SI
+Museo Civico della Laguna Sud,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215277,12.277664,Campo Guglielmo Marconi 1,OpenStreetMap API,Museum,https://museo.chioggia.org,Chioggia,+39 041 402487,N/A,SI
+Parrocchia San Giovanni Battista,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.201707,12.276356,Dirección no especificada,OpenStreetMap API,Place of worship,https://www.sangiovanniborgo.it/,Chioggia,N/A,N/A,SI
+Chiesa di Santa Croce,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.223119,12.281645,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Chiesa Dei Filippini,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219639,12.280072,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Chiesa Della Santissima Trinità,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219526,12.279392,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Chiesa di San Francesco,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.218012,12.277742,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Chiesa di Sant'Andrea,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.221426,12.280041,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Istituo Comprensivo Chioggia 1,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.21683,12.274358,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+Scuola media Giuseppe Olivi,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.219502,12.280594,Dirección no especificada,OpenStreetMap API,School,https://www.chioggia3.edu.it/,Chioggia,N/A,N/A,SI
+Chiesa dei Santi Pietro e Paolo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.217101,12.277998,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Maison Belle Vue,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216796,12.295502,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Astoria Village,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.214252,12.295773,Dirección no especificada,OpenStreetMap API,Theme park,N/A,Chioggia,N/A,N/A,SI
+Area Sosta camper al Padoan,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.222823,12.29553,Viale San Marco 10,OpenStreetMap API,Caravan site,N/A,Chioggia,+39 388 3555625,N/A,SI
+Camping Adriatico,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.204543,12.298383,Lungomare Adriatico 82,OpenStreetMap API,Camp site,https://www.campingadriatico.com/,Chioggia,+39 041 492907,N/A,SI
+Compagnia Carabinieri Chioggia Sottomarina,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.209197,12.29595,Dirección no especificada,OpenStreetMap API,Police,N/A,Chioggia,N/A,N/A,SI
+Giardini degli esuli istriani fiumani dalmati,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.212126,12.292193,Dirección no especificada,OpenStreetMap API,Park,N/A,Chioggia,N/A,N/A,SI
+Chioggia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.223676,12.280676,Dirección no especificada,OpenStreetMap API,Platform,N/A,Chioggia,N/A,N/A,SI
+Porto Turistico Sporting Club Darsena le Saline,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.224892,12.278369,Dirección no especificada,OpenStreetMap API,Marina,N/A,Chioggia,N/A,N/A,SI
+Cattedrale di Santa Maria Assunta,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216915,12.277242,Dirección no especificada,OpenStreetMap API,Place of worship,N/A,Chioggia,N/A,N/A,SI
+Camping Tropical,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.227092,12.29806,Viale San Felice 10,OpenStreetMap API,Camp site,https://www.campingtropical.com,Chioggia,+39 041 403055,N/A,SI
+Diga,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.228322,12.298403,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Hotel Miramare,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.215751,12.294603,Lungomare Adriatico 28c,OpenStreetMap API,Hotel,https://www.miramaresottomarina.it,Chioggia,+39 041 404970,N/A,SI
+Parcheggio bus,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.215963,12.287786,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Grande Italia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223764,12.296956,Viale San Felice 10I,OpenStreetMap API,Camp site,https://www.campinggrandeitalia.it/,Chioggia,+39 041 405664,N/A,SI
+Parcheggio al Padoan,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.223122,12.295307,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Green Beach,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.222114,12.296976,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Piazza Mercato Vecio,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.216751,12.289691,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Piscina Olimpionica,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.216691,12.296104,Dirección no especificada,OpenStreetMap API,Swimming pool,N/A,Chioggia,N/A,N/A,SI
+Playa Bonita,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.22162,12.296607,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Stabilimento Balneare Bagni Perla,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.220006,12.29599,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Stabilimento Balneare Bagni Sirena,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.22085,12.296203,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Stabilimento Balneare Minerva,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.219372,12.295768,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Area Sosta Camper Chioggia,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.207807,12.277458,Via della Stazione,OpenStreetMap API,Caravan site,https://www.chioggia.org/index.php?area=84&menu=680&page=1718&lingua=4&idnotizia=1171,Chioggia,N/A,N/A,SI
+Giardino di San Michele Arcangelo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.217811,12.277199,Dirección no especificada,OpenStreetMap API,Garden,N/A,Chioggia,N/A,N/A,SI
+Bahia del Sole 2,Gastronomía,Chioggia,Chioggia,110,Linea 11/Bus,45.201458,12.280785,Dirección no especificada,OpenStreetMap API,Bar,N/A,Chioggia,N/A,N/A,SI
+Scuola Primaria Mario Chiereghin,Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.202834,12.27866,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+"Scuola Secondaria ""Giuseppe Olivi""",Educación/Cultura,Chioggia,Chioggia,110,Linea 11/Bus,45.202519,12.280087,Dirección no especificada,OpenStreetMap API,School,N/A,Chioggia,N/A,N/A,SI
+Park Campo Sportivo,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.202566,12.276167,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Giove,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.221415,12.27499,Dirección no especificada,OpenStreetMap API,Parking,https://www.parcheggiogiove.it/,Chioggia,+39 041 8627988,N/A,SI
+Park Cannoni,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.211538,12.290805,Dirección no especificada,OpenStreetMap API,Parking,N/A,Chioggia,N/A,N/A,SI
+Eni,Servicios,Chioggia,Chioggia,110,Linea 11/Bus,45.207246,12.275542,Dirección no especificada,OpenStreetMap API,Fuel,N/A,Chioggia,N/A,N/A,SI
+Municipio,Administración,Chioggia,Chioggia,110,Linea 11/Bus,45.220033,12.27948,Dirección no especificada,OpenStreetMap API,Townhall,https://www.chioggia.org/,Chioggia,N/A,N/A,SI
+Ponte Vigo,Ocio/Turismo,Chioggia,Chioggia,110,Linea 11/Bus,45.223183,12.281052,Dirección no especificada,OpenStreetMap API,Yes,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Brescia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.212426,12.291938,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+"Sottomarina, Pisani",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203398,12.299691,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia De Nicola,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203624,12.276687,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia FS,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.209936,12.275967,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+"Chioggia, Naccari",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.21612,12.273717,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210256,12.27564,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+"Chioggia, Val da Rio",Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204124,12.273483,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Isola dell' Unione,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.217113,12.284478,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Domenico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218381,12.281203,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia San Giacomo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218743,12.278474,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia Campo Marconi,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.214886,12.277011,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Borgo San Giovanni,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.207774,12.275769,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Cimitero,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204036,12.287759,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina San Marco,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.210445,12.290854,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Piemonte,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.21707,12.292855,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Isonzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218834,12.293287,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Lungomare Adriatico,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.221381,12.294649,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Lungomare Isonzo,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.218558,12.294849,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Lungomare Piemonte,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216948,12.294789,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Veneto,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.215279,12.29135,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Parcheggio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.216466,12.287195,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Centro Anziani,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.208691,12.292026,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Sottomarina Calliope,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.204027,12.294527,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Mad Marina Cimitero,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.203535,12.288657,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia Nenni,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.201338,12.277082,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Chioggia Berlinguer,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.205574,12.276304,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI
+Granatieri di Sardegna - Stadio,Transporte,Chioggia,Chioggia,110,Linea 11/Bus,45.211542,12.276331,Dirección no especificada,OpenStreetMap API,Stop area,N/A,Chioggia,N/A,N/A,SI

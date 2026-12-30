@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiaVenice — Alojamientos</title>
+  <meta name="description" content="Mapa completo y filtros de alojamientos en Venecia por tipo, zona y cercanía.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+  <!-- Estilos base -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="./css/mobile.css" media="(max-width: 768px)">
+</head>
+<body data-page="alojamientos">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">MV</span>
+        <div>
+          <h1 class="brand-title">MiaVenice</h1>
+          <p class="brand-subtitle" data-i18n="lodging.subtitle">Mapa de alojamientos en Venecia</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="header-link" href="index.html" data-i18n="nav.map">Mapa</a>
+        <a class="header-link" href="guias.html" data-i18n="nav.guides">Guías</a>
+        <a class="header-link" href="vaporetto.html" data-i18n="nav.vaporetto">Vaporetto</a>
+        <a class="header-link" href="mareas.html" data-i18n="nav.mareas">Mareas</a>
+        <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <nav class="lang-switcher" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="servicios-page">
+    <section class="servicios-toolbar" aria-label="Filtros de alojamientos">
+      <div class="servicios-toolbar-top">
+        <h2 class="servicios-title" data-i18n="lodging.subtitle">Mapa de alojamientos en Venecia</h2>
+        <span id="aloj-count" class="results-count">0</span>
+      </div>
+
+      <div class="servicios-controls-row">
+        <div id="aloj-zona-filter" class="profile-filter" role="group" aria-label="Filtrar por zona">
+          <button type="button" class="profile-chip is-active" data-zona="" data-i18n="servicios.zone.all">Todas</button>
+          <button type="button" class="profile-chip" data-zona="centro_historico" data-i18n="servicios.zone.centro_historico">Centro histórico</button>
+          <button type="button" class="profile-chip" data-zona="islas" data-i18n="servicios.zone.islas">Islas</button>
+          <button type="button" class="profile-chip" data-zona="tierra_firme" data-i18n="servicios.zone.tierra_firme">Tierra firme</button>
+        </div>
+
+        <div class="aloj-search-wrap">
+          <input
+            type="search"
+            id="aloj-search-input"
+            class="aloj-search-input"
+            placeholder="Buscar alojamiento por nombre..."
+            aria-label="Buscar alojamiento por nombre"
+            autocomplete="off"
+          >
+          <div id="aloj-search-results" class="aloj-search-results" hidden role="listbox"></div>
+        </div>
+
+        <button type="button" id="aloj-radius-btn" class="servicios-action-btn" aria-pressed="false" data-i18n="servicios.radiusBtn">Mi posición / 100 m</button>
+        <button type="button" id="aloj-place-btn" class="servicios-clear-btn" aria-pressed="false" data-i18n="servicios.placeBtn">Colocar aquí</button>
+        <button type="button" id="aloj-gps-btn" class="servicios-clear-btn" title="Usar ubicación GPS real" data-i18n="servicios.gpsBtn">GPS</button>
+        <button type="button" id="aloj-fullmap-btn" class="servicios-clear-btn" data-i18n="servicios.fullMapBtn">Mapa completo</button>
+        <span id="aloj-radius-badge" class="servicios-radius-badge" hidden></span>
+        <button type="button" id="aloj-clear-btn" class="servicios-clear-btn" data-i18n="servicios.clearFilters">Limpiar filtros</button>
+      </div>
+
+      <div id="aloj-cat-filter" class="layer-filter" role="group" aria-label="Filtrar por tipo de alojamiento"></div>
+    </section>
+
+    <section class="servicios-map-wrap" aria-label="Mapa completo de alojamientos">
+      <div id="aloj-map"></div>
+      <div id="aloj-empty" class="servicios-empty" hidden>
+        No hay alojamientos que coincidan con los filtros actuales.
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/alojamientos.js"></script>
+</body>
+</html>

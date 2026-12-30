@@ -1,0 +1,1518 @@
+{
+  "counts": {
+    "total_registros": 230,
+    "content_dict": 61,
+    "content_json_str": 169,
+    "content_invalid": 0,
+    "shape_valido": 0,
+    "shape_polygon": 0,
+    "shape_multipolygon": 0,
+    "shape_null_o_invalido": 230,
+    "coords_numericas_y_en_bbox": 176,
+    "coords_anomalas_o_null": 54,
+    "con_name": 182,
+    "con_intro_it": 125,
+    "con_intro_en": 126,
+    "textos_con_encoding_roto": 130,
+    "con_average_depth": 164,
+    "con_length": 178,
+    "con_area": 182
+  },
+  "coord_anomalies": [
+    {
+      "birth_id": "CTIA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "VETR",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "BEAT",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "SSER",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "SCUO",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CAND",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "TASS",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "SECO",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "LEPA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CTEO",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "DROM",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "TRNC",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "MADO",
+      "Name": "Rio della Madonnetta",
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "ONGA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CGRA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "MAVA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "VEMA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "PARM",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "NAVI",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CSER",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "TPER",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "DEM1",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CIMI",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "2FIS",
+      "Name": "Rio secondo de Sacca Fisola",
+      "lat": 45.42600077,
+      "lng": 45.42600077,
+      "motivo": "lng_igual_lat"
+    },
+    {
+      "birth_id": "SCOM",
+      "Name": "Canal de la Scomenzera",
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "TERR",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "DELE",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CELE",
+      "Name": "Rielo drio la Celestia o de l'Arsenal",
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "BACI",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CALA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "DEMU",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CDON",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CANA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CATM",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CANT",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "AMAV",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "DEM2",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "TEOD",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "FNUO",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "GIUD",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "ASSA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "DGIO",
+      "Name": "Darsena San Giorgio",
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "COLE",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "PONT",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "BASS",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "MALA",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "FUOC",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "ROVI",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "GRAN",
+      "Name": "Canal Grande",
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "SVEV",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "FORT",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "NICL",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "FALB",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    },
+    {
+      "birth_id": "CDIE",
+      "Name": null,
+      "lat": null,
+      "lng": null,
+      "motivo": "null_o_no_numericas"
+    }
+  ],
+  "named_without_shape": [
+    {
+      "birth_id": "BRIA",
+      "Name": "Rio Briati",
+      "lat": 45.43420767,
+      "lng": 12.32056618
+    },
+    {
+      "birth_id": "ZANI",
+      "Name": "Rio de S. Zaninovo o del Remedio",
+      "lat": 45.43584326,
+      "lng": 12.34204799
+    },
+    {
+      "birth_id": "NOVO",
+      "Name": "Rio Novo",
+      "lat": 45.43675232,
+      "lng": 12.32011557
+    },
+    {
+      "birth_id": "ALBO",
+      "Name": "Rio de l'Alboro o de le Ostreghe",
+      "lat": 45.43239322,
+      "lng": 12.33351588
+    },
+    {
+      "birth_id": "STIN",
+      "Name": "Rio de S. Stin",
+      "lat": 45.43772348,
+      "lng": 12.32776523
+    },
+    {
+      "birth_id": "LATE",
+      "Name": "Rio de S. Giovanni Laterano",
+      "lat": 45.43817517,
+      "lng": 12.34347224
+    },
+    {
+      "birth_id": "TRTE",
+      "Name": "Rio de le Torete",
+      "lat": 45.44643299,
+      "lng": 12.32655287
+    },
+    {
+      "birth_id": "TERE",
+      "Name": "Rio de le Terese",
+      "lat": 45.4340571,
+      "lng": 12.31661797
+    },
+    {
+      "birth_id": "ZOBE",
+      "Name": "Rio de S.M. Zobenigo",
+      "lat": 45.43245345,
+      "lng": 12.33250737
+    },
+    {
+      "birth_id": "PANA",
+      "Name": "Rio de la Panada",
+      "lat": 45.44163051,
+      "lng": 12.34114408
+    },
+    {
+      "birth_id": "DEGO",
+      "Name": "Rio de S. Zan Degol�",
+      "lat": 45.440411,
+      "lng": 12.32701421
+    },
+    {
+      "birth_id": "MRTI",
+      "Name": "Rio de San Martin",
+      "lat": 45.43487773,
+      "lng": 12.34910488
+    },
+    {
+      "birth_id": "GESU",
+      "Name": "Rio dei Gesuiti",
+      "lat": 45.44281987,
+      "lng": 12.33937383
+    },
+    {
+      "birth_id": "GALE",
+      "Name": "Canal de le Galeazze",
+      "lat": 45.43608982,
+      "lng": 12.350564
+    },
+    {
+      "birth_id": "FERA",
+      "Name": "Rio dei Ferali",
+      "lat": 45.43517134,
+      "lng": 12.33823657
+    },
+    {
+      "birth_id": "MEGI",
+      "Name": "Rio del Megio",
+      "lat": 45.44086267,
+      "lng": 12.32844114
+    },
+    {
+      "birth_id": "GIUS",
+      "Name": "Rio de S. Giustina",
+      "lat": 45.43893551,
+      "lng": 12.34589696
+    },
+    {
+      "birth_id": "SACF",
+      "Name": "Canal de Sacca Fisola",
+      "lat": 45.42660315,
+      "lng": 12.31354952
+    },
+    {
+      "birth_id": "MIRA",
+      "Name": "Rio dei Miracoli",
+      "lat": 45.43932697,
+      "lng": 12.33894467
+    },
+    {
+      "birth_id": "MAGA",
+      "Name": "Rio del Magazen",
+      "lat": 45.4370384,
+      "lng": 12.32063055
+    },
+    {
+      "birth_id": "ZIRA",
+      "Name": "Rio de Sant'Andrea de la Zirada",
+      "lat": 45.4366921,
+      "lng": 12.3157382
+    },
+    {
+      "birth_id": "FRAR",
+      "Name": "Rio dei Frari",
+      "lat": 45.4371438,
+      "lng": 12.32723951
+    },
+    {
+      "birth_id": "RACH",
+      "Name": "Rio de la Racheta",
+      "lat": 45.44246984,
+      "lng": 12.33518422
+    },
+    {
+      "birth_id": "FOSC",
+      "Name": "Rio de S. Fosca",
+      "lat": 45.44313603,
+      "lng": 12.33243227
+    },
+    {
+      "birth_id": "CANO",
+      "Name": "Rio de la Canonica o de Palazzo",
+      "lat": 45.43473468,
+      "lng": 12.34060764
+    },
+    {
+      "birth_id": "GOZZ",
+      "Name": "Rio del Gozzi",
+      "lat": 45.44212733,
+      "lng": 12.33806491
+    },
+    {
+      "birth_id": "ALVI",
+      "Name": "Rio de S. Alvise",
+      "lat": 45.44756205,
+      "lng": 12.32713223
+    },
+    {
+      "birth_id": "ANZO",
+      "Name": "Rio de S. Anzolo",
+      "lat": 45.43399687,
+      "lng": 12.33170271
+    },
+    {
+      "birth_id": "SCOA",
+      "Name": "Rio dei Scoacamini",
+      "lat": 45.43532944,
+      "lng": 12.33621955
+    },
+    {
+      "birth_id": "LIO",
+      "Name": "Rio de S. Lio",
+      "lat": 45.43863062,
+      "lng": 12.33823121
+    },
+    {
+      "birth_id": "GAFF",
+      "Name": "Rio del Gaffaro e del Malcanton",
+      "lat": 45.43649636,
+      "lng": 12.32260466
+    },
+    {
+      "birth_id": "CHIA",
+      "Name": "Canal de S. Chiara",
+      "lat": 45.43887529,
+      "lng": 12.31584549
+    },
+    {
+      "birth_id": "MARI",
+      "Name": "Rio de S. Marina",
+      "lat": 45.43881506,
+      "lng": 12.33919144
+    },
+    {
+      "birth_id": "MADO",
+      "Name": "Rio della Madonnetta",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "birth_id": "CASS",
+      "Name": "Rio de S. Cassan",
+      "lat": 45.43945495,
+      "lng": 12.33150959
+    },
+    {
+      "birth_id": "ZULI",
+      "Name": "Rio de S. Zulian",
+      "lat": 45.43638343,
+      "lng": 12.33910561
+    },
+    {
+      "birth_id": "BARN",
+      "Name": "Rio de S. Barnaba",
+      "lat": 45.43321387,
+      "lng": 12.32462168
+    },
+    {
+      "birth_id": "APOS",
+      "Name": "Rio dei Ss. Apostoli",
+      "lat": 45.44061425,
+      "lng": 12.33842969
+    },
+    {
+      "birth_id": "DNUO",
+      "Name": "Darsena Nova e Novissima",
+      "lat": 45.43586397,
+      "lng": 12.35380411
+    },
+    {
+      "birth_id": "APON",
+      "Name": "Rio de S. Aponal",
+      "lat": 45.43800202,
+      "lng": 12.33130574
+    },
+    {
+      "birth_id": "CATE",
+      "Name": "Rio de S. Caterina",
+      "lat": 45.44308334,
+      "lng": 12.33656824
+    },
+    {
+      "birth_id": "GIAR",
+      "Name": "Rio dei Giardini",
+      "lat": 45.43005167,
+      "lng": 12.35940456
+    },
+    {
+      "birth_id": "FELI",
+      "Name": "Rio de S. Felice",
+      "lat": 45.4422553,
+      "lng": 12.3340255
+    },
+    {
+      "birth_id": "MOCE",
+      "Name": "Rio Mocenigo o de la Rioda o de S. Stae",
+      "lat": 45.44070459,
+      "lng": 12.33027577
+    },
+    {
+      "birth_id": "SERV",
+      "Name": "Rio dei Servi",
+      "lat": 45.44389631,
+      "lng": 12.33080149
+    },
+    {
+      "birth_id": "LAVR",
+      "Name": "Rio dei Lavraneri",
+      "lat": 45.42728082,
+      "lng": 12.31775522
+    },
+    {
+      "birth_id": "SACM",
+      "Name": "Rio de la Sacca de la Misericordia",
+      "lat": 45.4449125,
+      "lng": 12.33492136
+    },
+    {
+      "birth_id": "NOAL",
+      "Name": "Rio de Noal",
+      "lat": 45.44233811,
+      "lng": 12.33294725
+    },
+    {
+      "birth_id": "MICH",
+      "Name": "Rio de Ca' Michiel",
+      "lat": 45.43544802,
+      "lng": 12.33153641
+    },
+    {
+      "birth_id": "VIO",
+      "Name": "Rio de S. Vio",
+      "lat": 45.42996131,
+      "lng": 12.32927799
+    },
+    {
+      "birth_id": "FRES",
+      "Name": "Rio de la Frescada",
+      "lat": 45.43593925,
+      "lng": 12.32616663
+    },
+    {
+      "birth_id": "CINI",
+      "Name": "Canal Cini",
+      "lat": 45.42601583,
+      "lng": 12.34352589
+    },
+    {
+      "birth_id": "VIGN",
+      "Name": "Rio de S. Francesco de la Vigna",
+      "lat": 45.43776112,
+      "lng": 12.34742045
+    },
+    {
+      "birth_id": "PRIU",
+      "Name": "Rio Priuli",
+      "lat": 45.44184128,
+      "lng": 12.33542562
+    },
+    {
+      "birth_id": "GUER",
+      "Name": "Rio de la Guerra",
+      "lat": 45.44212357,
+      "lng": 12.3361069
+    },
+    {
+      "birth_id": "SENS",
+      "Name": "Rio de la Sensa",
+      "lat": 45.44649321,
+      "lng": 12.32779741
+    },
+    {
+      "birth_id": "LUST",
+      "Name": "Rio dei Lustraferi",
+      "lat": 45.44539425,
+      "lng": 12.3301363
+    },
+    {
+      "birth_id": "BURC",
+      "Name": "Rio de le Burchiele",
+      "lat": 45.43664693,
+      "lng": 12.31773376
+    },
+    {
+      "birth_id": "OGNI",
+      "Name": "Rio dei Ognisanti",
+      "lat": 45.43103046,
+      "lng": 12.32346296
+    },
+    {
+      "birth_id": "MEND",
+      "Name": "Rio dei Mendicanti o de S. Zanipolo",
+      "lat": 45.43999696,
+      "lng": 12.3413372
+    },
+    {
+      "birth_id": "FORN",
+      "Name": "Rio de la Fornasa",
+      "lat": 45.42975049,
+      "lng": 12.3326683
+    },
+    {
+      "birth_id": "TRAS",
+      "Name": "Rio dei Trasti",
+      "lat": 45.44638783,
+      "lng": 12.32966423
+    },
+    {
+      "birth_id": "ROMI",
+      "Name": "Rio de le Romite",
+      "lat": 45.43148221,
+      "lng": 12.32468605
+    },
+    {
+      "birth_id": "MARC",
+      "Name": "Rio de S. Marcuola",
+      "lat": 45.44338444,
+      "lng": 12.32947111
+    },
+    {
+      "birth_id": "AVOG",
+      "Name": "Rio de l'Avogaria",
+      "lat": 45.43244592,
+      "lng": 12.32181072
+    },
+    {
+      "birth_id": "ORSO",
+      "Name": "Rio de l'Orso",
+      "lat": 45.43224641,
+      "lng": 12.32999682
+    },
+    {
+      "birth_id": "CROC",
+      "Name": "Rio de la Croce",
+      "lat": 45.42449479,
+      "lng": 12.33352661
+    },
+    {
+      "birth_id": "GIOR",
+      "Name": "Canal de San Giorgio Maggior",
+      "lat": 45.42645256,
+      "lng": 12.34176636
+    },
+    {
+      "birth_id": "MARN",
+      "Name": "Rio Marin",
+      "lat": 45.43966573,
+      "lng": 12.3248899
+    },
+    {
+      "birth_id": "SCUD",
+      "Name": "Rio dei Scudi e de la S. Ternita",
+      "lat": 45.43596937,
+      "lng": 12.34746337
+    },
+    {
+      "birth_id": "CMIS",
+      "Name": "Canal de la Misericordia",
+      "lat": 45.44390384,
+      "lng": 12.33568311
+    },
+    {
+      "birth_id": "GERO",
+      "Name": "Rio de S. Gerolamo",
+      "lat": 45.43493043,
+      "lng": 12.35564947
+    },
+    {
+      "birth_id": "MAUR",
+      "Name": "Rio de S. Maurizio e rio Malatin",
+      "lat": 45.43252874,
+      "lng": 12.33220696
+    },
+    {
+      "birth_id": "GIRO",
+      "Name": "Rio de S. Girolamo",
+      "lat": 45.44658354,
+      "lng": 12.3238492
+    },
+    {
+      "birth_id": "PLON",
+      "Name": "Rio del Ponte Longo",
+      "lat": 45.42443455,
+      "lng": 12.32829094
+    },
+    {
+      "birth_id": "FUSE",
+      "Name": "Rio dei Fuseri",
+      "lat": 45.43469704,
+      "lng": 12.33548462
+    },
+    {
+      "birth_id": "WIDM",
+      "Name": "Rio Widman",
+      "lat": 45.44033572,
+      "lng": 12.33939528
+    },
+    {
+      "birth_id": "EUFE",
+      "Name": "Rio de S. Eufemia",
+      "lat": 45.42534567,
+      "lng": 12.32267976
+    },
+    {
+      "birth_id": "AMAL",
+      "Name": "Rio Amalteo",
+      "lat": 45.43761808,
+      "lng": 12.32848406
+    },
+    {
+      "birth_id": "ACQU",
+      "Name": "Rio de l'Acqua Dolce",
+      "lat": 45.44200689,
+      "lng": 12.33665943
+    },
+    {
+      "birth_id": "FAVA",
+      "Name": "Rio de la Fava",
+      "lat": 45.43741105,
+      "lng": 12.33769476
+    },
+    {
+      "birth_id": "PERG",
+      "Name": "Rio de la Pergola o de Ca' Pesaro",
+      "lat": 45.4409643,
+      "lng": 12.33058691
+    },
+    {
+      "birth_id": "AGOS",
+      "Name": "Rio de S. Agostin",
+      "lat": 45.43838596,
+      "lng": 12.32796907
+    },
+    {
+      "birth_id": "MOIS",
+      "Name": "Rio de S. Mois�",
+      "lat": 45.43286002,
+      "lng": 12.33558655
+    },
+    {
+      "birth_id": "CARM",
+      "Name": "Rio dei Carmini",
+      "lat": 45.4334548,
+      "lng": 12.32026577
+    },
+    {
+      "birth_id": "MARG",
+      "Name": "Rio de S. Margherita",
+      "lat": 45.4343733,
+      "lng": 12.32277632
+    },
+    {
+      "birth_id": "ARZE",
+      "Name": "Rio de l'Arzere e de S. Marta",
+      "lat": 45.43577363,
+      "lng": 12.31606007
+    },
+    {
+      "birth_id": "ANDR",
+      "Name": "Rio de S. Andrea",
+      "lat": 45.44246608,
+      "lng": 12.3360908
+    },
+    {
+      "birth_id": "TRAP",
+      "Name": "Rio del Trapolin",
+      "lat": 45.44351993,
+      "lng": 12.33294725
+    },
+    {
+      "birth_id": "PIER",
+      "Name": "Canal de S. Piero",
+      "lat": 45.43411733,
+      "lng": 12.35807419
+    },
+    {
+      "birth_id": "MORO",
+      "Name": "Rio de Ca'Moro",
+      "lat": 45.44751689,
+      "lng": 12.32163906
+    },
+    {
+      "birth_id": "2FIS",
+      "Name": "Rio secondo de Sacca Fisola",
+      "lat": 45.42600077,
+      "lng": 45.42600077
+    },
+    {
+      "birth_id": "MADA",
+      "Name": "Rio de la Madalena",
+      "lat": 45.44300806,
+      "lng": 12.3313272
+    },
+    {
+      "birth_id": "SCOM",
+      "Name": "Canal de la Scomenzera",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "birth_id": "CELE",
+      "Name": "Rielo drio la Celestia o de l'Arsenal",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "birth_id": "SEBA",
+      "Name": "Rio de S. Sebastian e S. Basegio",
+      "lat": 45.4319189,
+      "lng": 12.32048035
+    },
+    {
+      "birth_id": "ZECC",
+      "Name": "Rio dei Zecchini",
+      "lat": 45.44735129,
+      "lng": 12.3302865
+    },
+    {
+      "birth_id": "DIO",
+      "Name": "Rio de la Ca' di Dio",
+      "lat": 45.43406463,
+      "lng": 12.34868646
+    },
+    {
+      "birth_id": "TEDE",
+      "Name": "Rio del Fontego dei Tedeschi",
+      "lat": 45.43840854,
+      "lng": 12.33737826
+    },
+    {
+      "birth_id": "MOND",
+      "Name": "Rio del Mondo Novo",
+      "lat": 45.43700829,
+      "lng": 12.34051108
+    },
+    {
+      "birth_id": "MUNE",
+      "Name": "Rio de le Muneghete",
+      "lat": 45.43758044,
+      "lng": 12.32292652
+    },
+    {
+      "birth_id": "GRIS",
+      "Name": "Rio de S.Giovanni Grisostomo",
+      "lat": 45.43921782,
+      "lng": 12.33790934
+    },
+    {
+      "birth_id": "LUNA",
+      "Name": "Rio de la Luna o dei Giardinetti",
+      "lat": 45.43321387,
+      "lng": 12.33804345
+    },
+    {
+      "birth_id": "BERN",
+      "Name": "Rielo S. Antonio-de Ca' Bernardo",
+      "lat": 45.4384236,
+      "lng": 12.3294282
+    },
+    {
+      "birth_id": "TRON",
+      "Name": "Rio de Ca' Tron",
+      "lat": 45.44125412,
+      "lng": 12.32926726
+    },
+    {
+      "birth_id": "PIOM",
+      "Name": "Rio del Piombo",
+      "lat": 45.43813753,
+      "lng": 12.33985126
+    },
+    {
+      "birth_id": "NICO",
+      "Name": "Rio de S. Nicol� dei Mendicoli",
+      "lat": 45.43270191,
+      "lng": 12.31545925
+    },
+    {
+      "birth_id": "TOLA",
+      "Name": "Rio de la Toletta",
+      "lat": 45.43223511,
+      "lng": 12.32584476
+    },
+    {
+      "birth_id": "TOLE",
+      "Name": "Rio dei Tolentini e de la Crose",
+      "lat": 45.4379418,
+      "lng": 12.32129574
+    },
+    {
+      "birth_id": "DANI",
+      "Name": "Rielo de S. Daniel",
+      "lat": 45.43377101,
+      "lng": 12.35665798
+    },
+    {
+      "birth_id": "PROC",
+      "Name": "Rio de le Procuratie",
+      "lat": 45.4344693,
+      "lng": 12.33770281
+    },
+    {
+      "birth_id": "ERBE",
+      "Name": "Rielo de le Erbe",
+      "lat": 45.43662434,
+      "lng": 12.3301363
+    },
+    {
+      "birth_id": "ORSE",
+      "Name": "Rio e Bacino Orseolo",
+      "lat": 45.43458787,
+      "lng": 12.33637512
+    },
+    {
+      "birth_id": "QUIN",
+      "Name": "Rio de Quintavale",
+      "lat": 45.43258145,
+      "lng": 12.36045599
+    },
+    {
+      "birth_id": "PPIC",
+      "Name": "Rio del Ponte Piccolo",
+      "lat": 45.42464539,
+      "lng": 12.32595205
+    },
+    {
+      "birth_id": "2TOR",
+      "Name": "Rio de le Do Torre",
+      "lat": 45.43858922,
+      "lng": 12.32927799
+    },
+    {
+      "birth_id": "TENT",
+      "Name": "Rio del Tentor",
+      "lat": 45.43462928,
+      "lng": 12.3192358
+    },
+    {
+      "birth_id": "BRAZ",
+      "Name": "Rio Brazzo",
+      "lat": 45.44587599,
+      "lng": 12.33185291
+    },
+    {
+      "birth_id": "CORN",
+      "Name": "Rio de Ca' Corner",
+      "lat": 45.43489278,
+      "lng": 12.33148813
+    },
+    {
+      "birth_id": "DUCA",
+      "Name": "Rio del Duca o de S. Vidal",
+      "lat": 45.43320634,
+      "lng": 12.32980371
+    },
+    {
+      "birth_id": "TETT",
+      "Name": "Rio de la Tetta",
+      "lat": 45.43787404,
+      "lng": 12.34311819
+    },
+    {
+      "birth_id": "BOTE",
+      "Name": "Rio de le Bote",
+      "lat": 45.43547248,
+      "lng": 12.32095242
+    },
+    {
+      "birth_id": "POLO",
+      "Name": "Rio de S. Polo",
+      "lat": 45.43703087,
+      "lng": 12.32899904
+    },
+    {
+      "birth_id": "FORM",
+      "Name": "Rio de S.M. Formosa",
+      "lat": 45.43688783,
+      "lng": 12.34151959
+    },
+    {
+      "birth_id": "BARC",
+      "Name": "Rio dei Barcaroli",
+      "lat": 45.43403451,
+      "lng": 12.33486772
+    },
+    {
+      "birth_id": "GIOB",
+      "Name": "Rio de S. Giobbe",
+      "lat": 45.44461141,
+      "lng": 12.31912851
+    },
+    {
+      "birth_id": "CANN",
+      "Name": "Canal de Cannaregio",
+      "lat": 45.44501788,
+      "lng": 12.32221842
+    },
+    {
+      "birth_id": "BECA",
+      "Name": "Rio de le Becarie",
+      "lat": 45.43925169,
+      "lng": 12.33309746
+    },
+    {
+      "birth_id": "PANT",
+      "Name": "Rio de S. Pantalon",
+      "lat": 45.43601454,
+      "lng": 12.32434273
+    },
+    {
+      "birth_id": "TREP",
+      "Name": "Rio dei Tre Ponti",
+      "lat": 45.4358188,
+      "lng": 12.32033014
+    },
+    {
+      "birth_id": "ELEN",
+      "Name": "Rio de S. Elena",
+      "lat": 45.42722059,
+      "lng": 12.36326694
+    },
+    {
+      "birth_id": "PIET",
+      "Name": "Rio de la Piet�",
+      "lat": 45.43496807,
+      "lng": 12.34576821
+    },
+    {
+      "birth_id": "CAZZ",
+      "Name": "Rio de la Cazziola e de Ca' Rizzi",
+      "lat": 45.43587903,
+      "lng": 12.31925726
+    },
+    {
+      "birth_id": "VERG",
+      "Name": "Rio de le Vergini",
+      "lat": 45.43494548,
+      "lng": 12.35766649
+    },
+    {
+      "birth_id": "MALP",
+      "Name": "Rio del Malpaga",
+      "lat": 45.43228029,
+      "lng": 12.3238492
+    },
+    {
+      "birth_id": "TANA",
+      "Name": "Rio de la Tana",
+      "lat": 45.43321387,
+      "lng": 12.35296726
+    },
+    {
+      "birth_id": "MAGG",
+      "Name": "Rio de S. Maria Maggior",
+      "lat": 45.4351864,
+      "lng": 12.31859207
+    },
+    {
+      "birth_id": "VIN",
+      "Name": "Rio del Vin",
+      "lat": 45.43482503,
+      "lng": 12.34217405
+    },
+    {
+      "birth_id": "TOMA",
+      "Name": "Rio de S. Tom�",
+      "lat": 45.43623286,
+      "lng": 12.32791543
+    },
+    {
+      "birth_id": "1FIS",
+      "Name": "Rio primo de Sacca Fisola",
+      "lat": 45.42597065,
+      "lng": 12.31290579
+    },
+    {
+      "birth_id": "DGIO",
+      "Name": "Darsena San Giorgio",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "birth_id": "BARE",
+      "Name": "Rio dei Bareteri",
+      "lat": 45.43605971,
+      "lng": 12.33754992
+    },
+    {
+      "birth_id": "MORT",
+      "Name": "Rio Morto",
+      "lat": 45.42438936,
+      "lng": 12.32505083
+    },
+    {
+      "birth_id": "PROV",
+      "Name": "Rio de S. Provolo o de l'Osmarin",
+      "lat": 45.43569081,
+      "lng": 12.34361172
+    },
+    {
+      "birth_id": "GARZ",
+      "Name": "Rio de Ca' Garzoni",
+      "lat": 45.43485514,
+      "lng": 12.3301363
+    },
+    {
+      "birth_id": "BUCI",
+      "Name": "Canal Bucintoro",
+      "lat": 45.43536708,
+      "lng": 12.35099316
+    },
+    {
+      "birth_id": "ANA",
+      "Name": "Rio de S. Ana",
+      "lat": 45.43267179,
+      "lng": 12.35775232
+    },
+    {
+      "birth_id": "DOMI",
+      "Name": "Rio de S. Maria Mater Domini",
+      "lat": 45.43979371,
+      "lng": 12.33079076
+    },
+    {
+      "birth_id": "TORE",
+      "Name": "Rio de le Toresele",
+      "lat": 45.4299312,
+      "lng": 12.33039379
+    },
+    {
+      "birth_id": "SANT",
+      "Name": "Rio del Santissimo",
+      "lat": 45.43252121,
+      "lng": 12.33091414
+    },
+    {
+      "birth_id": "MISE",
+      "Name": "Rio de la Misericordia",
+      "lat": 45.44480712,
+      "lng": 12.33095169
+    },
+    {
+      "birth_id": "BOLD",
+      "Name": "Rio de S. Boldo",
+      "lat": 45.43855911,
+      "lng": 12.3279047
+    },
+    {
+      "birth_id": "LUCA",
+      "Name": "Rio de S. Luca",
+      "lat": 45.43406463,
+      "lng": 12.33380556
+    },
+    {
+      "birth_id": "PEST",
+      "Name": "Rio del Pestrin",
+      "lat": 45.43825422,
+      "lng": 12.34080076
+    },
+    {
+      "birth_id": "RAFF",
+      "Name": "Rio de l'Anzolo Rafael",
+      "lat": 45.43261156,
+      "lng": 12.31790543
+    },
+    {
+      "birth_id": "SALU",
+      "Name": "Rio de la Salute",
+      "lat": 45.43020225,
+      "lng": 12.33438492
+    },
+    {
+      "birth_id": "GHET",
+      "Name": "Rio del Ghetto Novo",
+      "lat": 45.44497272,
+      "lng": 12.32713223
+    },
+    {
+      "birth_id": "PALA",
+      "Name": "Rio de la Palada",
+      "lat": 45.42493152,
+      "lng": 12.32730389
+    },
+    {
+      "birth_id": "ORTO",
+      "Name": "Rio de la Madona de l'Orto",
+      "lat": 45.44596631,
+      "lng": 12.33260393
+    },
+    {
+      "birth_id": "VERO",
+      "Name": "Rio Menuo o de la Verona",
+      "lat": 45.43404957,
+      "lng": 12.33301163
+    },
+    {
+      "birth_id": "ZUAN",
+      "Name": "Rio de S. Zuane Evangelista",
+      "lat": 45.43860428,
+      "lng": 12.32576966
+    },
+    {
+      "birth_id": "CAFO",
+      "Name": "Rio de Ca' Foscari",
+      "lat": 45.43499066,
+      "lng": 12.32517958
+    },
+    {
+      "birth_id": "GORN",
+      "Name": "Rio de le Gorne",
+      "lat": 45.43633826,
+      "lng": 12.34960914
+    },
+    {
+      "birth_id": "GREC",
+      "Name": "Rio dei Greci",
+      "lat": 45.43479491,
+      "lng": 12.34442711
+    },
+    {
+      "birth_id": "MUTI",
+      "Name": "Rio dei Muti",
+      "lat": 45.44498777,
+      "lng": 12.33365536
+    },
+    {
+      "birth_id": "SALV",
+      "Name": "Rio de S. Salvador",
+      "lat": 45.43614252,
+      "lng": 12.33633757
+    },
+    {
+      "birth_id": "MELO",
+      "Name": "Rio dei Meloni",
+      "lat": 45.43749763,
+      "lng": 12.33156323
+    },
+    {
+      "birth_id": "BATE",
+      "Name": "Rio del Batelo",
+      "lat": 45.44589104,
+      "lng": 12.32318401
+    },
+    {
+      "birth_id": "SEVE",
+      "Name": "Rio de S. Severo",
+      "lat": 45.43669963,
+      "lng": 12.34283924
+    },
+    {
+      "birth_id": "BIAG",
+      "Name": "Rio de San Biagio",
+      "lat": 45.42625678,
+      "lng": 12.31936455
+    },
+    {
+      "birth_id": "VEST",
+      "Name": "Rio de la Veste",
+      "lat": 45.43337951,
+      "lng": 12.33413815
+    },
+    {
+      "birth_id": "CREA",
+      "Name": "Rio de la Crea",
+      "lat": 45.4427446,
+      "lng": 12.31970787
+    },
+    {
+      "birth_id": "ARSE",
+      "Name": "Rio de l'Arsenal",
+      "lat": 45.43380865,
+      "lng": 12.349931
+    },
+    {
+      "birth_id": "GRIM",
+      "Name": "Rio Grimani",
+      "lat": 45.44385867,
+      "lng": 12.33193874
+    },
+    {
+      "birth_id": "GRAN",
+      "Name": "Canal Grande",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "birth_id": "ORIO",
+      "Name": "Rio de S. Giacomo dell'Orio",
+      "lat": 45.43887529,
+      "lng": 12.32687473
+    },
+    {
+      "birth_id": "ANTO",
+      "Name": "Rio de S. Antonin",
+      "lat": 45.43682008,
+      "lng": 12.34588623
+    },
+    {
+      "birth_id": "CONV",
+      "Name": "Rio de le Convertite",
+      "lat": 45.4264375,
+      "lng": 12.32125282
+    },
+    {
+      "birth_id": "ISEP",
+      "Name": "Rio de S. Isepo",
+      "lat": 45.43068412,
+      "lng": 12.35695839
+    },
+    {
+      "birth_id": "SACB",
+      "Name": "Canal de Sacca San Biagio",
+      "lat": 45.42685916,
+      "lng": 12.31121063
+    },
+    {
+      "birth_id": "TROV",
+      "Name": "Rio de S. Trovaso",
+      "lat": 45.4310907,
+      "lng": 12.32655287
+    },
+    {
+      "birth_id": "LORE",
+      "Name": "Rio de S. Lorenzo",
+      "lat": 45.43682761,
+      "lng": 12.34436274
+    }
+  ],
+  "encoding_examples": [
+    {
+      "birth_id": "BRIA",
+      "Name": "Rio Briati"
+    },
+    {
+      "birth_id": "NOVO",
+      "Name": "Rio Novo"
+    },
+    {
+      "birth_id": "STIN",
+      "Name": "Rio de S. Stin"
+    },
+    {
+      "birth_id": "LATE",
+      "Name": "Rio de S. Giovanni Laterano"
+    },
+    {
+      "birth_id": "TRTE",
+      "Name": "Rio de le Torete"
+    }
+  ],
+  "examples": []
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiaVenice — Vaporetto</title>
+  <meta name="description" content="Mapa de líneas y embarcaderos de vaporetto ACTV en Venecia.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="./css/mobile.css" media="(max-width: 768px)">
+</head>
+<body data-page="vaporetto">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">MV</span>
+        <div>
+          <h1 class="brand-title">MiaVenice</h1>
+          <p class="brand-subtitle" data-i18n="vaporetto.subtitle">Red de vaporettos y embarcaderos ACTV</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="header-link" href="index.html" data-i18n="nav.map">Mapa</a>
+        <a class="header-link" href="guias.html" data-i18n="nav.guides">Guías</a>
+        <a class="header-link" href="mareas.html" data-i18n="nav.mareas">Mareas</a>
+        <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a class="header-link" href="alojamientos.html" data-i18n="nav.lodgingShort">Alojamientos</a>
+        <nav class="lang-switcher" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="vaporetto-page">
+    <section class="vaporetto-toolbar" aria-label="Líneas de vaporetto">
+      <div class="vaporetto-toolbar-top">
+        <h2 class="vaporetto-title" data-i18n="vaporetto.title">Líneas y embarcaderos de Vaporetto</h2>
+        <div class="vaporetto-toolbar-actions">
+          <button type="button" id="btn-full-line" class="vaporetto-line-chip" hidden>Línea completa</button>
+          <span id="vaporetto-stops-count" class="results-count">0</span>
+        </div>
+      </div>
+      <div id="vaporetto-lines-bar" class="vaporetto-chips" role="group" aria-label="Seleccionar línea"></div>
+      <p id="vaporetto-route-info" class="vaporetto-route-info" data-i18n="vaporetto.loading">Cargando red de vaporettos...</p>
+    </section>
+
+    <section class="vaporetto-map-wrap" aria-label="Mapa de embarcaderos de vaporetto">
+      <div id="vaporetto-map"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/vaporetto.js"></script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "osm-info_turistica-node-418722060",
+    "nombre": "Oficina de información turística",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.437309,
+    "lon": 12.438057,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/418722060",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-660616043",
+    "nombre": "Union Lido Information Centre",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.465565,
+    "lon": 12.530834,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/660616043",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-2932609836",
+    "nombre": "Residence Village",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.479024,
+    "lon": 12.574989,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/2932609836",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-4214533862",
+    "nombre": "Azienda di Promozione Turistica",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "centro_historico",
+    "lat": 45.433325,
+    "lon": 12.337274,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4214533862",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-4969103632",
+    "nombre": "Oficina de información turística",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.452451,
+    "lon": 12.183382,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4969103632",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-8425261117",
+    "nombre": "Oficina de Turismo",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "centro_historico",
+    "lat": 45.438514,
+    "lon": 12.318019,
+    "direccion": "Ponte della Libertà 1967",
+    "horario_nota": "Mo-Su 09:30-16:00",
+    "fuente": "Overpass / OpenStreetMap node/8425261117",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-9344153609",
+    "nombre": "VeneziaUnica Informazioni Turistiche",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "centro_historico",
+    "lat": 45.43856,
+    "lon": 12.31879,
+    "direccion": "Piazzale Roma",
+    "horario_nota": "07:00-20:00",
+    "fuente": "Overpass / OpenStreetMap node/9344153609",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-11730978852",
+    "nombre": "Regione Campania",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "centro_historico",
+    "lat": 45.440945,
+    "lon": 12.320607,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11730978852",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-12892576725",
+    "nombre": "Oficina de información turística",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.419765,
+    "lon": 12.256379,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12892576725",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-13049473622",
+    "nombre": "Info",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.437471,
+    "lon": 12.439171,
+    "direccion": null,
+    "horario_nota": "08:00-22:00",
+    "fuente": "Overpass / OpenStreetMap node/13049473622",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-13806559841",
+    "nombre": "Oficina de información turística",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "centro_historico",
+    "lat": 45.448618,
+    "lon": 12.346215,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13806559841",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-13972084254",
+    "nombre": "Oficina de información turística",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.513742,
+    "lon": 12.223175,
+    "direccion": null,
+    "horario_nota": "Mo-Fr 08:00-14:00",
+    "fuente": "Overpass / OpenStreetMap node/13972084254",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-13997291144",
+    "nombre": "Santa Lucia Point",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "centro_historico",
+    "lat": 45.441253,
+    "lon": 12.321961,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13997291144",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-node-14184615538",
+    "nombre": "Tourist Information 101",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.216146,
+    "lon": 12.295221,
+    "direccion": "Lungomare Adriatico, Chioggia",
+    "horario_nota": "Jun-Sep: 09:00-12:00,16:00-19:00",
+    "fuente": "Overpass / OpenStreetMap node/14184615538",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-way-176998379",
+    "nombre": "IAT Punta Sabbioni",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.44708,
+    "lon": 12.425448,
+    "direccion": "Punta Sabbioni",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap way/176998379",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-way-177054583",
+    "nombre": "IAT Museo Batteria Pisani",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.450542,
+    "lon": 12.468274,
+    "direccion": "Via Vettor Pisani, 40, Ca'Savio",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap way/177054583",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-way-177900725",
+    "nombre": "IAT Cavallino",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "islas",
+    "lat": 45.480814,
+    "lon": 12.550695,
+    "direccion": "Via Fausta 406/a, Cavallino",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap way/177900725",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-way-1125674582",
+    "nombre": "Oficina de información turística",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.541395,
+    "lon": 12.398027,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap way/1125674582",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-way-1533206306",
+    "nombre": "Ufficio Relazioni con il Pubblico",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.513545,
+    "lon": 12.223273,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap way/1533206306",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-info_turistica-way-1533206351",
+    "nombre": "Centro Unico Prenotazioni",
+    "categoria": "info_turistica",
+    "subtipo": "office",
+    "zona": "tierra_firme",
+    "lat": 45.514148,
+    "lon": 12.223061,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap way/1533206351",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  }
+]

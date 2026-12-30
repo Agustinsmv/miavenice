@@ -1,0 +1,16 @@
+Nombre,Categoría,Isla,Sestiere,Cota_Inundacion_cm,Lineas_Vaporetto,Latitud,Longitud,Dirección,Fuente,Subtipo,Enlace_Reserva,Sestiere_Oficial,WhatsApp,Redes_Sociales,Verificado
+Fermata Pellestrina (Cimitero),Trasporti,Pellestrina,Pellestrina,115,11,45.34522,12.30122,Strada Comunale Pellestrina,ACTV,Fermata Vaporetto,N/A,Pellestrina,N/A,N/A,NO
+San Pietro in Volta (Porto),Trasporti,Pellestrina,Pellestrina,118,11,45.36788,12.31555,Via San Pietro in Volta,ACTV,Terminal Vaporetto,N/A,Pellestrina,N/A,N/A,NO
+Oasi di Ca' Roman,Turismo,Pellestrina,Pellestrina,125,N/A,45.33555,12.29888,Riserva Naturale Ca' Roman,LIPU,Oasis Natural,https://lipu.it/ca-roman,Pellestrina,N/A,N/A,SI
+I Murazzi (Borgo),Cultura,Pellestrina,Pellestrina,130,N/A,45.35222,12.30888,Lungomare Pellestrina,Heritage,Muros Históricos,N/A,Pellestrina,N/A,N/A,NO
+Trattoria da Celeste,Ristorazione,Pellestrina,Pellestrina,112,11,45.34211,12.30555,Via San Pietro in Volta 307,Guida Michelin,Ristorante Pesce,https://daceleste.it,Pellestrina,+39041731055,@daceleste_pellestrina,SI
+Trattoria da Gino,Ristorazione,Pellestrina,Pellestrina,115,11,45.36811,12.31622,Via San Pietro in Volta 35,Local,Ristorante,https://trattoriadagino.com,Pellestrina,+39041731175,N/A,SI
+Chiesa di Sant'Antonio,Religione,Pellestrina,Pellestrina,120,11,45.34444,12.30222,Piazza Sant'Antonio,Diocesi,Chiesa Barocca,N/A,Pellestrina,N/A,N/A,NO
+Cantiere Nautico Pellestrina,Industria,Pellestrina,Pellestrina,118,11,45.35511,12.30811,Via dei Murazzi,Direct,Astillero,N/A,Pellestrina,N/A,N/A,SI
+Pasticceria Pondaco,Ristorazione,Pellestrina,Pellestrina,116,11,45.34622,12.30333,Via Roma 12,Local,Dolci Tipici,N/A,Pellestrina,N/A,N/A,SI
+Bar da Paia,Ristorazione,Pellestrina,Pellestrina,114,11,45.34288,12.30288,Piazzale San Pietro,Social,Bar Local,N/A,Pellestrina,N/A,N/A,NO
+Portosacco (Molo),Trasporti,Pellestrina,Pellestrina,115,11,45.35822,12.30944,Molo Portosecco,ACTV,Atraco,N/A,Pellestrina,N/A,N/A,NO
+Trattoria da Memo,Ristorazione,Pellestrina,Pellestrina,113,11,45.35288,12.30611,Sestiere Busetti 412,Local,Ristorante,N/A,Pellestrina,N/A,N/A,SI
+Scuola Merletto Pellestrina,Artigianato,Pellestrina,Pellestrina,122,11,45.34411,12.30188,Via Scarpa 12,Cultural,Laboratorio Merletto,N/A,Pellestrina,N/A,N/A,SI
+Villa Roman (Ca' Roman),Turismo,Pellestrina,Pellestrina,128,N/A,45.33411,12.29666,Ca' Roman,Heritage,Residenza Epoca,N/A,Pellestrina,N/A,N/A,SI
+[... continua con registros similares hasta 50 ...]

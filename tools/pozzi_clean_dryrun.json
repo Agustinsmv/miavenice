@@ -1,0 +1,4747 @@
+[
+  {
+    "osm_ref": "node/639811824",
+    "nombre": "Vera da pozzo · Calle Larga de le Chiovere",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Larga de le Chiovere",
+    "lat": 45.437145,
+    "lon": 12.324445,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused:amenity": "drinking_water",
+      "drinking_water": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/1303944153",
+    "nombre": "Vera da pozzo · Piazzale San Nicolò",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Lido-Pellestrina",
+    "ubicacion_cercana": "Piazzale San Nicolò",
+    "lat": 45.428008,
+    "lon": 12.380292,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/1523577947",
+    "nombre": "Vera da pozzo · Corte San Marco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte San Marco",
+    "lat": 45.435217,
+    "lon": 12.320216,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/3348691642",
+    "nombre": "Vera da pozzo · Via dei Spironi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Via dei Spironi",
+    "lat": 45.455861,
+    "lon": 12.413321,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/3389131479",
+    "nombre": "Vera da pozzo · Ruga Vechia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ruga Vechia",
+    "lat": 45.440242,
+    "lon": 12.326518,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4347719906",
+    "nombre": "Vera da pozzo · Campo San Polo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Polo",
+    "lat": 45.437562,
+    "lon": 12.329842,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4370761856",
+    "nombre": "Vera da pozzo · Campo San Trovaso",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Trovaso",
+    "lat": 45.43055,
+    "lon": 12.326097,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "locked": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4370761862",
+    "nombre": "Vera da pozzo · Campo San Trovaso",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Trovaso",
+    "lat": 45.430884,
+    "lon": 12.326376,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4437784743",
+    "nombre": "Vera da pozzo · Campo San Provolo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Provolo",
+    "lat": 45.43516,
+    "lon": 12.342599,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4438966983",
+    "nombre": "Vera da pozzo · Campiello de la Fraterna",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello de la Fraterna",
+    "lat": 45.435819,
+    "lon": 12.345117,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4441294462",
+    "nombre": "Vera da pozzo · Borgoloco San Lorenzo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Borgoloco San Lorenzo",
+    "lat": 45.43709,
+    "lon": 12.343322,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4441294463",
+    "nombre": "Vera da pozzo · Borgoloco San Lorenzo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Borgoloco San Lorenzo",
+    "lat": 45.437095,
+    "lon": 12.343622,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4446340796",
+    "nombre": "Vera da pozzo · Calle del Primo Brusà",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle del Primo Brusà",
+    "lat": 45.438356,
+    "lon": 12.343293,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4448237638",
+    "nombre": "Vera da pozzo · Corte Bressana",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Bressana",
+    "lat": 45.438806,
+    "lon": 12.341537,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "unknown",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4452475771",
+    "nombre": "Vera da pozzo · Campo del Tiziano",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo del Tiziano",
+    "lat": 45.442418,
+    "lon": 12.340015,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4453796531",
+    "nombre": "Vera da pozzo · Campiello del Pestrin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Pestrin",
+    "lat": 45.441139,
+    "lon": 12.34002,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4458182947",
+    "nombre": "Vera da pozzo · Corte Seconda del Milion",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Seconda del Milion",
+    "lat": 45.438798,
+    "lon": 12.337831,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4483939562",
+    "nombre": "Vera da pozzo · Campiello San Zulian",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello San Zulian",
+    "lat": 45.435929,
+    "lon": 12.338449,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4483939622",
+    "nombre": "Vera da pozzo · Corte Lucatello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Lucatello",
+    "lat": 45.436051,
+    "lon": 12.33806,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4525077677",
+    "nombre": "Vera da pozzo · Corte Rota",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Rota",
+    "lat": 45.43584,
+    "lon": 12.342911,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4525177577",
+    "nombre": "Pozzo Veneziano",
+    "nombre_origen": "osm",
+    "sestiere_isla": "Lido-Pellestrina",
+    "ubicacion_cercana": "Calle Agnello",
+    "lat": 45.31025,
+    "lon": 12.310251,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well",
+      "name": "Pozzo Veneziano"
+    }
+  },
+  {
+    "osm_ref": "node/4526982921",
+    "nombre": "Vera da pozzo · San Marco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "San Marco",
+    "lat": 45.434981,
+    "lon": 12.340162,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4634502933",
+    "nombre": "Vera da pozzo · Campiello dei Calegheri",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello dei Calegheri",
+    "lat": 45.433273,
+    "lon": 12.332606,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/4838683036",
+    "nombre": "Vera da pozzo · Venezia-Murano-Burano",
+    "nombre_origen": "nominatim_sestiere",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": null,
+    "lat": 45.495902,
+    "lon": 12.417083,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/4838886577",
+    "nombre": "Vera da pozzo · Campiello Santa Marina",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Santa Marina",
+    "lat": 45.438714,
+    "lon": 12.339154,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/4848328498",
+    "nombre": "Vera da pozzo · Corte Spechiera",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Spechiera",
+    "lat": 45.438345,
+    "lon": 12.338491,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5366925034",
+    "nombre": "Vera da pozzo · Campo de le Becarie",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de le Becarie",
+    "lat": 45.43943,
+    "lon": 12.333548,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5368080706",
+    "nombre": "Vera da pozzo · Campo San Cassan",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Cassan",
+    "lat": 45.439542,
+    "lon": 12.331964,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5368105262",
+    "nombre": "Vera da pozzo · Campo Santa Margherita",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Margherita",
+    "lat": 45.434405,
+    "lon": 12.32377,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5368105263",
+    "nombre": "Vera da pozzo · Campo Santa Margherita",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Margherita",
+    "lat": 45.43473,
+    "lon": 12.323971,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5368105264",
+    "nombre": "Vera da pozzo · Calle Bernardo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Bernardo",
+    "lat": 45.433834,
+    "lon": 12.326205,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5379504744",
+    "nombre": "Vera da pozzo · Corte Sant'Andrea",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Sant'Andrea",
+    "lat": 45.435651,
+    "lon": 12.333149,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5390668266",
+    "nombre": "Vera da pozzo · Corte Lezze",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Lezze",
+    "lat": 45.434272,
+    "lon": 12.328594,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5395141719",
+    "nombre": "Vera da pozzo · Campiello San Rocco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello San Rocco",
+    "lat": 45.436397,
+    "lon": 12.325753,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5524974742",
+    "nombre": "Vera da pozzo · Campo de le Erbe",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de le Erbe",
+    "lat": 45.442197,
+    "lon": 12.335216,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "amenity": "drinking_water",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/5531572941",
+    "nombre": "Vera da pozzo · Corte Morosina",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Morosina",
+    "lat": 45.438633,
+    "lon": 12.337724,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5550675261",
+    "nombre": "Vera da pozzo · Corte Perini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Perini",
+    "lat": 45.437112,
+    "lon": 12.338949,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5558751886",
+    "nombre": "Vera da pozzo · Chiostro dei Tolentini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Chiostro dei Tolentini",
+    "lat": 45.437733,
+    "lon": 12.322562,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5558755560",
+    "nombre": "Vera da pozzo · Corte Canal",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Canal",
+    "lat": 45.439151,
+    "lon": 12.323766,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5564763687",
+    "nombre": "Vera da pozzo · Campo San Francesco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Francesco",
+    "lat": 45.438455,
+    "lon": 12.347872,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5564763688",
+    "nombre": "Vera da pozzo · Campo San Francesco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Francesco",
+    "lat": 45.438589,
+    "lon": 12.347575,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5574107771",
+    "nombre": "Vera da pozzo · Strada Nova",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Strada Nova",
+    "lat": 45.441579,
+    "lon": 12.333663,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5600498640",
+    "nombre": "Vera da pozzo · Calle Rimpeto la Sacrestia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Rimpeto la Sacrestia",
+    "lat": 45.435636,
+    "lon": 12.341342,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5602672724",
+    "nombre": "Vera da pozzo · Corte Querini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Querini",
+    "lat": 45.435125,
+    "lon": 12.344644,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5604962216",
+    "nombre": "Vera da pozzo · Calle Nuova",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Nuova",
+    "lat": 45.432521,
+    "lon": 12.353061,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5604962823",
+    "nombre": "Vera da pozzo · Campo de la Tana",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Tana",
+    "lat": 45.43332,
+    "lon": 12.3505,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5613503079",
+    "nombre": "Vera da pozzo · Corte Nova",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Nova",
+    "lat": 45.442506,
+    "lon": 12.337801,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5617916117",
+    "nombre": "Vera da pozzo · Corte del Calderer",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Calderer",
+    "lat": 45.438641,
+    "lon": 12.326509,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5617919023",
+    "nombre": "Vera da pozzo · San Polo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "San Polo",
+    "lat": 45.436652,
+    "lon": 12.327846,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5619375679",
+    "nombre": "Vera da pozzo · Campo Santa Maria Mater Domini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Maria Mater Domini",
+    "lat": 45.439691,
+    "lon": 12.330464,
+    "commons_file": "File:Campo Santa Maria Mater Domini vera da pozzo Venezia notte.jpg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Campo_Santa_Maria_Mater_Domini_vera_da_pozzo_Venezia_notte.jpg",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5619375683",
+    "nombre": "Vera da pozzo · Campo San Boldo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Boldo",
+    "lat": 45.439509,
+    "lon": 12.32853,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5621651919",
+    "nombre": "Vera da pozzo · Calle Tamossi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Tamossi",
+    "lat": 45.438243,
+    "lon": 12.331556,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5627052244",
+    "nombre": "Vera da pozzo · Corte Barzizza",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Barzizza",
+    "lat": 45.437064,
+    "lon": 12.332602,
+    "commons_file": "File:Severa.jpg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Severa.jpg",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5627052247",
+    "nombre": "Vera da pozzo · Campo de San Silvestro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de San Silvestro",
+    "lat": 45.437411,
+    "lon": 12.333073,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5627052252",
+    "nombre": "Vera da pozzo · Campo Rialto Novo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Rialto Novo",
+    "lat": 45.438378,
+    "lon": 12.334839,
+    "commons_file": "File:(Venice) - Corte Contarina - Vera da pozzo.jpg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:(Venice)_-_Corte_Contarina_-_Vera_da_pozzo.jpg",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5664289170",
+    "nombre": "Vera da pozzo · Campiello Zen",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Zen",
+    "lat": 45.441461,
+    "lon": 12.326279,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5666263926",
+    "nombre": "Vera da pozzo · Corte Barozzi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Barozzi",
+    "lat": 45.432414,
+    "lon": 12.335524,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5670125427",
+    "nombre": "Vera da pozzo · Corte del Remer",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Remer",
+    "lat": 45.436612,
+    "lon": 12.329764,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5670125433",
+    "nombre": "Vera da pozzo · Corte Petriana",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Petriana",
+    "lat": 45.436888,
+    "lon": 12.331133,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5674515573",
+    "nombre": "Vera da pozzo · Corte dei Preti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte dei Preti",
+    "lat": 45.438125,
+    "lon": 12.3322,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5674782803",
+    "nombre": "Vera da pozzo · Campiello de le Muneghe",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello de le Muneghe",
+    "lat": 45.439116,
+    "lon": 12.322936,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5674782806",
+    "nombre": "Vera da pozzo · Corte del Tagiapiera",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Tagiapiera",
+    "lat": 45.438538,
+    "lon": 12.321774,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5691518722",
+    "nombre": "Vera da pozzo · Corte de la Madonna",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte de la Madonna",
+    "lat": 45.433938,
+    "lon": 12.325063,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5700532438",
+    "nombre": "Vera da pozzo · Corte Canal",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Canal",
+    "lat": 45.439381,
+    "lon": 12.324151,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5719718225",
+    "nombre": "Vera da pozzo · Sotoportego Corte Contarini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Sotoportego Corte Contarini",
+    "lat": 45.435822,
+    "lon": 12.332743,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5720884983",
+    "nombre": "Vera da pozzo · Corte Barbarigo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Barbarigo",
+    "lat": 45.434968,
+    "lon": 12.332185,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5725220382",
+    "nombre": "Vera da pozzo · Corte del Forno Vecio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Forno Vecio",
+    "lat": 45.435401,
+    "lon": 12.335552,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5725220399",
+    "nombre": "Vera da pozzo · Corte Coppo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Coppo",
+    "lat": 45.434971,
+    "lon": 12.335039,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5739473230",
+    "nombre": "Vera da pozzo · Corte Seconda Barbo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Seconda Barbo",
+    "lat": 45.435743,
+    "lon": 12.323377,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5844256700",
+    "nombre": "Vera da pozzo · Campo San Barnaba",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Barnaba",
+    "lat": 45.433013,
+    "lon": 12.325041,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/5844256723",
+    "nombre": "Vera da pozzo · Corte Canal",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Canal",
+    "lat": 45.430949,
+    "lon": 12.322886,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/6305449609",
+    "nombre": "Vera da pozzo · Campo de l'Abazia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de l'Abazia",
+    "lat": 45.443756,
+    "lon": 12.335061,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/6308724332",
+    "nombre": "Vera da pozzo · Corte Trapolin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Trapolin",
+    "lat": 45.443081,
+    "lon": 12.33395,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/6594189196",
+    "nombre": "Vera da pozzo · Corte Formenti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Formenti",
+    "lat": 45.432312,
+    "lon": 12.35098,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "no",
+      "man_made": "water_well",
+      "pump": "manual"
+    }
+  },
+  {
+    "osm_ref": "node/8134060760",
+    "nombre": "Vera da pozzo · Calle dei Cerchieri",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle dei Cerchieri",
+    "lat": 45.432697,
+    "lon": 12.326222,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/8537004281",
+    "nombre": "Vera da pozzo · Campo San Trovaso",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Trovaso",
+    "lat": 45.430533,
+    "lon": 12.325665,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/8544796619",
+    "nombre": "Vera da pozzo · Calle Nuova",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Nuova",
+    "lat": 45.432798,
+    "lon": 12.352984,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/8565234580",
+    "nombre": "Vera da pozzo · Corte de la Polvere",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte de la Polvere",
+    "lat": 45.434351,
+    "lon": 12.336362,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/8575270388",
+    "nombre": "Vera da pozzo · Corte de le Colone",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte de le Colone",
+    "lat": 45.431321,
+    "lon": 12.353502,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/9045308955",
+    "nombre": "Vera da pozzo · Piazza Baldassare Galuppi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Piazza Baldassare Galuppi",
+    "lat": 45.484565,
+    "lon": 12.418929,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/9243954604",
+    "nombre": "Vera da pozzo · Via de le Motte",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Via de le Motte",
+    "lat": 45.47347,
+    "lon": 12.417188,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "private",
+      "drinking_water": "yes",
+      "man_made": "water_well",
+      "operator": "Convento di San Francesco",
+      "pump": "manual",
+      "start_date": "1230"
+    }
+  },
+  {
+    "osm_ref": "node/9243954605",
+    "nombre": "Vera da pozzo · Venezia-Murano-Burano",
+    "nombre_origen": "nominatim_sestiere",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": null,
+    "lat": 45.473326,
+    "lon": 12.417196,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "private",
+      "drinking_water": "yes",
+      "man_made": "water_well",
+      "operator": "Convento di San Francesco",
+      "pump": "manual",
+      "start_date": "1400"
+    }
+  },
+  {
+    "osm_ref": "node/9256305041",
+    "nombre": "Vera da pozzo · Fondamenta dei Mendicanti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta dei Mendicanti",
+    "lat": 45.440948,
+    "lon": 12.342556,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/9256453411",
+    "nombre": "Vera da pozzo · Fondamenta dei Mendicanti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta dei Mendicanti",
+    "lat": 45.441394,
+    "lon": 12.342861,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/9462462538",
+    "nombre": "Vera da pozzo · Calle dei Greci",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle dei Greci",
+    "lat": 45.435333,
+    "lon": 12.344669,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/9489318559",
+    "nombre": "Vera da pozzo · Corte del Bianco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Bianco",
+    "lat": 45.433062,
+    "lon": 12.357725,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/9589297206",
+    "nombre": "Vera da pozzo · Campo Santa Marina",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Marina",
+    "lat": 45.438462,
+    "lon": 12.339495,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "private",
+      "drinking_water": "unknown",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/9811154171",
+    "nombre": "Vera da pozzo · Via de le Motte",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Via de le Motte",
+    "lat": 45.457181,
+    "lon": 12.386507,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "no",
+      "man_made": "water_well",
+      "pump": "manual"
+    }
+  },
+  {
+    "osm_ref": "node/10312615609",
+    "nombre": "Vera da pozzo · Via Lorenzo Marcello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Lido-Pellestrina",
+    "ubicacion_cercana": "Via Lorenzo Marcello",
+    "lat": 45.412307,
+    "lon": 12.361273,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/10312654215",
+    "nombre": "Vera da pozzo · Via Lorenzo Marcello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Lido-Pellestrina",
+    "ubicacion_cercana": "Via Lorenzo Marcello",
+    "lat": 45.412259,
+    "lon": 12.360604,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/10570848718",
+    "nombre": "Vera da pozzo · Campiello del Tagliapietra",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Tagliapietra",
+    "lat": 45.435962,
+    "lon": 12.342835,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/10583774379",
+    "nombre": "Vera da pozzo · Corte del Tagiapiera",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Tagiapiera",
+    "lat": 45.433789,
+    "lon": 12.333185,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "no",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/10586935256",
+    "nombre": "Vera da pozzo · Campo Santi Filippo e Giacomo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santi Filippo e Giacomo",
+    "lat": 45.435096,
+    "lon": 12.341516,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "no",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/10871742365",
+    "nombre": "Vera da pozzo · Campiello Bruno Crovato",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Bruno Crovato",
+    "lat": 45.439936,
+    "lon": 12.338512,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "private",
+      "disused": "yes",
+      "drinking_water": "unknown",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/10875787193",
+    "nombre": "Vera da pozzo · Calle Brussa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Brussa",
+    "lat": 45.458343,
+    "lon": 12.353084,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "unknown",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/11093983607",
+    "nombre": "Vera da pozzo · Piscina Sant'Agnese",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Piscina Sant'Agnese",
+    "lat": 45.429727,
+    "lon": 12.328731,
+    "commons_file": "File:Drinking fountain and well in Piscina Venier, Venezia, Italia Jun 24, 2025 04-27-59 PM.jpeg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Drinking_fountain_and_well_in_Piscina_Venier,_Venezia,_Italia_Jun_24,_2025_04-27-59_PM.jpeg",
+    "commons_source": "osm_tag",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "water_well",
+      "locked": "yes",
+      "man_made": "water_well",
+      "wikimedia_commons": "File:Drinking fountain and well in Piscina Venier, Venezia, Italia Jun 24, 2025 04-27-59 PM.jpeg"
+    }
+  },
+  {
+    "osm_ref": "node/12253154397",
+    "nombre": "Vera da pozzo · Piraghetto",
+    "nombre_origen": "nominatim_sestiere",
+    "sestiere_isla": "Piraghetto",
+    "ubicacion_cercana": null,
+    "lat": 45.489875,
+    "lon": 12.225775,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/12278752361",
+    "nombre": "Vera da pozzo · Via Miranese",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Piraghetto",
+    "ubicacion_cercana": "Via Miranese",
+    "lat": 45.489676,
+    "lon": 12.225431,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/12673301895",
+    "nombre": "Vera da pozzo · Calle del Pestrin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle del Pestrin",
+    "lat": 45.440896,
+    "lon": 12.339855,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/13776112923",
+    "nombre": "Vera da pozzo · Calle dei Greci",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle dei Greci",
+    "lat": 45.435526,
+    "lon": 12.344701,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "node/14499656906",
+    "nombre": "Vera da pozzo · Calle Giovanni Legrenzi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Quattro Cantoni",
+    "ubicacion_cercana": "Calle Giovanni Legrenzi",
+    "lat": 45.492068,
+    "lon": 12.239972,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "no",
+      "drinking_water": "no",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "node/14508890779",
+    "nombre": "Vera da pozzo · Campo Guglielmo Marconi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Sottomarina",
+    "ubicacion_cercana": "Campo Guglielmo Marconi",
+    "lat": 45.214821,
+    "lon": 12.276654,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/470187006",
+    "nombre": "Pozzo Veneziano dei Bernardo",
+    "nombre_origen": "osm",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte dei Orbi",
+    "lat": 45.437485,
+    "lon": 12.341817,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "name": "Pozzo Veneziano dei Bernardo"
+    }
+  },
+  {
+    "osm_ref": "way/555625697",
+    "nombre": "Vera da pozzo · Piazzetta San Marco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Piazzetta San Marco",
+    "lat": 45.434094,
+    "lon": 12.340168,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555625698",
+    "nombre": "Vera da pozzo · Scala dei Giganti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Scala dei Giganti",
+    "lat": 45.433938,
+    "lon": 12.340229,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555645446",
+    "nombre": "Vera da pozzo · Campo Santi Giovanni e Paolo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santi Giovanni e Paolo",
+    "lat": 45.439092,
+    "lon": 12.341616,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/555732872",
+    "nombre": "Vera da pozzo · Campo San Maurizio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Maurizio",
+    "lat": 45.432828,
+    "lon": 12.331542,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555732874",
+    "nombre": "Vera da pozzo · Campo Santo Stefano",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santo Stefano",
+    "lat": 45.432998,
+    "lon": 12.330501,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555732876",
+    "nombre": "Vera da pozzo · Campo Santo Stefano",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santo Stefano",
+    "lat": 45.433467,
+    "lon": 12.330761,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555732879",
+    "nombre": "Vera da pozzo · Campo San Vidal",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Vidal",
+    "lat": 45.432115,
+    "lon": 12.329715,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555740325",
+    "nombre": "Vera da pozzo · Campo Santo Stefano",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santo Stefano",
+    "lat": 45.433885,
+    "lon": 12.331341,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555740326",
+    "nombre": "Vera da pozzo · Campo Sant'Anzolo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Sant'Anzolo",
+    "lat": 45.434326,
+    "lon": 12.332215,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555740327",
+    "nombre": "Vera da pozzo · Campo Sant'Anzolo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Sant'Anzolo",
+    "lat": 45.434458,
+    "lon": 12.332022,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555741169",
+    "nombre": "Vera da pozzo · Campo Santa Maria del Giglio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Maria del Giglio",
+    "lat": 45.432321,
+    "lon": 12.332912,
+    "commons_file": "File:Water well on Campo SM del Giglio, Venezia, Venezia, Italia Jun 24, 2025 05-15-21 PM.jpeg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Water_well_on_Campo_SM_del_Giglio,_Venezia,_Venezia,_Italia_Jun_24,_2025_05-15-21_PM.jpeg",
+    "commons_source": "osm_tag",
+    "imagen_osm": null,
+    "tags_osm": {
+      "drinking_water": "unknown",
+      "historic": "yes",
+      "locked": "yes",
+      "man_made": "water_well",
+      "note": "water is available at a secondary tube very low above the ground",
+      "wikimedia_commons": "File:Water well on Campo SM del Giglio, Venezia, Venezia, Italia Jun 24, 2025 05-15-21 PM.jpeg"
+    }
+  },
+  {
+    "osm_ref": "way/555972489",
+    "nombre": "Vera da pozzo · Campo San Giuseppe",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Giuseppe",
+    "lat": 45.430164,
+    "lon": 12.35689,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/555972490",
+    "nombre": "Vera da pozzo · Fondamenta Sant'Isepo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta Sant'Isepo",
+    "lat": 45.430298,
+    "lon": 12.357527,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/555972491",
+    "nombre": "Vera da pozzo · Rio Terrà Sant'Isepo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Rio Terrà Sant'Isepo",
+    "lat": 45.4304,
+    "lon": 12.357927,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556009325",
+    "nombre": "Vera da pozzo · Calle del Figareto",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle del Figareto",
+    "lat": 45.434688,
+    "lon": 12.356443,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556009326",
+    "nombre": "Vera da pozzo · Calle San Zuane in Riello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle San Zuane in Riello",
+    "lat": 45.435024,
+    "lon": 12.356136,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556030970",
+    "nombre": "Vera da pozzo · Campo Santa Giustina",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Giustina",
+    "lat": 45.437978,
+    "lon": 12.346248,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556031740",
+    "nombre": "Vera da pozzo · Campo de la Chiesa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Chiesa",
+    "lat": 45.437882,
+    "lon": 12.347519,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556031741",
+    "nombre": "Vera da pozzo · Sotoportego de la Borsa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Sotoportego de la Borsa",
+    "lat": 45.437781,
+    "lon": 12.347857,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556090419",
+    "nombre": "Vera da pozzo · Castello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Castello",
+    "lat": 45.437837,
+    "lon": 12.343829,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556094365",
+    "nombre": "Vera da pozzo · Castello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Castello",
+    "lat": 45.438774,
+    "lon": 12.342127,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556094366",
+    "nombre": "Vera da pozzo · Castello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Castello",
+    "lat": 45.438311,
+    "lon": 12.343472,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556108518",
+    "nombre": "Vera da pozzo · Campo San Marcuola",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Marcuola",
+    "lat": 45.442719,
+    "lon": 12.32866,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556131564",
+    "nombre": "Vera da pozzo · Campo San Salvador",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Salvador",
+    "lat": 45.436523,
+    "lon": 12.336166,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556131631",
+    "nombre": "Vera da pozzo · Marzaria del Capitello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Marzaria del Capitello",
+    "lat": 45.436303,
+    "lon": 12.336509,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556242929",
+    "nombre": "Vera da pozzo · Campo San Vidal",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Vidal",
+    "lat": 45.432257,
+    "lon": 12.329348,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556243375",
+    "nombre": "Vera da pozzo · Campo San Gregorio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Gregorio",
+    "lat": 45.430662,
+    "lon": 12.33353,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556243907",
+    "nombre": "Vera da pozzo · Sotoportego dell'Abbazia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Sotoportego dell'Abbazia",
+    "lat": 45.430884,
+    "lon": 12.333965,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556243908",
+    "nombre": "Vera da pozzo · Campo de la Salute",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Salute",
+    "lat": 45.430962,
+    "lon": 12.335323,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556243909",
+    "nombre": "Vera da pozzo · Campo de la Salute",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Salute",
+    "lat": 45.430576,
+    "lon": 12.335483,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556243910",
+    "nombre": "Vera da pozzo · Campo de la Salute",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Salute",
+    "lat": 45.430724,
+    "lon": 12.33592,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556273169",
+    "nombre": "Vera da pozzo · Corte del Sabion",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Sabion",
+    "lat": 45.429985,
+    "lon": 12.331169,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "access": "no",
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/556285191",
+    "nombre": "Vera da pozzo · Campo Sant'Agnese",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Sant'Agnese",
+    "lat": 45.429609,
+    "lon": 12.328004,
+    "commons_file": "File:Water well in Campo Sant’Agnese, Venezia, Venezia, Italia Jun 24, 2025 04-26-14 PM.jpeg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Water_well_in_Campo_Sant%E2%80%99Agnese,_Venezia,_Venezia,_Italia_Jun_24,_2025_04-26-14_PM.jpeg",
+    "commons_source": "osm_tag",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "water_well",
+      "locked": "yes",
+      "man_made": "water_well",
+      "wikimedia_commons": "File:Water well in Campo Sant’Agnese, Venezia, Venezia, Italia Jun 24, 2025 04-26-14 PM.jpeg"
+    }
+  },
+  {
+    "osm_ref": "way/556288303",
+    "nombre": "Vera da pozzo · Fondamenta Zattere ai Gesuati",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta Zattere ai Gesuati",
+    "lat": 45.429866,
+    "lon": 12.327528,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556296859",
+    "nombre": "Vera da pozzo · Fondamenta Contarini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta Contarini",
+    "lat": 45.437519,
+    "lon": 12.325704,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556324035",
+    "nombre": "Vera da pozzo · Campo de la Maddalena",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Maddalena",
+    "lat": 45.443174,
+    "lon": 12.33106,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556355799",
+    "nombre": "Vera da pozzo · Campo Santa Maria Formosa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Maria Formosa",
+    "lat": 45.437421,
+    "lon": 12.3409,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556439307",
+    "nombre": "Vera da pozzo · Campo Santa Maria Formosa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Maria Formosa",
+    "lat": 45.437085,
+    "lon": 12.341327,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556458067",
+    "nombre": "Vera da pozzo · Campo San Gregorio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Gregorio",
+    "lat": 45.430851,
+    "lon": 12.333612,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556458069",
+    "nombre": "Vera da pozzo · Fondamenta Zattere ai Saloni",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta Zattere ai Saloni",
+    "lat": 45.430303,
+    "lon": 12.335458,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556458070",
+    "nombre": "Vera da pozzo · Rio Terà dei Catecumeni",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Rio Terà dei Catecumeni",
+    "lat": 45.429984,
+    "lon": 12.334148,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556465324",
+    "nombre": "Vera da pozzo · Campo San Vio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Vio",
+    "lat": 45.430693,
+    "lon": 12.330152,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479149",
+    "nombre": "Vera da pozzo · Rio Terà Antonio Foscarini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Rio Terà Antonio Foscarini",
+    "lat": 45.430981,
+    "lon": 12.328274,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479152",
+    "nombre": "Vera da pozzo · Campo de la Carità",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Carità",
+    "lat": 45.431213,
+    "lon": 12.328104,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479154",
+    "nombre": "Vera da pozzo · Campo de la Carità",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de la Carità",
+    "lat": 45.431677,
+    "lon": 12.327969,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479155",
+    "nombre": "Vera da pozzo · Calle del Teatro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle del Teatro",
+    "lat": 45.43304,
+    "lon": 12.328105,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479158",
+    "nombre": "Vera da pozzo · Campo San Samuele",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Samuele",
+    "lat": 45.433612,
+    "lon": 12.328002,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479161",
+    "nombre": "Vera da pozzo · Calle Malipiero",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Malipiero",
+    "lat": 45.433536,
+    "lon": 12.32842,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556479640",
+    "nombre": "Vera da pozzo · San Marco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "San Marco",
+    "lat": 45.437036,
+    "lon": 12.335649,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556481320",
+    "nombre": "Vera da pozzo · Sotoportego del Tintor",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Sotoportego del Tintor",
+    "lat": 45.438165,
+    "lon": 12.337317,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556481321",
+    "nombre": "Vera da pozzo · Campo San Giovanni Grisostomo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Giovanni Grisostomo",
+    "lat": 45.439284,
+    "lon": 12.33721,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556481737",
+    "nombre": "Vera da pozzo · Campo Santi Apostoli",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santi Apostoli",
+    "lat": 45.440289,
+    "lon": 12.33667,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556482527",
+    "nombre": "Vera da pozzo · Campo Santa Sofia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Sofia",
+    "lat": 45.440652,
+    "lon": 12.334747,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556482673",
+    "nombre": "Vera da pozzo · Calle Ca' D'Oro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Ca' D'Oro",
+    "lat": 45.440902,
+    "lon": 12.334026,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556483039",
+    "nombre": "Vera da pozzo · Corte dei Pali",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte dei Pali",
+    "lat": 45.441394,
+    "lon": 12.333926,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556483528",
+    "nombre": "Vera da pozzo · Calle Ca' D'Oro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Ca' D'Oro",
+    "lat": 45.441072,
+    "lon": 12.334038,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556490764",
+    "nombre": "Vera da pozzo · Campiello de la Chiesa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello de la Chiesa",
+    "lat": 45.442766,
+    "lon": 12.332331,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556499931",
+    "nombre": "Vera da pozzo · Campo San Marziale",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Marziale",
+    "lat": 45.443734,
+    "lon": 12.332759,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556499932",
+    "nombre": "Vera da pozzo · Fondamenta de la Misericordia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta de la Misericordia",
+    "lat": 45.444404,
+    "lon": 12.331037,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556505480",
+    "nombre": "Vera da pozzo · Corte Erizzo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Erizzo",
+    "lat": 45.442531,
+    "lon": 12.330073,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556506549",
+    "nombre": "Vera da pozzo · Campiello Drio Cà Memo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Drio Cà Memo",
+    "lat": 45.44302,
+    "lon": 12.328408,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556506800",
+    "nombre": "Vera da pozzo · Campiello Vendramin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Vendramin",
+    "lat": 45.442804,
+    "lon": 12.329876,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556516081",
+    "nombre": "Vera da pozzo · Campiello de la Scuola",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello de la Scuola",
+    "lat": 45.444708,
+    "lon": 12.32571,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556522450",
+    "nombre": "Vera da pozzo · Fondamenta del Megio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta del Megio",
+    "lat": 45.441777,
+    "lon": 12.328599,
+    "commons_file": "File:Venezia - Museo di storia naturale - courtyard well.JPG",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Venezia_-_Museo_di_storia_naturale_-_courtyard_well.JPG",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556522451",
+    "nombre": "Vera da pozzo · Fondamenta del Megio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta del Megio",
+    "lat": 45.441552,
+    "lon": 12.328464,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556522775",
+    "nombre": "Vera da pozzo · Campo San Zan Degolà",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Zan Degolà",
+    "lat": 45.441459,
+    "lon": 12.327735,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556530536",
+    "nombre": "Vera da pozzo · Campo dei Mori",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo dei Mori",
+    "lat": 45.445515,
+    "lon": 12.332106,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556530537",
+    "nombre": "Vera da pozzo · Campo Madonna dell'Orto",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Madonna dell'Orto",
+    "lat": 45.446353,
+    "lon": 12.332871,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556531103",
+    "nombre": "Vera da pozzo · Fondamenta dei Riformati",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta dei Riformati",
+    "lat": 45.448066,
+    "lon": 12.32676,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556533799",
+    "nombre": "Vera da pozzo · Calle del Capitelo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle del Capitelo",
+    "lat": 45.448236,
+    "lon": 12.32774,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556545795",
+    "nombre": "Vera da pozzo · Campo San Leonardo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Leonardo",
+    "lat": 45.443569,
+    "lon": 12.326818,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556548012",
+    "nombre": "Vera da pozzo · Campiello Volto Santo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Volto Santo",
+    "lat": 45.443873,
+    "lon": 12.330147,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556549661",
+    "nombre": "Vera da pozzo · Fondamenta De Cannaregio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta De Cannaregio",
+    "lat": 45.446877,
+    "lon": 12.319393,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556549662",
+    "nombre": "Vera da pozzo · Calle Longa de le Penitenti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Longa de le Penitenti",
+    "lat": 45.447189,
+    "lon": 12.319709,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556566831",
+    "nombre": "Vera da pozzo · Campo San Simon Grando",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Simon Grando",
+    "lat": 45.441003,
+    "lon": 12.324206,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556808673",
+    "nombre": "Vera da pozzo · Castello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Castello",
+    "lat": 45.433945,
+    "lon": 12.341215,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556838097",
+    "nombre": "Vera da pozzo · Castello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Castello",
+    "lat": 45.435886,
+    "lon": 12.347016,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556842791",
+    "nombre": "Vera da pozzo · Corte Soranzo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Soranzo",
+    "lat": 45.435585,
+    "lon": 12.348137,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556843362",
+    "nombre": "Vera da pozzo · Campo Do Pozzi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Do Pozzi",
+    "lat": 45.436132,
+    "lon": 12.348575,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556844115",
+    "nombre": "Vera da pozzo · Corte Pescheria",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Pescheria",
+    "lat": 45.435899,
+    "lon": 12.348933,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556844720",
+    "nombre": "Vera da pozzo · Campo de le Gorne",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de le Gorne",
+    "lat": 45.43555,
+    "lon": 12.349146,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556846836",
+    "nombre": "Vera da pozzo · Campo Santa Ternita",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santa Ternita",
+    "lat": 45.43728,
+    "lon": 12.348728,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556849861",
+    "nombre": "Vera da pozzo · Campo de Santa Giustina detto de Barbaria",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de Santa Giustina detto de Barbaria",
+    "lat": 45.438373,
+    "lon": 12.345267,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/556850156",
+    "nombre": "Vera da pozzo · Fondamenta di Santa Giustina",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta di Santa Giustina",
+    "lat": 45.438393,
+    "lon": 12.346135,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556851067",
+    "nombre": "Vera da pozzo · Castello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Castello",
+    "lat": 45.437596,
+    "lon": 12.345441,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556853646",
+    "nombre": "Vera da pozzo · Campo Santi Giovanni e Paolo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santi Giovanni e Paolo",
+    "lat": 45.439648,
+    "lon": 12.342023,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556867521",
+    "nombre": "Vera da pozzo · Campiello Santa Maria Nova",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Santa Maria Nova",
+    "lat": 45.439661,
+    "lon": 12.33861,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556867522",
+    "nombre": "Vera da pozzo · Campiello Bruno Crovato",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Bruno Crovato",
+    "lat": 45.439915,
+    "lon": 12.338605,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556867523",
+    "nombre": "Vera da pozzo · Campo San Canzian",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Canzian",
+    "lat": 45.440229,
+    "lon": 12.338352,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556867822",
+    "nombre": "Vera da pozzo · Campo drio la Chiesa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo drio la Chiesa",
+    "lat": 45.440513,
+    "lon": 12.337101,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556867823",
+    "nombre": "Vera da pozzo · Ruga Do Pozzi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ruga Do Pozzi",
+    "lat": 45.441774,
+    "lon": 12.336172,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556867824",
+    "nombre": "Vera da pozzo · Ruga Do Pozzi",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ruga Do Pozzi",
+    "lat": 45.441906,
+    "lon": 12.336267,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556868247",
+    "nombre": "Vera da pozzo · Campo de le Erbe",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de le Erbe",
+    "lat": 45.442236,
+    "lon": 12.335243,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556869239",
+    "nombre": "Vera da pozzo · Cannaregio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Cannaregio",
+    "lat": 45.443594,
+    "lon": 12.336547,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556869243",
+    "nombre": "Vera da pozzo · Corte de le Candele",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte de le Candele",
+    "lat": 45.44317,
+    "lon": 12.337903,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556869246",
+    "nombre": "Vera da pozzo · Campo dei Gesuiti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo dei Gesuiti",
+    "lat": 45.443103,
+    "lon": 12.33905,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556869248",
+    "nombre": "Vera da pozzo · Campo dei Gesuiti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo dei Gesuiti",
+    "lat": 45.442864,
+    "lon": 12.338944,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556871432",
+    "nombre": "Vera da pozzo · Campo dei Gesuiti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo dei Gesuiti",
+    "lat": 45.442838,
+    "lon": 12.338444,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/556872047",
+    "nombre": "Vera da pozzo · Campo de Gheto Novo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de Gheto Novo",
+    "lat": 45.445423,
+    "lon": 12.326823,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556872048",
+    "nombre": "Vera da pozzo · Campo de Gheto Novo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de Gheto Novo",
+    "lat": 45.445304,
+    "lon": 12.327039,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556872049",
+    "nombre": "Vera da pozzo · Campo de Gheto Novo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de Gheto Novo",
+    "lat": 45.445213,
+    "lon": 12.326823,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556872703",
+    "nombre": "Vera da pozzo · Campo San Geremia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Geremia",
+    "lat": 45.443059,
+    "lon": 12.325034,
+    "commons_file": "File:Cpo san geremia pozzo 2.jpg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Cpo_san_geremia_pozzo_2.jpg",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556872704",
+    "nombre": "Vera da pozzo · Campo San Geremia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Geremia",
+    "lat": 45.44315,
+    "lon": 12.324806,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556872705",
+    "nombre": "Vera da pozzo · Campo San Geremia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Geremia",
+    "lat": 45.442919,
+    "lon": 12.324832,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556872706",
+    "nombre": "Vera da pozzo · Campo San Geremia",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Geremia",
+    "lat": 45.442846,
+    "lon": 12.325068,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556874124",
+    "nombre": "Vera da pozzo · Calle Rielo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Rielo",
+    "lat": 45.44394,
+    "lon": 12.323464,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556874125",
+    "nombre": "Vera da pozzo · Calle Bosello",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Bosello",
+    "lat": 45.444677,
+    "lon": 12.321843,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556874126",
+    "nombre": "Vera da pozzo · Fondamenta San Giobbe",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta San Giobbe",
+    "lat": 45.444948,
+    "lon": 12.32101,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556874509",
+    "nombre": "Vera da pozzo · Campo San Giobbe",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Giobbe",
+    "lat": 45.444915,
+    "lon": 12.320122,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/556874828",
+    "nombre": "Vera da pozzo · Campiello Cà Pesaro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello Cà Pesaro",
+    "lat": 45.445476,
+    "lon": 12.319691,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557079417",
+    "nombre": "Vera da pozzo · Campo San Giacomo dall'Orio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Giacomo dall'Orio",
+    "lat": 45.440024,
+    "lon": 12.327732,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557080996",
+    "nombre": "Vera da pozzo · Campiello del Piovan",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Piovan",
+    "lat": 45.440309,
+    "lon": 12.327578,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557081441",
+    "nombre": "Vera da pozzo · Campo de le Strope",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo de le Strope",
+    "lat": 45.439439,
+    "lon": 12.326201,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557081874",
+    "nombre": "Vera da pozzo · Campo San Giacomo dall'Orio",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Giacomo dall'Orio",
+    "lat": 45.439856,
+    "lon": 12.327368,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557088654",
+    "nombre": "Vera da pozzo · Campo Sant'Agostin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Sant'Agostin",
+    "lat": 45.438792,
+    "lon": 12.328399,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557089298",
+    "nombre": "Vera da pozzo · Campo San Stin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Stin",
+    "lat": 45.437974,
+    "lon": 12.326911,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557090189",
+    "nombre": "Vera da pozzo · Rio Terà San Tomà",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Rio Terà San Tomà",
+    "lat": 45.437168,
+    "lon": 12.326176,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557090190",
+    "nombre": "Vera da pozzo · Campo dei Frari",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo dei Frari",
+    "lat": 45.43689,
+    "lon": 12.327019,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557098971",
+    "nombre": "Vera da pozzo · Campo San Tomà",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Tomà",
+    "lat": 45.436039,
+    "lon": 12.327391,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557156158",
+    "nombre": "Vera da pozzo · Campo Ruga",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Ruga",
+    "lat": 45.433762,
+    "lon": 12.3572,
+    "commons_file": "File:Water well on the Campo Ruga, Venezia, Venezia, Italia Jun 26, 2025 05-09-30 PM.jpeg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Water_well_on_the_Campo_Ruga,_Venezia,_Venezia,_Italia_Jun_26,_2025_05-09-30_PM.jpeg",
+    "commons_source": "osm_tag",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "unknown",
+      "historic": "yes",
+      "locked": "yes",
+      "man_made": "water_well",
+      "wikimedia_commons": "File:Water well on the Campo Ruga, Venezia, Venezia, Italia Jun 26, 2025 05-09-30 PM.jpeg"
+    }
+  },
+  {
+    "osm_ref": "way/557156160",
+    "nombre": "Vera da pozzo · Corte del Bianco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Bianco",
+    "lat": 45.43307,
+    "lon": 12.357896,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557158385",
+    "nombre": "Vera da pozzo · Campo Sant'Anna",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Sant'Anna",
+    "lat": 45.432299,
+    "lon": 12.358219,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557814413",
+    "nombre": "Vera da pozzo · Corte dell'Albero",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte dell'Albero",
+    "lat": 45.435043,
+    "lon": 12.330642,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557815723",
+    "nombre": "Vera da pozzo · San Marco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "San Marco",
+    "lat": 45.435387,
+    "lon": 12.331732,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557816410",
+    "nombre": "Vera da pozzo · Campo San Beneto",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Beneto",
+    "lat": 45.435466,
+    "lon": 12.332372,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557816565",
+    "nombre": "Vera da pozzo · San Marco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "San Marco",
+    "lat": 45.435536,
+    "lon": 12.333989,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557817796",
+    "nombre": "Vera da pozzo · Campo San Beneto",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Beneto",
+    "lat": 45.435752,
+    "lon": 12.332261,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557818192",
+    "nombre": "Vera da pozzo · Calle del Volto",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle del Volto",
+    "lat": 45.436045,
+    "lon": 12.33355,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557818193",
+    "nombre": "Vera da pozzo · Corte del Teatro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Teatro",
+    "lat": 45.436428,
+    "lon": 12.334866,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557828281",
+    "nombre": "Vera da pozzo · Campiello del Remer",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Remer",
+    "lat": 45.43941,
+    "lon": 12.336363,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557828636",
+    "nombre": "Vera da pozzo · Ponte Pasqualigo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ponte Pasqualigo",
+    "lat": 45.440586,
+    "lon": 12.339508,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557829010",
+    "nombre": "Vera da pozzo · Rio Terà Barba Frutariol",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Rio Terà Barba Frutariol",
+    "lat": 45.441455,
+    "lon": 12.338531,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/557830837",
+    "nombre": "Vera da pozzo · Ramo Secondo Minotto",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ramo Secondo Minotto",
+    "lat": 45.432032,
+    "lon": 12.334046,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/559343391",
+    "nombre": "Vera da pozzo · Corte Loredan",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Loredan",
+    "lat": 45.445015,
+    "lon": 12.329181,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/559359105",
+    "nombre": "Vera da pozzo · Sotoportego dei Preti",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Sotoportego dei Preti",
+    "lat": 45.436231,
+    "lon": 12.324874,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/560273616",
+    "nombre": "Vera da pozzo · Calle Giustinian",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle Giustinian",
+    "lat": 45.432404,
+    "lon": 12.328715,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/560285529",
+    "nombre": "Vera da pozzo · Calle de la Vida o de le Locande",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Calle de la Vida o de le Locande",
+    "lat": 45.434844,
+    "lon": 12.334367,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748447",
+    "nombre": "Vera da pozzo · Corte San Giovanni di Malta",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte San Giovanni di Malta",
+    "lat": 45.436643,
+    "lon": 12.346273,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748448",
+    "nombre": "Vera da pozzo · Ramo al Ponte San Francesco",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ramo al Ponte San Francesco",
+    "lat": 45.437528,
+    "lon": 12.347117,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748449",
+    "nombre": "Vera da pozzo · Salizada Santa Giustina",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Salizada Santa Giustina",
+    "lat": 45.437539,
+    "lon": 12.346987,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748661",
+    "nombre": "Vera da pozzo · Campiello del Piovan",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Piovan",
+    "lat": 45.434203,
+    "lon": 12.346888,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748663",
+    "nombre": "Vera da pozzo · Campiello del Piovan",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Piovan",
+    "lat": 45.434079,
+    "lon": 12.346803,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748664",
+    "nombre": "Vera da pozzo · Campiello del Piovan",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Piovan",
+    "lat": 45.43401,
+    "lon": 12.347069,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748745",
+    "nombre": "Vera da pozzo · Campo Bandiera e Moro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Bandiera e Moro",
+    "lat": 45.434712,
+    "lon": 12.346727,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748746",
+    "nombre": "Vera da pozzo · Campo Bandiera e Moro",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Bandiera e Moro",
+    "lat": 45.434516,
+    "lon": 12.346697,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748952",
+    "nombre": "Vera da pozzo · Ramo Fontana",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Ramo Fontana",
+    "lat": 45.435717,
+    "lon": 12.347201,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748953",
+    "nombre": "Vera da pozzo · Corte del Papa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte del Papa",
+    "lat": 45.434366,
+    "lon": 12.34588,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584748954",
+    "nombre": "Vera da pozzo · Riva degli Schiavoni",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Riva degli Schiavoni",
+    "lat": 45.434107,
+    "lon": 12.346067,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584775735",
+    "nombre": "Vera da pozzo · Corte Bollani",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte Bollani",
+    "lat": 45.434921,
+    "lon": 12.345394,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584775825",
+    "nombre": "Vera da pozzo · Campo San Lorenzo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Lorenzo",
+    "lat": 45.437165,
+    "lon": 12.345027,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584776559",
+    "nombre": "Vera da pozzo · Campo San Zaccaria",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Zaccaria",
+    "lat": 45.434689,
+    "lon": 12.343105,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/584776560",
+    "nombre": "Vera da pozzo · Campiello del Vin",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campiello del Vin",
+    "lat": 45.434396,
+    "lon": 12.3425,
+    "commons_file": "File:Hotel & Pozzo Campiello - panoramio.jpg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Hotel_%26_Pozzo_Campiello_-_panoramio.jpg",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584939670",
+    "nombre": "Vera da pozzo · Piazzale Alla Colonna",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Piazzale Alla Colonna",
+    "lat": 45.448841,
+    "lon": 12.346954,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584982412",
+    "nombre": "Vera da pozzo · Campo Santo Stefano",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo Santo Stefano",
+    "lat": 45.455204,
+    "lon": 12.353159,
+    "commons_file": "File:Campo Santo Stefano pozzo.jpg",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Campo_Santo_Stefano_pozzo.jpg",
+    "commons_source": "commons_geosearch",
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/584982413",
+    "nombre": "Vera da pozzo · Corte de la Chiesa",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Corte de la Chiesa",
+    "lat": 45.454902,
+    "lon": 12.352334,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/1041616460",
+    "nombre": "Vera da pozzo · Piazzetta dei Leoncini",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Piazzetta dei Leoncini",
+    "lat": 45.434802,
+    "lon": 12.339378,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "disused": "yes",
+      "drinking_water": "no",
+      "historic": "yes",
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/1052516916",
+    "nombre": "Vera da pozzo · Campo di Sant'Alvise",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo di Sant'Alvise",
+    "lat": 45.447133,
+    "lon": 12.32972,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well",
+      "pump": "no"
+    }
+  },
+  {
+    "osm_ref": "way/1230665052",
+    "nombre": "Vera da pozzo · Fondamenta Zattere ai Saloni",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Fondamenta Zattere ai Saloni",
+    "lat": 45.430237,
+    "lon": 12.335607,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "man_made": "water_well"
+    }
+  },
+  {
+    "osm_ref": "way/1434689573",
+    "nombre": "Vera da pozzo · Campo San Polo",
+    "nombre_origen": "nominatim_cercania",
+    "sestiere_isla": "Venezia-Murano-Burano",
+    "ubicacion_cercana": "Campo San Polo",
+    "lat": 45.437563,
+    "lon": 12.329841,
+    "commons_file": null,
+    "commons_url": null,
+    "commons_source": null,
+    "imagen_osm": null,
+    "tags_osm": {
+      "building": "water_well",
+      "building:levels": "0",
+      "drinking_water:signed": "no",
+      "height": "1",
+      "man_made": "water_well"
+    }
+  }
+]

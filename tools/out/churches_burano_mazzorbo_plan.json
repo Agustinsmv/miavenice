@@ -1,0 +1,21 @@
+[
+  {
+    "nombre": "Chiesa di Sant'Angelo (Campanile di Sant'Angelo, Mazzorbo)",
+    "subtipo": "Campanario / Iglesia histórica",
+    "island": "Mazzorbo",
+    "lat": 45.488515,
+    "lng": 12.410955,
+    "verificado_en_osm": true,
+    "notas_historicas": "Antigua iglesia parroquial de San Michele Arcangelo (conocida como Sant'Anzolo) fundada en la isla de Mazzorbo en el siglo XI (1069) y demolida en el siglo XIX tras las supresiones napoleónicas. Hoy se conserva en pie su campanario del siglo XIV junto a los viñedos de Venissa."
+  },
+  {
+    "nombre": "Oratorio di S. Barnaba di Burano",
+    "subtipo": "Oratorio",
+    "island": "Burano",
+    "lat": null,
+    "lng": null,
+    "verificado_en_osm": false,
+    "notas_historicas": null,
+    "observacion": "No se localiza un Oratorio di San Barnaba en Burano en OSM/Nominatim (San Barnaba está en Dorsoduro; en Burano existe el Oratorio di Santa Barbara junto a San Martino en Piazza Galuppi). Se omite el INSERT hasta confirmar ubicación."
+  }
+]

@@ -1,0 +1,406 @@
+/* Hoja de estilos móvil para MiaVenice PWA (viewport <= 768px) */
+
+@media (max-width: 768px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: #F5F0E6;
+  }
+
+  body[data-page="servicios"] {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: 100dvh;
+    overflow-y: hidden;
+    overflow-x: clip;
+  }
+
+  /* Cabecera compacta con safe-area para standalone en Android */
+  .site-header {
+    height: auto;
+    min-height: 0;
+    padding-top: env(safe-area-inset-top);
+    background-color: #8B1E24;
+    overflow: visible;
+  }
+
+  .header-inner {
+    height: auto;
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.55rem 0.75rem 0.65rem;
+    gap: 0.45rem;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  .brand {
+    gap: 0.5rem;
+    min-width: 0;
+    flex: 0 0 auto;
+    padding-top: 2px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+  }
+
+  .brand-title {
+    font-size: 1rem;
+    line-height: 1.1;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  /* Base compartida para todos los carriles horizontales en móvil */
+  .header-actions,
+  #layer-filter.layer-filter,
+  #servicios-cat-filter.layer-filter,
+  #servicios-zona-filter.profile-filter,
+  .servicios-controls-row,
+  #guias-lang-filter.layer-filter,
+  .layer-filter,
+  .profile-filter {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 0.45rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x;
+    scrollbar-width: none;
+    white-space: nowrap;
+    padding: 2px 1.75rem 4px 0;
+    scroll-padding-right: 1.75rem;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 16px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 16px), transparent 100%);
+  }
+
+  .header-actions::-webkit-scrollbar,
+  #layer-filter.layer-filter::-webkit-scrollbar,
+  #servicios-cat-filter.layer-filter::-webkit-scrollbar,
+  #servicios-zona-filter.profile-filter::-webkit-scrollbar,
+  .servicios-controls-row::-webkit-scrollbar,
+  #guias-lang-filter.layer-filter::-webkit-scrollbar,
+  .layer-filter::-webkit-scrollbar,
+  .profile-filter::-webkit-scrollbar {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 0.4rem;
+    padding-right: 1.5rem;
+    scroll-padding-right: 1.5rem;
+  }
+
+  /* En la fila de controles mantenemos visibilidad total sin degradado sobre checkbox/botones */
+  .servicios-controls-row {
+    -webkit-mask-image: none;
+    mask-image: none;
+    padding-right: 1.5rem;
+    scroll-padding-right: 1.5rem;
+  }
+
+  .header-link,
+  .lang-btn,
+  .lang-switcher,
+  .servicios-controls-row > *,
+  #servicios-place-btn,
+  #servicios-radius-btn,
+  #servicios-gps-btn,
+  #servicios-fullmap-btn,
+  #servicios-clear-btn,
+  .servicios-verified-label,
+  .servicios-action-btn,
+  .servicios-clear-btn,
+  .profile-chip,
+  .layer-chip {
+    flex: 0 0 auto;
+    flex-shrink: 0;
+    white-space: nowrap;
+    touch-action: pan-x;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .header-link,
+  .lang-btn {
+    min-height: 36px;
+  }
+
+  .servicios-controls-row > *,
+  #servicios-place-btn,
+  #servicios-radius-btn,
+  #servicios-gps-btn,
+  #servicios-fullmap-btn,
+  #servicios-clear-btn,
+  .servicios-verified-label,
+  .servicios-action-btn,
+  .servicios-clear-btn,
+  .profile-chip,
+  .layer-chip {
+    min-height: 40px;
+  }
+
+  #guias-lang-filter .layer-chip.is-active {
+    opacity: 1;
+    font-weight: 700;
+  }
+
+  /* Contenedores padres sin overflow: hidden para no cancelar pan-x */
+  .sidebar,
+  .results-section,
+  .profile-bar,
+  .servicios-page,
+  .servicios-toolbar,
+  .guias-toolbar {
+    min-width: 0;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  /* Contenedor principal de servicios.html */
+  .servicios-page {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: auto;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .servicios-toolbar {
+    padding: 0.5rem 0.75rem;
+    gap: 0.45rem;
+  }
+
+  .servicios-toolbar-top {
+    gap: 0.5rem;
+  }
+
+  .servicios-title {
+    font-size: 0.98rem;
+  }
+
+  /* Compactar barra de guias.html para mostrar fichas antes */
+  .guias-toolbar {
+    padding: 0.6rem 0.75rem;
+    gap: 0.45rem;
+  }
+
+  .guias-header-row {
+    gap: 0.5rem;
+  }
+
+  .guias-title {
+    font-size: 1rem;
+  }
+
+  /* Área de mapa flexible */
+  .servicios-map-wrap {
+    flex: 1 1 auto;
+    min-height: 260px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #servicios-map {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+  }
+
+  /* Barra de resumen de ruta */
+  .servicios-route-bar {
+    top: 0.5rem;
+    width: calc(100% - 1rem);
+    max-width: calc(100vw - 1rem);
+    padding: 0.45rem 0.65rem;
+    gap: 0.5rem;
+  }
+
+  #servicios-clear-route-btn {
+    min-height: 44px;
+    padding: 0.4rem 0.75rem;
+    touch-action: manipulation;
+  }
+
+  /* Popups de Leaflet y botones táctiles >= 44px */
+  .leaflet-popup-content-wrapper {
+    max-width: calc(100vw - 2rem);
+  }
+
+  .leaflet-popup-content {
+    margin: 10px 12px;
+    max-width: min(84vw, 300px);
+  }
+
+  .srv-popup {
+    min-width: 0;
+    width: 100%;
+    max-width: min(82vw, 290px);
+  }
+
+  .srv-popup-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.35rem;
+  }
+
+  .srv-popup-btn {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.45rem 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.76rem;
+    touch-action: manipulation;
+  }
+
+  /* Marcador granate de posición siempre visible */
+  .mv-user-pin {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Ajustes complementarios para index.html en móvil */
+  .app-layout {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .mobile-view-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+    padding: 0.5rem 0.75rem;
+    background: #FAF7F0;
+    border-bottom: 1px solid rgba(139, 30, 36, 0.14);
+    order: 0;
+  }
+
+  .mobile-tab-btn {
+    min-height: 44px;
+    border: 1px solid rgba(139, 30, 36, 0.25);
+    border-radius: 999px;
+    background: #FFFFFF;
+    color: #1F2421;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  .mobile-tab-btn.is-active {
+    background: #8B1E24;
+    border-color: #8B1E24;
+    color: #FAF7F0;
+  }
+
+  .mobile-tab-count {
+    font-size: 0.82rem;
+    opacity: 0.9;
+  }
+
+  .sidebar {
+    padding: 0.75rem;
+    order: 2;
+  }
+
+  .map-container {
+    order: 1;
+  }
+
+  .app-layout.mobile-view-map .sidebar,
+  .app-layout.mobile-view-map .results-section {
+    display: contents;
+  }
+
+  .app-layout.mobile-view-map #layer-filter {
+    order: 1;
+    padding: 0.5rem 1.5rem 0.5rem 0.75rem;
+    background: #FAF7F0;
+    border-bottom: 1px solid rgba(139, 30, 36, 0.12);
+  }
+
+  .app-layout.mobile-view-map .map-container {
+    order: 2;
+    position: relative;
+    z-index: 20;
+  }
+
+  .maplibregl-popup {
+    z-index: 40;
+    max-width: min(88vw, 320px) !important;
+  }
+
+  .maplibregl-popup-content {
+    max-height: 44dvh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+  }
+
+  .maplibregl-popup-close-button {
+    z-index: 45;
+  }
+
+  .app-layout.mobile-view-map .status-bar,
+  .app-layout.mobile-view-map .radar-controls,
+  .app-layout.mobile-view-map .profile-bar {
+    order: 3;
+    margin-inline: 0.75rem;
+  }
+
+  .app-layout.mobile-view-map .status-bar {
+    margin-top: 0.75rem;
+  }
+
+  .app-layout.mobile-view-map .results-header,
+  .app-layout.mobile-view-map #radar-results {
+    display: none;
+  }
+
+  .app-layout.mobile-view-map .map-container,
+  .app-layout.mobile-view-map #map {
+    height: 62dvh;
+    min-height: 360px;
+  }
+
+  .app-layout.mobile-view-list .map-container {
+    display: none;
+  }
+
+  .app-layout.mobile-view-list .sidebar {
+    display: block;
+    order: 1;
+  }
+
+  .app-layout.mobile-view-list .results-section {
+    display: block;
+  }
+}

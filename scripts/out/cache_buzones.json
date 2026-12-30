@@ -1,0 +1,1563 @@
+[
+  {
+    "id": "osm-buzones-node-277124942",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.561202,
+    "lon": 12.230861,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/277124942",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-295874584",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.561463,
+    "lon": 12.226667,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/295874584",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-305137791",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.553358,
+    "lon": 12.266751,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/305137791",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-310584041",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.579409,
+    "lon": 12.267955,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/310584041",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-331080897",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.560938,
+    "lon": 12.237032,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/331080897",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-335779931",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.562579,
+    "lon": 12.177162,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/335779931",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-367043006",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.56102,
+    "lon": 12.235864,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/367043006",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-390032131",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.561248,
+    "lon": 12.298493,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/390032131",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-390032191",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.559237,
+    "lon": 12.259945,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/390032191",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-424429676",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.59301,
+    "lon": 12.217287,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/424429676",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-443111322",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.478548,
+    "lon": 12.230222,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/443111322",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-566788749",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.562664,
+    "lon": 12.254989,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/566788749",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-620012945",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.581675,
+    "lon": 12.228925,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/620012945",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-667184740",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.5993,
+    "lon": 12.326312,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/667184740",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-759972291",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.446565,
+    "lon": 12.462287,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/759972291",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-857484477",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.561514,
+    "lon": 12.246461,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/857484477",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-881701717",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.468212,
+    "lon": 12.53326,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/881701717",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1120722374",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.453226,
+    "lon": 12.169707,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1120722374",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1184173007",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.207807,
+    "lon": 12.291797,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1184173007",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1279814257",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.417201,
+    "lon": 12.368075,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1279814257",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1358241711",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.441202,
+    "lon": 12.321658,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1358241711",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1358270399",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.425494,
+    "lon": 12.331563,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1358270399",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1434186860",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.372478,
+    "lon": 12.337541,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1434186860",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1681386246",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.442493,
+    "lon": 12.332371,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1681386246",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1784597093",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.210093,
+    "lon": 12.276248,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1784597093",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1859391976",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.430663,
+    "lon": 12.329669,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1859391976",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-1991391516",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.436336,
+    "lon": 12.342329,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/1991391516",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-2488163287",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.446444,
+    "lon": 12.320589,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/2488163287",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-3366684809",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.479271,
+    "lon": 12.233346,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/3366684809",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-3392463498",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.440595,
+    "lon": 12.325014,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/3392463498",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-3398707901",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.437002,
+    "lon": 12.320919,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/3398707901",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-3811069244",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.497852,
+    "lon": 12.251285,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/3811069244",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-3851371370",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.488118,
+    "lon": 12.409851,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/3851371370",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4158655334",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.453802,
+    "lon": 12.45439,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4158655334",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4238218287",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.443107,
+    "lon": 12.340424,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4238218287",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4254656139",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.485435,
+    "lon": 12.288246,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4254656139",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4258395810",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.493721,
+    "lon": 12.291571,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4258395810",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4283697800",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.437588,
+    "lon": 12.438322,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4283697800",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4284007482",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.436471,
+    "lon": 12.440851,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4284007482",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4326749592",
+    "nombre": "Casa Stecca",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.49411,
+    "lon": 12.29398,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4326749592",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4469846362",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.439181,
+    "lon": 12.32326,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4469846362",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4482727850",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.436682,
+    "lon": 12.337378,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4482727850",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4493372754",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.434383,
+    "lon": 12.337952,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4493372754",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4601375192",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.44735,
+    "lon": 12.425632,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4601375192",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4601400804",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.453687,
+    "lon": 12.457549,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4601400804",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-4858067258",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.495719,
+    "lon": 12.248506,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/4858067258",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5060608366",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.483041,
+    "lon": 12.238114,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5060608366",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5197932459",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.502313,
+    "lon": 12.258145,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5197932459",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5240156681",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.494109,
+    "lon": 12.255498,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5240156681",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5909823649",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.437389,
+    "lon": 12.335527,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5909823649",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5909823660",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.435481,
+    "lon": 12.335756,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5909823660",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5909825698",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.432473,
+    "lon": 12.332806,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5909825698",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5923753087",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.43841,
+    "lon": 12.339214,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5923753087",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-5923753096",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.435601,
+    "lon": 12.345735,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/5923753096",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-7743891806",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.429431,
+    "lon": 12.32672,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/7743891806",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-8235098790",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.507948,
+    "lon": 12.259012,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/8235098790",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9045624430",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.441794,
+    "lon": 12.335705,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9045624430",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9191016614",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.431007,
+    "lon": 12.356408,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9191016614",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9230449914",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.451482,
+    "lon": 12.349564,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9230449914",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9385800870",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.432902,
+    "lon": 12.330473,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9385800870",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9476283434",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.437852,
+    "lon": 12.323573,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9476283434",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9476283435",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.436152,
+    "lon": 12.327559,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9476283435",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9483860398",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.434982,
+    "lon": 12.341508,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9483860398",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9520539626",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.441219,
+    "lon": 12.337401,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9520539626",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9558383280",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.431987,
+    "lon": 12.351415,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9558383280",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9649192658",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.443832,
+    "lon": 12.328162,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9649192658",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9649238900",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.445188,
+    "lon": 12.329768,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9649238900",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9654101779",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.427616,
+    "lon": 12.360191,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9654101779",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9707914807",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.426829,
+    "lon": 12.338611,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9707914807",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9953861374",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.490194,
+    "lon": 12.244257,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9953861374",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-9954018516",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.267591,
+    "lon": 12.300005,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/9954018516",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10082269113",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.484684,
+    "lon": 12.418706,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10082269113",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10570943560",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.433688,
+    "lon": 12.336799,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10570943560",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10586882926",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "centro_historico",
+    "lat": 45.419794,
+    "lon": 12.355732,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10586882926",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10922208699",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.433729,
+    "lon": 12.342689,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10922208699",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10922233207",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.458897,
+    "lon": 12.356022,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10922233207",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10922236946",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "centro_historico",
+    "lat": 45.439007,
+    "lon": 12.318401,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10922236946",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10922238612",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.485753,
+    "lon": 12.417524,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10922238612",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10922242778",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.485647,
+    "lon": 12.420414,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10922242778",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-10926876404",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.318984,
+    "lon": 12.316815,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/10926876404",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-11144106694",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.484594,
+    "lon": 12.591146,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11144106694",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-11217858508",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.483917,
+    "lon": 12.587335,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11217858508",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-11274585642",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.220181,
+    "lon": 12.280044,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11274585642",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-11274929924",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.219374,
+    "lon": 12.278893,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11274929924",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-11285424341",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "islas",
+    "lat": 45.503963,
+    "lon": 12.340398,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11285424341",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-11309955447",
+    "nombre": "Tabacchi Bottazzo",
+    "categoria": "buzones",
+    "subtipo": "UPS",
+    "zona": "centro_historico",
+    "lat": 45.438282,
+    "lon": 12.318108,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/11309955447",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-12311653926",
+    "nombre": "Buzón de correos",
+    "categoria": "buzones",
+    "subtipo": "Buzón postal",
+    "zona": "tierra_firme",
+    "lat": 45.487317,
+    "lon": 12.235463,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12311653926",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "generic_name",
+      "missing_address"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-12988531414",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "tierra_firme",
+    "lat": 45.554029,
+    "lon": 12.300091,
+    "direccion": "Piazza del Municipio 12, Marcon",
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/12988531414",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified"
+    ]
+  },
+  {
+    "id": "osm-buzones-node-13025597014",
+    "nombre": "Poste Italiane",
+    "categoria": "buzones",
+    "subtipo": "Poste Italiane",
+    "zona": "islas",
+    "lat": 45.455431,
+    "lon": 12.356678,
+    "direccion": null,
+    "horario_nota": null,
+    "fuente": "Overpass / OpenStreetMap node/13025597014",
+    "verified": false,
+    "audit_flags": [
+      "osm_unverified",
+      "missing_address"
+    ]
+  }
+]

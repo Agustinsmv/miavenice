@@ -1,0 +1,65 @@
+[
+    {
+        "Nombre":"Ponte di Rialto",
+        "Categoría":"Puentes",
+        "Detalle_Oficial":"Pietra (Piedra Istria)",
+        "Latitud":45.438,
+        "Longitud":12.3359,
+        "Web":"N\/A",
+        "Dirección":"Sestiere San Polo"
+    },
+    {
+        "Nombre":"Ponte dell'Accademia",
+        "Categoría":"Puentes",
+        "Detalle_Oficial":"Legno e Ferro",
+        "Latitud":45.4312,
+        "Longitud":12.3281,
+        "Web":"N\/A",
+        "Dirección":"Sestiere Dorsoduro"
+    },
+    {
+        "Nombre":"Palazzo Ducale",
+        "Categoría":"Museos",
+        "Detalle_Oficial":"Sede Museale Civica - Accesible",
+        "Latitud":45.4337,
+        "Longitud":12.3404,
+        "Web":"https:\/\/palazzoducale.visitmuve.it\/",
+        "Dirección":"Piazza San Marco, 1"
+    },
+    {
+        "Nombre":"Museo Correr",
+        "Categoría":"Museos",
+        "Detalle_Oficial":"Sede Museale Civica",
+        "Latitud":45.4335,
+        "Longitud":12.3376,
+        "Web":"https:\/\/correr.visitmuve.it\/",
+        "Dirección":"Piazza San Marco, 52"
+    },
+    {
+        "Nombre":"Hotel Danieli",
+        "Categoría":"Hoteles",
+        "Detalle_Oficial":"5 Estrellas Luxury",
+        "Latitud":45.4338,
+        "Longitud":12.3418,
+        "Web":"https:\/\/www.hoteldanieli.com",
+        "Dirección":"Riva degli Schiavoni, 4196"
+    },
+    {
+        "Nombre":"Hotel Bauer Palazzo",
+        "Categoría":"Hoteles",
+        "Detalle_Oficial":"5 Estrellas",
+        "Latitud":45.4328,
+        "Longitud":12.3364,
+        "Web":"https:\/\/www.bauervenezia.com",
+        "Dirección":"S. Marco, 1459"
+    },
+    {
+        "Nombre":"San Marco Vallaresso",
+        "Categoría":"Transporte",
+        "Detalle_Oficial":"Pontile ACTV Lineas 1, 2, N",
+        "Latitud":45.4323,
+        "Longitud":12.3372,
+        "Web":"https:\/\/actv.avmspa.it\/",
+        "Dirección":"Riva de Vallaresso"
+    }
+]

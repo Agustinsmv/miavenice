@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiaVenice — Guía Cívica y Movilidad de Venecia</title>
+  <meta name="description" content="Información en tiempo real de mareas, alertas de sciopero, vaporettos, traghetti, baños Veritas y puentes accesibles en Venecia.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- MapLibre GL JS -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+
+  <!-- Estilos base -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="./css/mobile.css" media="(max-width: 768px)">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">MV</span>
+        <div>
+          <h1 class="brand-title">MiaVenice</h1>
+          <p class="brand-subtitle" data-i18n="app.subtitle">Guía cívica y movilidad lagunar</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="header-link" href="guias.html" data-i18n="nav.guides">Guías</a>
+        <a class="header-link" href="vaporetto.html" data-i18n="nav.vaporetto">Vaporetto</a>
+        <a class="header-link" href="mareas.html" data-i18n="nav.mareas">Mareas</a>
+        <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
+        <a class="header-link" href="alojamientos.html" target="_blank" rel="noopener noreferrer" data-i18n="nav.lodging">Alojamientos ↗</a>
+        <span id="data-mode-badge" class="mode-badge" hidden data-i18n="status.demoBadge">Modo demo</span>
+        <nav class="lang-switcher" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-layout mobile-view-map">
+    <div id="mobile-view-tabs" class="mobile-view-tabs" role="tablist" aria-label="Vista móvil">
+      <button type="button" class="mobile-tab-btn is-active" role="tab" data-mobile-tab="mapa" aria-selected="true" data-i18n="mobile.tabMap">Mapa</button>
+      <button type="button" class="mobile-tab-btn" role="tab" data-mobile-tab="lista" aria-selected="false">
+        <span data-i18n="mobile.tabList">Lista</span>
+        <span id="mobile-tab-count" class="mobile-tab-count">(0)</span>
+      </button>
+    </div>
+
+    <aside class="sidebar" aria-label="Radar de servicios cercanos">
+      <section class="status-bar">
+        <article class="status-card" id="tide-status" role="button" tabindex="0" aria-haspopup="dialog">
+          <span class="status-label" data-i18n="status.tide">Marea actual (Salute)</span>
+          <strong class="status-value" id="tide-value">-- cm</strong>
+          <small class="status-meta" id="tide-meta"></small>
+          <small class="status-time" id="tide-time"></small>
+          <a class="status-link" id="tide-link" href="https://www.comune.venezia.it/maree" target="_blank" rel="noopener noreferrer" data-i18n="status.tideSource">Fuente CPSM ↗</a>
+        </article>
+        <article class="status-card" id="sciopero-status" role="button" tabindex="0" aria-haspopup="dialog">
+          <span class="status-label" data-i18n="status.alerts">Alertas / Sciopero</span>
+          <strong class="status-value" id="sciopero-value" data-i18n="status.normal">Sin alertas</strong>
+          <small class="status-meta" id="sciopero-meta"></small>
+          <small class="status-time" id="sciopero-time"></small>
+          <a class="status-link" id="sciopero-link" href="https://actv.avmspa.it/it" target="_blank" rel="noopener noreferrer" data-i18n="status.alertSource">Ver aviso ACTV ↗</a>
+        </article>
+      </section>
+
+      <section class="radar-controls">
+        <h2 data-i18n="radar.title">Radar cercano</h2>
+        <p class="radar-hint" data-i18n="radar.hint">Haz clic en el mapa o usa tu ubicación para explorar servicios.</p>
+        <label class="range-label" for="radar-radius">
+          <span data-i18n="radar.radius">Radio de búsqueda</span>
+          <strong id="radar-radius-value">100 m</strong>
+        </label>
+        <input type="range" id="radar-radius" min="10" max="2000" step="5" value="100">
+        <div class="street-search">
+          <label class="sr-only" for="street-search-input" data-i18n="search.label">Buscar calle o campo</label>
+          <span class="street-search-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="search"
+            id="street-search-input"
+            class="street-search-input"
+            autocomplete="off"
+            placeholder="Buscar calle, campo o lugar..."
+            data-i18n-placeholder="search.placeholder"
+          >
+          <ul id="street-search-results" class="street-search-results" hidden aria-live="polite"></ul>
+        </div>
+        <button type="button" id="radar-locate-btn" class="btn-primary" data-i18n="radar.search">
+          Buscar cerca de mí
+        </button>
+      </section>
+
+      <section class="results-section">
+        <div class="results-header">
+          <h3 data-i18n="radar.results">Resultados</h3>
+          <span id="radar-count" class="results-count">0</span>
+        </div>
+        <div class="profile-bar">
+          <div id="profile-filter" class="profile-filter" role="group" aria-label="Perfil de usuario">
+            <button type="button" class="profile-chip is-active" data-publico="todos" data-i18n="profile.tourist">Turista</button>
+            <button type="button" class="profile-chip" data-publico="venecianos" data-i18n="profile.venetian">Noialtri</button>
+          </div>
+          <span id="profile-status-badge" class="profile-status-badge" data-i18n="profile.badgeTourist">Vista: Turista</span>
+        </div>
+        <div id="layer-filter" class="layer-filter" role="group" aria-label="Filtrar por capa">
+          <button type="button" class="layer-chip" data-capa="" aria-pressed="false" data-i18n="layers.all">Todas</button>
+          <button type="button" class="layer-chip is-active" data-capa="patrimonio" aria-pressed="true" data-i18n="layers.patrimonio">Patrimonio</button>
+          <button type="button" class="layer-chip" data-capa="campi" aria-pressed="false" data-i18n="layers.campi">Campi</button>
+          <button type="button" class="layer-chip is-active" data-capa="puentes" aria-pressed="true" data-i18n="layers.puentes">Puentes</button>
+          <button type="button" class="layer-chip" data-capa="comercio_turismo" aria-pressed="false" data-i18n="layers.comercio_turismo">Comercio y turismo</button>
+          <button type="button" class="layer-chip" data-capa="gastronomia" aria-pressed="false" data-i18n="layers.gastronomia">Gastronomía</button>
+          <button type="button" class="layer-chip" data-capa="agua" aria-pressed="false" data-i18n="layers.agua">Agua</button>
+          <button type="button" class="layer-chip" data-capa="pozos" aria-pressed="false" data-i18n="layers.pozos">Pozos</button>
+          <button type="button" class="layer-chip" data-capa="canales" aria-pressed="false" data-i18n="layers.canales">Canales</button>
+          <button type="button" class="layer-chip" data-capa="barrios" aria-pressed="false" data-i18n="layers.barrios">Sestieri / Barrios</button>
+          <button type="button" class="layer-chip" data-capa="patere" aria-pressed="false" data-i18n="layers.patere">Páteras</button>
+          <button type="button" class="layer-chip" data-capa="altars" aria-pressed="false" data-i18n="layers.altars">Altares</button>
+          <button type="button" class="layer-chip" data-capa="tassini_palacios" aria-pressed="false" data-i18n="layers.tassini_palacios">Palacios Tassini</button>
+          <button type="button" class="layer-chip" data-capa="teatri" aria-pressed="false" data-i18n="layers.teatri">Teatros</button>
+          <button type="button" class="layer-chip" data-capa="corti" aria-pressed="false" data-i18n="layers.corti">Corti</button>
+          <button type="button" class="layer-chip" data-capa="scuole" aria-pressed="false" data-i18n="layers.scuole">Scuole</button>
+          <button type="button" class="layer-chip" data-capa="campanili" aria-pressed="false" data-i18n="layers.campanili">Campanili</button>
+          <button type="button" class="layer-chip" data-capa="jardines" aria-pressed="false" data-i18n="layers.jardines">Jardines</button>
+          <button type="button" class="layer-chip" data-capa="squeri" aria-pressed="false" data-i18n="layers.squeri">Squeri</button>
+          <button type="button" class="layer-chip" data-capa="relojes" aria-pressed="false" data-i18n="layers.relojes">Relojes</button>
+          <button type="button" class="layer-chip" data-capa="alojamiento" aria-pressed="false" data-i18n="layers.alojamiento">Alojamientos</button>
+          <button type="button" class="layer-chip" data-capa="transporte_privado" aria-pressed="false" data-i18n="layers.transporte_privado">Transporte privado</button>
+          <button type="button" class="layer-chip" data-capa="asociaciones" data-venetian-only="true" aria-pressed="false" data-i18n="layers.asociaciones" hidden>Asociaciones</button>
+          <button type="button" class="layer-chip" data-capa="noialtri" data-venetian-only="true" aria-pressed="false" data-i18n="layers.noialtri" hidden>Noialtri</button>
+          <button type="button" class="layer-chip" data-capa="servicios_publicos" data-venetian-only="true" aria-pressed="false" data-i18n="layers.servicios_publicos" hidden>Servicios públicos</button>
+          <button type="button" class="layer-chip" data-capa="ocio_local" data-venetian-only="true" aria-pressed="false" data-i18n="layers.ocio_local" hidden>Ocio local</button>
+        </div>
+        <div id="sublayer-filter" class="sublayer-filter" role="group" aria-label="Subfiltros" hidden></div>
+        <ul id="radar-results" class="results-list" aria-live="polite">
+          <li class="results-empty" data-i18n="radar.empty">Selecciona un punto o activa el radar para ver lugares cercanos.</li>
+        </ul>
+      </section>
+    </aside>
+
+    <section class="map-container" aria-label="Mapa interactivo de Venecia">
+      <div class="map-toolbar" role="toolbar" aria-label="Controles del mapa">
+        <div class="style-switcher" role="group" aria-label="Estilo de mapa">
+          <button type="button" class="map-btn" data-map-style="editorial" data-i18n="map.style.editorial">Editorial</button>
+          <button type="button" class="map-btn is-active" data-map-style="street" data-i18n="map.style.street">Callejero</button>
+          <button type="button" class="map-btn" data-map-style="satellite" data-i18n="map.style.satellite">Satélite</button>
+        </div>
+        <div class="map-actions">
+          <div class="saved-routes-wrap">
+            <button type="button" id="btn-saved-routes" class="map-btn" aria-expanded="false" hidden>Rutas</button>
+            <div id="saved-routes-menu" class="saved-routes-menu" hidden></div>
+          </div>
+          <button type="button" id="btn-full-map" class="map-btn" aria-pressed="false" data-i18n="map.fullMap">Mapa completo</button>
+          <button type="button" id="btn-recenter-rialto" class="map-btn" data-i18n="map.recenter">Rialto</button>
+          <button type="button" id="btn-toggle-3d" class="map-btn" aria-pressed="false" data-i18n="map.tilt3d">3D</button>
+        </div>
+      </div>
+
+      <div id="map" role="application" aria-label="Mapa de Venecia"></div>
+      <div id="walk-route-banner" class="walk-route-banner" role="status" aria-live="polite" hidden>
+        <div class="walk-route-body">
+          <div id="walk-route-options" class="walk-route-options" hidden></div>
+          <span id="walk-route-text" class="walk-route-text"></span>
+        </div>
+        <div class="walk-route-banner-actions">
+          <button type="button" id="walk-route-minimize" class="walk-route-close" title="Ocultar panel (mantiene la ruta)" aria-label="Ocultar panel">–</button>
+          <button type="button" id="walk-route-close" class="walk-route-close" title="Borrar ruta del mapa" aria-label="Borrar ruta">×</button>
+        </div>
+      </div>
+      <button type="button" id="walk-route-reopen" class="walk-route-reopen" hidden data-i18n="route.reopen">Ver trayecto</button>
+    </section>
+  </main>
+
+  <!-- Modal de detalle para mareas y alertas -->
+  <div id="detail-modal" class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="detail-modal-backdrop" data-modal-close></div>
+    <div class="detail-modal-dialog">
+      <div class="detail-modal-header">
+        <span class="detail-modal-badge" id="detail-modal-badge"></span>
+        <button type="button" id="detail-modal-close" class="detail-modal-close" data-modal-close aria-label="Cerrar" data-i18n-aria-label="modal.close">&times;</button>
+      </div>
+      <h2 id="detail-modal-title" class="detail-modal-title"></h2>
+      <div id="detail-modal-body" class="detail-modal-body"></div>
+      <div id="detail-modal-footer" class="detail-modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Módulos ES -->
+  <script type="module" src="js/config.js"></script>
+  <script type="module" src="js/i18n.js"></script>
+  <script type="module" src="js/supabase.js"></script>
+  <script type="module" src="js/map.js"></script>
+  <script type="module" src="js/radar.js"></script>
+</body>
+</html>

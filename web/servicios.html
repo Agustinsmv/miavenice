@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiaVenice — Servicios Útiles</title>
+  <meta name="description" content="Mapa de servicios útiles en Venecia: farmacias, fuentes de agua, baños públicos, reciclaje, correos, cajeros y más.">
+  <meta name="theme-color" content="#8B1E24">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="./css/mobile.css" media="(max-width: 768px)">
+</head>
+<body data-page="servicios">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">MV</span>
+        <div>
+          <h1 class="brand-title">MiaVenice</h1>
+          <p class="brand-subtitle" data-i18n="servicios.subtitle">Directorio y mapa de servicios útiles en Venecia</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="header-link" href="index.html" data-i18n="nav.map">Mapa</a>
+        <a class="header-link" href="guias.html" data-i18n="nav.guides">Guías</a>
+        <a class="header-link" href="vaporetto.html" data-i18n="nav.vaporetto">Vaporetto</a>
+        <a class="header-link" href="mareas.html" data-i18n="nav.mareas">Mareas</a>
+        <a class="header-link" href="alojamientos.html" data-i18n="nav.lodgingShort">Alojamientos</a>
+        <nav class="lang-switcher" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="servicios-page">
+    <section class="servicios-toolbar" aria-label="Filtros de servicios">
+      <div class="servicios-toolbar-top">
+        <h2 class="servicios-title" data-i18n="servicios.title">Servicios útiles</h2>
+        <span id="servicios-count" class="results-count">0</span>
+      </div>
+
+      <div class="servicios-controls-row">
+        <div id="servicios-zona-filter" class="profile-filter" role="group" aria-label="Filtrar por zona">
+          <button type="button" class="profile-chip is-active" data-zona="" data-i18n="servicios.zone.all">Todas</button>
+          <button type="button" class="profile-chip" data-zona="centro_historico" data-i18n="servicios.zone.centro_historico">Centro histórico</button>
+          <button type="button" class="profile-chip" data-zona="islas" data-i18n="servicios.zone.islas">Islas</button>
+          <button type="button" class="profile-chip" data-zona="tierra_firme" data-i18n="servicios.zone.tierra_firme">Tierra firme</button>
+        </div>
+
+        <label class="servicios-verified-label">
+          <input type="checkbox" id="servicios-verified-toggle">
+          <span data-i18n="servicios.onlyVerified">Ocultar datos sin verificar</span>
+        </label>
+
+        <button type="button" id="servicios-radius-btn" class="servicios-action-btn" aria-pressed="false" data-i18n="servicios.radiusBtn">Mi posición / 100 m</button>
+        <button type="button" id="servicios-place-btn" class="servicios-clear-btn" aria-pressed="false" data-i18n="servicios.placeBtn">Colocar aquí</button>
+        <button type="button" id="servicios-gps-btn" class="servicios-clear-btn" title="Usar ubicación GPS real" data-i18n="servicios.gpsBtn">GPS</button>
+        <button type="button" id="servicios-fullmap-btn" class="servicios-clear-btn" data-i18n="servicios.fullMapBtn">Mapa completo</button>
+        <span id="servicios-radius-badge" class="servicios-radius-badge" hidden></span>
+
+        <button type="button" id="servicios-clear-btn" class="servicios-clear-btn" data-i18n="servicios.clearFilters">Limpiar filtros</button>
+      </div>
+
+      <div id="servicios-cat-filter" class="layer-filter" role="group" aria-label="Filtrar por categoría"></div>
+    </section>
+
+    <section class="servicios-map-wrap" aria-label="Mapa de servicios útiles">
+      <div id="servicios-map"></div>
+      <div id="servicios-route-bar" class="servicios-route-bar" hidden role="status" aria-live="polite">
+        <div class="servicios-route-info">
+          <span id="servicios-route-dest" class="servicios-route-dest"></span>
+          <span id="servicios-route-metrics" class="servicios-route-metrics"></span>
+        </div>
+        <button type="button" id="servicios-clear-route-btn" class="servicios-clear-btn" data-i18n="servicios.clearRoute">Limpiar ruta</button>
+      </div>
+      <div id="servicios-empty" class="servicios-empty" hidden data-i18n="servicios.empty">
+        No hay servicios que coincidan con la combinación de filtros actual.
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/servicios.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.warn("[PWA] Error registrando sw.js:", err);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

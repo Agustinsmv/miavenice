@@ -1,0 +1,494 @@
+import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "./config.js";
+import { applyTranslations, getCurrentLang } from "./i18n.js";
+
+const VENICE_CENTER = [45.4375, 12.3355];
+
+// Escala oficial orientativa CPSM (% de superficie peatonal de Venecia afectada por marea ZMPS)
+const CPSM_SCALE = [
+  [0, 0],
+  [70, 0],
+  [80, 1],
+  [90, 2],
+  [100, 5],
+  [110, 12],
+  [120, 28],
+  [130, 46],
+  [140, 59],
+  [150, 70],
+  [160, 77],
+  [170, 85],
+];
+
+const state = {
+  map: null,
+  stationsLayer: null,
+  zonesLayer: null,
+  stations: [],
+  zones: [],
+  liveSaluteCm: 22,
+  simCm: 22,
+  zoneMarkers: new Map(),
+};
+
+function interpolateCpsmPct(cm) {
+  if (cm <= CPSM_SCALE[0][0]) return 0;
+  for (let i = 1; i < CPSM_SCALE.length; i += 1) {
+    const [x0, y0] = CPSM_SCALE[i - 1];
+    const [x1, y1] = CPSM_SCALE[i];
+    if (cm <= x1) {
+      const ratio = (cm - x0) / (x1 - x0);
+      return Math.round(y0 + ratio * (y1 - y0));
+    }
+  }
+  return CPSM_SCALE[CPSM_SCALE.length - 1][1];
+}
+
+function classifyTideLevel(cm) {
+  const lang = getCurrentLang();
+  if (cm >= 140) {
+    return {
+      cls: "is-extreme",
+      label: lang === "it" ? "Eccezionale" : lang === "en" ? "Exceptional" : "Excepcional",
+      color: "#7a1118",
+    };
+  }
+  if (cm >= 110) {
+    return {
+      cls: "is-high",
+      label: lang === "it" ? "Molto sostenuta" : lang === "en" ? "Very high" : "Muy sostenida",
+      color: "#b42318",
+    };
+  }
+  if (cm >= 80) {
+    return {
+      cls: "is-warn",
+      label: lang === "it" ? "Attenzione" : lang === "en" ? "Attention" : "Atención",
+      color: "#c96a12",
+    };
+  }
+  return {
+    cls: "is-normal",
+    label: lang === "it" ? "Normale" : lang === "en" ? "Normal" : "Normal",
+    color: "#1b5e63",
+  };
+}
+
+function zoneStatus(cotaCm, tideCm) {
+  const margin = cotaCm - tideCm;
+  if (margin <= 0) {
+    return { status: "flood", color: "#9b1c24", fill: "#c82333", margin };
+  }
+  if (margin <= 15) {
+    return { status: "warn", color: "#b35c00", fill: "#e68a00", margin };
+  }
+  return { status: "dry", color: "#145357", fill: "#1f7a7f", margin };
+}
+
+function escapeHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+async function fetchAllStations() {
+  const url = `${SUPABASE_URL}/rest/v1/mareas_tiempo_real?select=*&order=fecha_lectura.desc`;
+  const resp = await fetch(url, {
+    headers: {
+      apikey: SUPABASE_PUBLISHABLE_KEY,
+      Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
+    },
+  });
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  return resp.json();
+}
+
+async function fetchZones() {
+  const resp = await fetch("./data/cotas_venecia.json");
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  const data = await resp.json();
+  return Array.isArray(data.puntos) ? data.puntos : [];
+}
+
+async function fetchOpenMeteoForecast() {
+  const url =
+    "https://marine-api.open-meteo.com/v1/marine?latitude=45.4385&longitude=12.3322&hourly=sea_level_height_msl&timezone=Europe%2FRome&forecast_days=2";
+  const resp = await fetch(url);
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  return resp.json();
+}
+
+function getVeniceCurrentIsoHour() {
+  try {
+    const parts = new Intl.DateTimeFormat("sv-SE", {
+      timeZone: "Europe/Rome",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      hour12: false,
+    }).formatToParts(new Date());
+    const m = {};
+    for (const p of parts) m[p.type] = p.value;
+    return `${m.year}-${m.month}-${m.day}T${m.hour}:00`;
+  } catch {
+    return new Date().toISOString().slice(0, 13) + ":00";
+  }
+}
+
+function renderForecastChart(rawData) {
+  const chartEl = document.getElementById("mareas-forecast-chart");
+  const peakEl = document.getElementById("mareas-forecast-peak");
+  if (!chartEl) return;
+
+  const times = rawData?.hourly?.time;
+  const heights = rawData?.hourly?.sea_level_height_msl;
+  if (!Array.isArray(times) || !Array.isArray(heights) || !times.length) {
+    chartEl.textContent = "Previsión no disponible.";
+    return;
+  }
+
+  const nowIso = getVeniceCurrentIsoHour();
+  let startIdx = times.findIndex((t) => t >= nowIso);
+  if (startIdx < 0) startIdx = 0;
+
+  const baseVal = heights[startIdx];
+  const offsetCm = Number.isFinite(baseVal) ? state.liveSaluteCm - baseVal * 100 : 24;
+
+  const points = [];
+  for (let i = startIdx; i < times.length; i += 1) {
+    const v = heights[i];
+    if (!Number.isFinite(v)) continue;
+    const cm = Math.round(v * 100 + offsetCm);
+    const label = times[i].slice(11, 16);
+    const day = times[i].slice(8, 10);
+    points.push({ iso: times[i], label, day, cm });
+  }
+
+  if (!points.length) {
+    chartEl.textContent = "Previsión no disponible.";
+    return;
+  }
+
+  const peak = points.reduce((best, p) => (p.cm > best.cm ? p : best), points[0]);
+  if (peakEl) {
+    peakEl.textContent = `Máx ${peak.cm >= 0 ? "+" : ""}${peak.cm} cm (${peak.label})`;
+    peakEl.style.color = classifyTideLevel(peak.cm).color;
+  }
+
+  const minY = Math.min(0, ...points.map((p) => p.cm)) - 10;
+  const maxY = Math.max(100, ...points.map((p) => p.cm)) + 15;
+  const W = 320;
+  const H = 104;
+  const padL = 26;
+  const padR = 8;
+  const padT = 10;
+  const padB = 18;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+
+  const toX = (idx) => padL + (idx / Math.max(1, points.length - 1)) * plotW;
+  const toY = (cm) => padT + (1 - (cm - minY) / Math.max(1, maxY - minY)) * plotH;
+
+  const pathD = points
+    .map((p, idx) => `${idx === 0 ? "M" : "L"}${toX(idx).toFixed(1)},${toY(p.cm).toFixed(1)}`)
+    .join(" ");
+
+  const y80 = toY(80);
+  const warnLine =
+    y80 >= padT && y80 <= H - padB
+      ? `<line x1="${padL}" y1="${y80.toFixed(1)}" x2="${W - padR}" y2="${y80.toFixed(1)}" stroke="#c96a12" stroke-dasharray="3 3" stroke-width="1"/>
+         <text x="2" y="${(y80 + 3).toFixed(1)}" font-size="8" fill="#c96a12">+80</text>`
+      : "";
+
+  const dots = points
+    .map((p, idx) => {
+      const x = toX(idx).toFixed(1);
+      const y = toY(p.cm).toFixed(1);
+      const col = classifyTideLevel(p.cm).color;
+      return `<circle class="mf-dot" data-idx="${idx}" cx="${x}" cy="${y}" r="${p === peak ? 4 : 2.6}" fill="${col}"><title>${p.day} ${p.label}: ${p.cm >= 0 ? "+" : ""}${p.cm} cm</title></circle>`;
+    })
+    .join("");
+
+  const xLabels = [0, Math.floor(points.length / 2), points.length - 1]
+    .filter((v, i, arr) => arr.indexOf(v) === i)
+    .map((idx) => {
+      const p = points[idx];
+      return `<text x="${toX(idx).toFixed(1)}" y="${H - 4}" text-anchor="middle" font-size="8.5" fill="#5b554c">${p.label}</text>`;
+    })
+    .join("");
+
+  chartEl.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="mareas-svg" role="img" aria-label="Previsión horaria orientativa">
+      ${warnLine}
+      <path d="${pathD}" fill="none" stroke="#1b5e63" stroke-width="2" stroke-linejoin="round"/>
+      ${dots}
+      ${xLabels}
+    </svg>
+  `;
+
+  chartEl.querySelectorAll(".mf-dot").forEach((el) => {
+    el.addEventListener("click", () => {
+      const p = points[Number(el.getAttribute("data-idx"))];
+      if (!p) return;
+      updateSimValue(Math.max(0, p.cm));
+    });
+  });
+}
+
+function renderStations() {
+  if (!state.stationsLayer) return;
+  state.stationsLayer.clearLayers();
+  const show = document.getElementById("chk-stations")?.checked !== false;
+  if (!show) return;
+
+  state.stations.forEach((st) => {
+    const lat = Number(st.latitud);
+    const lon = Number(st.longitud);
+    const cm = Number(st.nivel_cm);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon) || !Number.isFinite(cm)) return;
+
+    const info = classifyTideLevel(cm);
+    const icon = L.divIcon({
+      className: "marea-station-pin",
+      html: `<div class="marea-station-badge" style="border-color:${info.color};background:${info.color}">${cm >= 0 ? "+" : ""}${Math.round(cm)}</div>`,
+      iconSize: [42, 24],
+      iconAnchor: [21, 12],
+    });
+
+    const marker = L.marker([lat, lon], { icon, zIndexOffset: 600 });
+    marker.bindPopup(`
+      <div class="marea-popup">
+        <strong>${escapeHtml(st.estacion)}</strong>
+        <div>Nivel actual: <b>${cm >= 0 ? "+" : ""}${cm.toFixed(1)} cm</b> ZMPS (${escapeHtml(info.label)})</div>
+        <div class="marea-popup-meta">Lectura CPSM: ${escapeHtml(st.fecha_lectura || "—")}</div>
+        <div class="marea-popup-meta">ID estación: ${escapeHtml(st.id_estacion || "—")}</div>
+      </div>
+    `);
+    marker.addTo(state.stationsLayer);
+  });
+}
+
+function renderZones() {
+  if (!state.zonesLayer) return;
+  state.zonesLayer.clearLayers();
+  state.zoneMarkers.clear();
+
+  const show = document.getElementById("chk-zones")?.checked !== false;
+  const tideCm = state.simCm;
+
+  const listEl = document.getElementById("mareas-zones-list");
+  const countEl = document.getElementById("mareas-affected-count");
+
+  const sorted = [...state.zones].sort((a, b) => a.cota_zmps_cm - b.cota_zmps_cm);
+  let affectedCount = 0;
+  let warnCount = 0;
+
+  const listItems = [];
+
+  sorted.forEach((z) => {
+    const res = zoneStatus(z.cota_zmps_cm, tideCm);
+    if (res.status === "flood") affectedCount += 1;
+    else if (res.status === "warn") warnCount += 1;
+
+    if (show) {
+      const radius = res.status === "flood" ? 9 : res.status === "warn" ? 8 : 6.5;
+      const circle = L.circleMarker([z.lat, z.lon], {
+        radius,
+        color: res.color,
+        weight: 2,
+        fillColor: res.fill,
+        fillOpacity: res.status === "flood" ? 0.85 : 0.65,
+      });
+
+      const marginTxt =
+        res.margin <= 0
+          ? `<span class="marea-tag is-flood">Posible agua (~${Math.abs(res.margin)} cm)</span>`
+          : res.margin <= 15
+            ? `<span class="marea-tag is-warn">Al límite (+${res.margin} cm sobre agua)</span>`
+            : `<span class="marea-tag is-dry">Transitable (+${res.margin} cm sobre agua)</span>`;
+
+      circle.bindPopup(`
+        <div class="marea-popup">
+          <strong>${escapeHtml(z.nombre)}</strong>
+          <div class="marea-popup-meta">${escapeHtml(z.tipo)}${z.sestiere ? " · " + escapeHtml(z.sestiere) : ""}</div>
+          <div>Cota orientativa: <b>+${z.cota_zmps_cm} cm</b> ZMPS (${z.quota_mslm.toFixed(2)} m s.l.m.)</div>
+          <div>Simulación (${tideCm >= 0 ? "+" : ""}${tideCm} cm): ${marginTxt}</div>
+        </div>
+      `);
+      circle.addTo(state.zonesLayer);
+      state.zoneMarkers.set(z.id, circle);
+    }
+
+    const badgeText =
+      res.margin <= 0
+        ? `-${Math.abs(res.margin)} cm`
+        : `+${res.margin} cm`;
+
+    listItems.push(`
+      <button type="button" class="marea-zone-row is-${res.status}" data-zone-id="${escapeHtml(z.id)}">
+        <span class="marea-zone-name">
+          <strong>${escapeHtml(z.nombre)}</strong>
+          <small>${escapeHtml(z.sestiere || z.tipo)} · cota +${z.cota_zmps_cm} cm</small>
+        </span>
+        <span class="marea-zone-badge is-${res.status}">${badgeText}</span>
+      </button>
+    `);
+  });
+
+  if (countEl) countEl.textContent = `${affectedCount}/${sorted.length}`;
+  if (listEl) {
+    listEl.innerHTML = listItems.join("");
+    listEl.querySelectorAll(".marea-zone-row").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-zone-id");
+        const z = state.zones.find((item) => String(item.id) === String(id));
+        if (!z || !state.map) return;
+        state.map.setView([z.lat, z.lon], 16, { animate: true });
+        const marker = state.zoneMarkers.get(z.id);
+        if (marker) marker.openPopup();
+      });
+    });
+  }
+
+  // Actualizar resumen e indicador CPSM
+  const pct = interpolateCpsmPct(tideCm);
+  const pctEl = document.getElementById("mareas-cpsm-pct");
+  const barEl = document.getElementById("mareas-cpsm-bar");
+  const sumEl = document.getElementById("mareas-sim-summary");
+
+  if (pctEl) pctEl.textContent = `${pct}%`;
+  if (barEl) {
+    barEl.style.width = `${Math.min(100, pct)}%`;
+    barEl.style.background = classifyTideLevel(tideCm).color;
+  }
+  if (sumEl) {
+    if (tideCm < 80) {
+      sumEl.textContent = "Marea ordinaria: circulación peatonal normal en toda la ciudad.";
+    } else if (tideCm <= 120) {
+      sumEl.textContent = `${affectedCount} zonas clave afectadas y ${warnCount} al límite. Pasarelas operativas en temporada hasta +120 cm.`;
+    } else {
+      sumEl.textContent = `${affectedCount} zonas clave afectadas (${warnCount} al límite). Supera la cota máxima estándar de pasarelas (+120 cm).`;
+    }
+  }
+}
+
+function updateSimValue(cm) {
+  state.simCm = Math.max(0, Math.min(165, Math.round(Number(cm) || 0)));
+  const slider = document.getElementById("mareas-slider");
+  const valEl = document.getElementById("mareas-sim-val");
+  if (slider) slider.value = String(state.simCm);
+  if (valEl) {
+    const info = classifyTideLevel(state.simCm);
+    valEl.textContent = `${state.simCm >= 0 ? "+" : ""}${state.simCm} cm`;
+    valEl.style.color = info.color;
+  }
+  document.querySelectorAll(".mareas-preset-btn").forEach((b) => {
+    b.classList.toggle("is-active", Number(b.dataset.cm) === state.simCm);
+  });
+  renderZones();
+}
+
+function updateLiveHeader() {
+  const salute =
+    state.stations.find((s) => /salute.*canal\s*grande/i.test(s.estacion || "")) ||
+    state.stations.find((s) => /salute/i.test(s.estacion || "")) ||
+    state.stations[0];
+
+  const valEl = document.getElementById("mareas-live-val");
+  const badgeEl = document.getElementById("mareas-live-badge");
+  const metaEl = document.getElementById("mareas-live-meta");
+
+  if (!salute) {
+    if (metaEl) metaEl.textContent = "Sin lecturas disponibles en este momento.";
+    return;
+  }
+
+  const cm = Math.round(Number(salute.nivel_cm) || 0);
+  state.liveSaluteCm = cm;
+  const info = classifyTideLevel(cm);
+
+  if (valEl) valEl.textContent = `${cm >= 0 ? "+" : ""}${cm} cm`;
+  if (badgeEl) {
+    badgeEl.textContent = info.label;
+    badgeEl.className = `mareas-level-badge ${info.cls}`;
+  }
+  if (metaEl) {
+    metaEl.textContent = `${salute.estacion} · ${salute.fecha_lectura || ""} · ${state.stations.length} estaciones activas`;
+  }
+}
+
+function initMap() {
+  state.map = L.map("mareas-map", {
+    center: VENICE_CENTER,
+    zoom: 14,
+    minZoom: 11,
+    maxZoom: 18,
+  });
+
+  L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+    {
+      attribution: "Tiles &copy; Esri",
+      maxZoom: 18,
+    }
+  ).addTo(state.map);
+
+  state.zonesLayer = L.layerGroup().addTo(state.map);
+  state.stationsLayer = L.layerGroup().addTo(state.map);
+}
+
+function bindEvents() {
+  const slider = document.getElementById("mareas-slider");
+  if (slider) {
+    slider.addEventListener("input", (e) => updateSimValue(e.target.value));
+  }
+
+  document.querySelectorAll(".mareas-preset-btn").forEach((btn) => {
+    btn.addEventListener("click", () => updateSimValue(btn.dataset.cm));
+  });
+
+  document.getElementById("btn-sync-live")?.addEventListener("click", () => {
+    updateSimValue(state.liveSaluteCm);
+  });
+
+  document.getElementById("chk-stations")?.addEventListener("change", renderStations);
+  document.getElementById("chk-zones")?.addEventListener("change", renderZones);
+
+  document.querySelectorAll(".lang-btn[data-lang]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applyTranslations(btn.dataset.lang);
+      updateLiveHeader();
+      renderStations();
+      renderZones();
+    });
+  });
+}
+
+async function boot() {
+  applyTranslations(getCurrentLang());
+  initMap();
+  bindEvents();
+
+  try {
+    const [stations, zones] = await Promise.all([fetchAllStations(), fetchZones()]);
+    state.stations = stations;
+    state.zones = zones;
+    updateLiveHeader();
+    renderStations();
+    updateSimValue(state.liveSaluteCm);
+
+    fetchOpenMeteoForecast()
+      .then(renderForecastChart)
+      .catch((err) => {
+        console.warn("[mareas] Error cargando previsión Open-Meteo:", err);
+        const el = document.getElementById("mareas-forecast-chart");
+        if (el) el.textContent = "Previsión temporalmente no disponible.";
+      });
+  } catch (err) {
+    console.error("[mareas] Error cargando datos:", err);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", boot);

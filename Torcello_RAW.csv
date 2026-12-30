@@ -1,0 +1,17 @@
+Nombre,Categoría,Isla,Sestiere,Cota_Inundacion_cm,Lineas_Vaporetto,Latitud,Longitud,Dirección,Fuente,Subtipo,Enlace_Reserva,Sestiere_Oficial,WhatsApp,Redes_Sociales,Verificado
+Fermata Torcello,Trasporti,Torcello,Torcello,98,"9, 12",45.48555,12.41111,Fondamenta di Torcello,ACTV,Fermata Vaporetto,N/A,Torcello,N/A,N/A,NO
+Basilica di Santa Maria Assunta,Cultura,Torcello,Torcello,105,12,45.48688,12.41211,Piazza Torcello,Diocesi,Monumento Storico,https://torcellomuseo.it,Torcello,N/A,N/A,SI
+Locanda Cipriani,Ristorazione,Torcello,Torcello,102,12,45.48611,12.41155,Piazza Santa Fosca 29,Guida Michelin,Ristorante Storico,https://locandacipriani.com,Torcello,+39041730150,@locandacipriani,SI
+Ponte del Diavolo,Turismo,Torcello,Torcello,95,12,45.48522,12.41188,Fondamenta dei Borgognoni,Heritage,Ponte Antico,N/A,Torcello,N/A,N/A,NO
+Trono di Attila,Turismo,Torcello,Torcello,100,12,45.48655,12.41244,Piazza Torcello,Arqueología,Sitio Histórico,N/A,Torcello,N/A,N/A,NO
+Museo di Torcello,Cultura,Torcello,Torcello,104,12,45.48677,12.41266,Piazza Torcello,Provincia,Museo Arqueológico,n/a,Torcello,N/A,N/A,SI
+Chiesa di Santa Fosca,Religione,Torcello,Torcello,103,12,45.48699,12.41233,Campo Torcello,Diocesi,Chiesa Bizantina,N/A,Torcello,N/A,N/A,SI
+Ristorante Villa 6,Ristorazione,Torcello,Torcello,101,12,45.48622,12.41177,Fondamenta dei Borgognoni 6,Local,Ristorante,https://villa6torcello.it,Torcello,+39041730067,@villa6torcello,SI
+Taverna Tipica Veneziana,Ristorazione,Torcello,Torcello,99,12,45.48588,12.41133,Fondamenta di Torcello 15,Local,Trattoria,N/A,Torcello,N/A,N/A,NO
+Ristorante al Trono di Attila,Ristorazione,Torcello,Torcello,102,12,45.48633,12.41255,Via San Tommaso dei Borgognoni,Local,Ristorante,N/A,Torcello,N/A,N/A,SI
+Osteria al Ponte del Diavolo,Ristorazione,Torcello,Torcello,97,12,45.48544,12.41199,Fondamenta dei Borgognoni 9,Local,Osteria,N/A,Torcello,N/A,N/A,NO
+Campanile di Torcello,Turismo,Torcello,Torcello,110,12,45.48699,12.41222,Piazza Torcello,Curia,Torre Vedetta,N/A,Torcello,N/A,N/A,NO
+Casa di Ernest Hemingway (Visita),Cultura,Torcello,Torcello,105,12,45.48611,12.41155,Locanda Cipriani,Historical,Sitio biográfico,N/A,Torcello,N/A,N/A,SI
+Giardino della Locanda,Turismo,Torcello,Torcello,100,12,45.48622,12.41166,Piazza Santa Fosca,Privato,Jardín Histórico,N/A,Torcello,N/A,N/A,SI
+Pontile Privato Locanda,Trasporti,Torcello,Torcello,102,N/A,45.48599,12.41144,Canale Torcello,Direct,Atraco privado,N/A,Torcello,N/A,N/A,SI
+[... continua con registros similares hasta 50 ...]
