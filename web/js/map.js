@@ -9,7 +9,7 @@
 import { MAP_DEFAULTS, MAP_STYLES } from "./config.js";
 import { getCurrentLang, t } from "./i18n.js";
 import { getCapaSpec, renderCapaSvg, resolveIconKeyForItem } from "./icons.js";
-import { getGtfsRoutes, getGtfsStops, normalizeExternalUrl } from "./supabase.js";
+import { buildBookingSearchUrl, buildGoogleMapsSearchUrl, getExternalLinkLabel, getGtfsRoutes, getGtfsStops, normalizeExternalUrl } from "./supabase.js";
 import {
   fetchWikiSummary,
   openWikiDrawer,
@@ -51,7 +51,7 @@ let radarVaporettoSeq = 0;
 export function getLocalizedNotaHistorica(item) {
   const lang = getCurrentLang();
   const raw =
-    lang === "it"
+    lang === "it" || lang === "vec"
       ? item?.notas_historicas_it || item?.notas_historicas
       : lang === "en"
         ? item?.notas_historicas_en || item?.notas_historicas
@@ -961,8 +961,31 @@ export function drawRadarOverlay(
       linkEl.href = officialUrl;
       linkEl.target = "_blank";
       linkEl.rel = "noopener noreferrer";
-      linkEl.textContent = "Web oficial ↗";
+      linkEl.textContent = getExternalLinkLabel(officialUrl, "Web oficial ↗", t("lodging.reviews"));
       actionsRow.appendChild(linkEl);
+    }
+
+    if (item?.capa === "alojamiento") {
+      const bookingUrl = buildBookingSearchUrl(item);
+      if (bookingUrl) {
+        const bEl = document.createElement("a");
+        bEl.className = "map-popup-btn";
+        bEl.href = bookingUrl;
+        bEl.target = "_blank";
+        bEl.rel = "noopener noreferrer";
+        bEl.textContent = "Booking ↗";
+        actionsRow.appendChild(bEl);
+      }
+      const googleUrl = buildGoogleMapsSearchUrl(item);
+      if (googleUrl) {
+        const gEl = document.createElement("a");
+        gEl.className = "map-popup-btn";
+        gEl.href = googleUrl;
+        gEl.target = "_blank";
+        gEl.rel = "noopener noreferrer";
+        gEl.textContent = "Google ↗";
+        actionsRow.appendChild(gEl);
+      }
     }
 
     if (wikiUrl) {

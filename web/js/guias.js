@@ -3,7 +3,8 @@
  * Sin coordenadas ni marcadores de mapa.
  */
 
-import { applyTranslations, t } from "./i18n.js";
+import { applyTranslations, getCurrentLang, t } from "./i18n.js";
+import "./helpModal.js";
 import { getGuiasOficiales } from "./supabase.js";
 
 let allGuides = [];
@@ -266,7 +267,7 @@ function bindLanguageSwitcher() {
 }
 
 async function initGuiasPage() {
-  applyTranslations("es");
+  applyTranslations(getCurrentLang());
   bindLanguageSwitcher();
 
   const searchInput = document.getElementById("guias-search-input");

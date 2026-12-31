@@ -1,5 +1,6 @@
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "./config.js";
 import { applyTranslations, getCurrentLang } from "./i18n.js";
+import "./helpModal.js";
 
 const VENICE_CENTER = [45.4375, 12.3355];
 
@@ -28,7 +29,80 @@ const state = {
   liveSaluteCm: 22,
   simCm: 22,
   zoneMarkers: new Map(),
+  lastForecastRaw: null,
 };
+
+function getMareaTxt(key, ...args) {
+  const lang = getCurrentLang();
+  const dict = {
+    es: {
+      levelNow: "Nivel actual",
+      cpsmRead: "Lectura CPSM",
+      stationId: "ID estación",
+      estElev: "Cota orientativa",
+      simLabel: "Simulación",
+      floodTag: (m) => `Posible agua (~${m} cm)`,
+      warnTag: (m) => `Al límite (+${m} cm sobre agua)`,
+      dryTag: (m) => `Transitable (+${m} cm sobre agua)`,
+      cotaShort: "cota",
+      sumNormal: "Marea ordinaria: circulación peatonal normal en toda la ciudad.",
+      sumMid: (a, w) => `${a} zonas clave afectadas y ${w} al límite. Pasarelas operativas en temporada hasta +120 cm.`,
+      sumHigh: (a, w) => `${a} zonas clave afectadas (${w} al límite). Supera la cota máxima estándar de pasarelas (+120 cm).`,
+      peak: (cm, lbl) => `Máx ${cm >= 0 ? "+" : ""}${cm} cm (${lbl})`,
+      stationsActive: "estaciones activas",
+    },
+    it: {
+      levelNow: "Livello attuale",
+      cpsmRead: "Lettura CPSM",
+      stationId: "ID stazione",
+      estElev: "Quota indicativa",
+      simLabel: "Simulazione",
+      floodTag: (m) => `Possibile acqua (~${m} cm)`,
+      warnTag: (m) => `Al limite (+${m} cm sull'acqua)`,
+      dryTag: (m) => `Percorribile (+${m} cm sull'acqua)`,
+      cotaShort: "quota",
+      sumNormal: "Marea ordinaria: circolazione pedonale normale in tutta la città.",
+      sumMid: (a, w) => `${a} zone chiave allagabili e ${w} al limite. Passerelle attive in stagione fino a +120 cm.`,
+      sumHigh: (a, w) => `${a} zone chiave allagabili (${w} al limite). Supera la quota standard delle passerelle (+120 cm).`,
+      peak: (cm, lbl) => `Max ${cm >= 0 ? "+" : ""}${cm} cm (${lbl})`,
+      stationsActive: "stazioni attive",
+    },
+    en: {
+      levelNow: "Current level",
+      cpsmRead: "CPSM reading",
+      stationId: "Station ID",
+      estElev: "Indicative elevation",
+      simLabel: "Simulation",
+      floodTag: (m) => `Possible water (~${m} cm)`,
+      warnTag: (m) => `Borderline (+${m} cm above water)`,
+      dryTag: (m) => `Passable (+${m} cm above water)`,
+      cotaShort: "elev.",
+      sumNormal: "Normal tide: pedestrian circulation is dry across the city.",
+      sumMid: (a, w) => `${a} key areas affected and ${w} borderline. Raised walkways operate seasonally up to +120 cm.`,
+      sumHigh: (a, w) => `${a} key areas affected (${w} borderline). Exceeds standard raised walkway height (+120 cm).`,
+      peak: (cm, lbl) => `Peak ${cm >= 0 ? "+" : ""}${cm} cm (${lbl})`,
+      stationsActive: "active stations",
+    },
+    vec: {
+      levelNow: "Łivèo de dèso",
+      cpsmRead: "Łetura CPSM",
+      stationId: "ID stasion",
+      estElev: "Cuòta indicativa",
+      simLabel: "Simułasion",
+      floodTag: (m) => `Posìbiłe àcua (~${m} cm)`,
+      warnTag: (m) => `Al łìmite (+${m} cm sora l'àcua)`,
+      dryTag: (m) => `Parcorìbiłe (+${m} cm sora l'àcua)`,
+      cotaShort: "cuòta",
+      sumNormal: "Marea ordenària: sircolasion pedonałe normałe in tuta ła sità.",
+      sumMid: (a, w) => `${a} zone ciave ałagàbiłi e ${w} al łìmite. Paserełe ative in stajon fin a +120 cm.`,
+      sumHigh: (a, w) => `${a} zone ciave ałagàbiłi (${w} al łìmite). Sùpara ła cuòta stàndard de łe paserełe (+120 cm).`,
+      peak: (cm, lbl) => `Màs ${cm >= 0 ? "+" : ""}${cm} cm (${lbl})`,
+      stationsActive: "stasion ative",
+    },
+  }[lang] || {};
+  const val = dict[key];
+  return typeof val === "function" ? val(...args) : val ?? key;
+}
 
 function interpolateCpsmPct(cm) {
   if (cm <= CPSM_SCALE[0][0]) return 0;
@@ -138,6 +212,7 @@ function getVeniceCurrentIsoHour() {
 }
 
 function renderForecastChart(rawData) {
+  state.lastForecastRaw = rawData;
   const chartEl = document.getElementById("mareas-forecast-chart");
   const peakEl = document.getElementById("mareas-forecast-peak");
   if (!chartEl) return;
@@ -173,7 +248,7 @@ function renderForecastChart(rawData) {
 
   const peak = points.reduce((best, p) => (p.cm > best.cm ? p : best), points[0]);
   if (peakEl) {
-    peakEl.textContent = `Máx ${peak.cm >= 0 ? "+" : ""}${peak.cm} cm (${peak.label})`;
+    peakEl.textContent = getMareaTxt("peak", peak.cm, peak.label);
     peakEl.style.color = classifyTideLevel(peak.cm).color;
   }
 
@@ -261,9 +336,9 @@ function renderStations() {
     marker.bindPopup(`
       <div class="marea-popup">
         <strong>${escapeHtml(st.estacion)}</strong>
-        <div>Nivel actual: <b>${cm >= 0 ? "+" : ""}${cm.toFixed(1)} cm</b> ZMPS (${escapeHtml(info.label)})</div>
-        <div class="marea-popup-meta">Lectura CPSM: ${escapeHtml(st.fecha_lectura || "—")}</div>
-        <div class="marea-popup-meta">ID estación: ${escapeHtml(st.id_estacion || "—")}</div>
+        <div>${getMareaTxt("levelNow")}: <b>${cm >= 0 ? "+" : ""}${cm.toFixed(1)} cm</b> ZMPS (${escapeHtml(info.label)})</div>
+        <div class="marea-popup-meta">${getMareaTxt("cpsmRead")}: ${escapeHtml(st.fecha_lectura || "—")}</div>
+        <div class="marea-popup-meta">${getMareaTxt("stationId")}: ${escapeHtml(st.id_estacion || "—")}</div>
       </div>
     `);
     marker.addTo(state.stationsLayer);
@@ -304,17 +379,17 @@ function renderZones() {
 
       const marginTxt =
         res.margin <= 0
-          ? `<span class="marea-tag is-flood">Posible agua (~${Math.abs(res.margin)} cm)</span>`
+          ? `<span class="marea-tag is-flood">${getMareaTxt("floodTag", Math.abs(res.margin))}</span>`
           : res.margin <= 15
-            ? `<span class="marea-tag is-warn">Al límite (+${res.margin} cm sobre agua)</span>`
-            : `<span class="marea-tag is-dry">Transitable (+${res.margin} cm sobre agua)</span>`;
+            ? `<span class="marea-tag is-warn">${getMareaTxt("warnTag", res.margin)}</span>`
+            : `<span class="marea-tag is-dry">${getMareaTxt("dryTag", res.margin)}</span>`;
 
       circle.bindPopup(`
         <div class="marea-popup">
           <strong>${escapeHtml(z.nombre)}</strong>
           <div class="marea-popup-meta">${escapeHtml(z.tipo)}${z.sestiere ? " · " + escapeHtml(z.sestiere) : ""}</div>
-          <div>Cota orientativa: <b>+${z.cota_zmps_cm} cm</b> ZMPS (${z.quota_mslm.toFixed(2)} m s.l.m.)</div>
-          <div>Simulación (${tideCm >= 0 ? "+" : ""}${tideCm} cm): ${marginTxt}</div>
+          <div>${getMareaTxt("estElev")}: <b>+${z.cota_zmps_cm} cm</b> ZMPS (${z.quota_mslm.toFixed(2)} m s.l.m.)</div>
+          <div>${getMareaTxt("simLabel")} (${tideCm >= 0 ? "+" : ""}${tideCm} cm): ${marginTxt}</div>
         </div>
       `);
       circle.addTo(state.zonesLayer);
@@ -330,7 +405,7 @@ function renderZones() {
       <button type="button" class="marea-zone-row is-${res.status}" data-zone-id="${escapeHtml(z.id)}">
         <span class="marea-zone-name">
           <strong>${escapeHtml(z.nombre)}</strong>
-          <small>${escapeHtml(z.sestiere || z.tipo)} · cota +${z.cota_zmps_cm} cm</small>
+          <small>${escapeHtml(z.sestiere || z.tipo)} · ${getMareaTxt("cotaShort")} +${z.cota_zmps_cm} cm</small>
         </span>
         <span class="marea-zone-badge is-${res.status}">${badgeText}</span>
       </button>
@@ -365,11 +440,11 @@ function renderZones() {
   }
   if (sumEl) {
     if (tideCm < 80) {
-      sumEl.textContent = "Marea ordinaria: circulación peatonal normal en toda la ciudad.";
+      sumEl.textContent = getMareaTxt("sumNormal");
     } else if (tideCm <= 120) {
-      sumEl.textContent = `${affectedCount} zonas clave afectadas y ${warnCount} al límite. Pasarelas operativas en temporada hasta +120 cm.`;
+      sumEl.textContent = getMareaTxt("sumMid", affectedCount, warnCount);
     } else {
-      sumEl.textContent = `${affectedCount} zonas clave afectadas (${warnCount} al límite). Supera la cota máxima estándar de pasarelas (+120 cm).`;
+      sumEl.textContent = getMareaTxt("sumHigh", affectedCount, warnCount);
     }
   }
 }
@@ -415,7 +490,7 @@ function updateLiveHeader() {
     badgeEl.className = `mareas-level-badge ${info.cls}`;
   }
   if (metaEl) {
-    metaEl.textContent = `${salute.estacion} · ${salute.fecha_lectura || ""} · ${state.stations.length} estaciones activas`;
+    metaEl.textContent = `${salute.estacion} · ${salute.fecha_lectura || ""} · ${state.stations.length} ${getMareaTxt("stationsActive")}`;
   }
 }
 
@@ -462,6 +537,7 @@ function bindEvents() {
       updateLiveHeader();
       renderStations();
       renderZones();
+      if (state.lastForecastRaw) renderForecastChart(state.lastForecastRaw);
     });
   });
 }

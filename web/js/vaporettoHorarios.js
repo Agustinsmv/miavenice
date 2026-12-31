@@ -2,8 +2,45 @@
  * Consulta ligera de próximas salidas de vaporetto por `stop_id` desde `./data/vaporetto_horarios.json`.
  */
 
+import { getCurrentLang } from "./i18n.js";
+
 let horariosCache = null;
 let horariosPromise = null;
+
+const LABELS = {
+  es: {
+    title: "Próximas salidas",
+    loading: "Cargando salidas...",
+    now: "ahora",
+    inMin: (m) => `en ${m} min`,
+    tomorrow: "(mañana)",
+    days: { wk: "L-V", sa: "Sáb", su: "Dom" },
+  },
+  it: {
+    title: "Prossime partenze",
+    loading: "Caricamento partenze...",
+    now: "ora",
+    inMin: (m) => `tra ${m} min`,
+    tomorrow: "(domani)",
+    days: { wk: "Lun-Ven", sa: "Sab", su: "Dom" },
+  },
+  en: {
+    title: "Next departures",
+    loading: "Loading departures...",
+    now: "now",
+    inMin: (m) => `in ${m} min`,
+    tomorrow: "(tomorrow)",
+    days: { wk: "Mon-Fri", sa: "Sat", su: "Sun" },
+  },
+  vec: {
+    title: "Pròsime parténse",
+    loading: "Cargamento parténse...",
+    now: "dèso",
+    inMin: (m) => `tra ${m} min`,
+    tomorrow: "(domàn)",
+    days: { wk: "Łun-Ven", sa: "Sàb", su: "Dom" },
+  },
+};
 
 export async function ensureVaporettoHorariosLoaded() {
   if (horariosCache) return horariosCache;
@@ -79,6 +116,8 @@ export function buildNextDeparturesNode(stopId) {
   const sid = String(stopId || "").trim();
   if (!sid) return wrap;
 
+  const ui = LABELS[getCurrentLang()] || LABELS.es;
+
   const renderInto = (stopsMap) => {
     const stopData = stopsMap?.[sid];
     if (!stopData) {
@@ -96,7 +135,6 @@ export function buildNextDeparturesNode(stopId) {
     const rowsHtml = [];
     for (const [line, headsign, mins] of entries) {
       if (!Array.isArray(mins) || !mins.length) continue;
-      // Próximas 2 salidas desde nowMin (incluyendo horas >= 1440 para nocturnos)
       let upcoming = mins.filter((t) => t >= nowMin).slice(0, 2);
       let isTomorrow = false;
       if (!upcoming.length) {
@@ -108,7 +146,7 @@ export function buildNextDeparturesNode(stopId) {
           const hhmm = formatMinToHHMM(t);
           if (idx === 0 && !isTomorrow) {
             const diff = t - nowMin;
-            const rel = diff === 0 ? "ahora" : `en ${diff} min`;
+            const rel = diff === 0 ? ui.now : ui.inMin(diff);
             return `<b>${hhmm}</b> <span class="vh-rel">(${rel})</span>`;
           }
           return hhmm;
@@ -119,7 +157,7 @@ export function buildNextDeparturesNode(stopId) {
         <div class="vaporetto-horario-row">
           <span class="vh-line">${escapeHtml(line)}</span>
           <span class="vh-head" title="${escapeHtml(headsign)}">→ ${escapeHtml(headsign)}</span>
-          <span class="vh-times">${timesText}${isTomorrow ? " <small>(mañana)</small>" : ""}</span>
+          <span class="vh-times">${timesText}${isTomorrow ? ` <small>${ui.tomorrow}</small>` : ""}</span>
         </div>
       `);
     }
@@ -129,9 +167,9 @@ export function buildNextDeparturesNode(stopId) {
       return;
     }
 
-    const dayLabel = bucket === "sa" ? "Sáb" : bucket === "su" ? "Dom" : "L-V";
+    const dayLabel = ui.days[bucket] || ui.days.wk;
     wrap.innerHTML = `
-      <div class="vaporetto-horarios-title">Próximas salidas (${dayLabel} · GTFS)</div>
+      <div class="vaporetto-horarios-title">${ui.title} (${dayLabel} · GTFS)</div>
       <div class="vaporetto-horarios-list">${rowsHtml.join("")}</div>
     `;
   };
@@ -139,7 +177,7 @@ export function buildNextDeparturesNode(stopId) {
   if (horariosCache) {
     renderInto(horariosCache);
   } else {
-    wrap.innerHTML = `<div class="vaporetto-horarios-loading">Cargando salidas...</div>`;
+    wrap.innerHTML = `<div class="vaporetto-horarios-loading">${ui.loading}</div>`;
     ensureVaporettoHorariosLoaded().then(renderInto);
   }
 

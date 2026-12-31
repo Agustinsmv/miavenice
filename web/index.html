@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MiaVenice — Guía Cívica y Movilidad de Venecia</title>
   <meta name="description" content="Información en tiempo real de mareas, alertas de sciopero, vaporettos, traghetti, baños Veritas y puentes accesibles en Venecia.">
+  <meta name="theme-color" content="#8B1E24">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
   <!-- MapLibre GL JS -->
@@ -21,7 +24,7 @@
       <div class="brand">
         <span class="brand-mark" aria-hidden="true">MV</span>
         <div>
-          <h1 class="brand-title">MiaVenice</h1>
+          <h1 class="brand-title notranslate" translate="no">MiaVenice</h1>
           <p class="brand-subtitle" data-i18n="app.subtitle">Guía cívica y movilidad lagunar</p>
         </div>
       </div>
@@ -33,10 +36,11 @@
         <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
         <a class="header-link" href="alojamientos.html" target="_blank" rel="noopener noreferrer" data-i18n="nav.lodging">Alojamientos ↗</a>
         <span id="data-mode-badge" class="mode-badge" hidden data-i18n="status.demoBadge">Modo demo</span>
-        <nav class="lang-switcher" aria-label="Idioma">
+        <nav class="lang-switcher notranslate" translate="no" aria-label="Idioma">
           <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
           <button type="button" class="lang-btn" data-lang="it">IT</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="vec" title="Vèneto">VEC</button>
         </nav>
       </div>
     </div>
@@ -115,6 +119,7 @@
         <div id="layer-filter" class="layer-filter" role="group" aria-label="Filtrar por capa">
           <button type="button" class="layer-chip" data-capa="" aria-pressed="false" data-i18n="layers.all">Todas</button>
           <button type="button" class="layer-chip is-active" data-capa="patrimonio" aria-pressed="true" data-i18n="layers.patrimonio">Patrimonio</button>
+          <button type="button" class="layer-chip" data-capa="museos" aria-pressed="false" data-i18n="layers.museos">Museos</button>
           <button type="button" class="layer-chip" data-capa="campi" aria-pressed="false" data-i18n="layers.campi">Campi</button>
           <button type="button" class="layer-chip is-active" data-capa="puentes" aria-pressed="true" data-i18n="layers.puentes">Puentes</button>
           <button type="button" class="layer-chip" data-capa="comercio_turismo" aria-pressed="false" data-i18n="layers.comercio_turismo">Comercio y turismo</button>
@@ -156,7 +161,7 @@
         </div>
         <div class="map-actions">
           <div class="saved-routes-wrap">
-            <button type="button" id="btn-saved-routes" class="map-btn" aria-expanded="false" hidden>Rutas</button>
+            <button type="button" id="btn-saved-routes" class="map-btn" aria-expanded="false" data-i18n="route.saved" hidden>Rutas</button>
             <div id="saved-routes-menu" class="saved-routes-menu" hidden></div>
           </div>
           <button type="button" id="btn-full-map" class="map-btn" aria-pressed="false" data-i18n="map.fullMap">Mapa completo</button>
@@ -166,6 +171,13 @@
       </div>
 
       <div id="map" role="application" aria-label="Mapa de Venecia"></div>
+      <div id="geo-outside-banner" class="geo-outside-banner" hidden role="status" aria-live="polite">
+        <span class="geo-outside-text" data-i18n="geo.outsideVenice">Estás fuera de la Laguna de Venecia. Te situamos en el Puente de Rialto o puedes elegir otro punto:</span>
+        <div class="geo-outside-actions">
+          <button type="button" id="geo-pick-btn" class="geo-outside-btn is-primary" data-i18n="geo.pickPoint">Elegir punto en el mapa</button>
+          <button type="button" id="geo-rialto-btn" class="geo-outside-btn" data-i18n="geo.stayRialto">Seguir en Rialto</button>
+        </div>
+      </div>
       <div id="walk-route-banner" class="walk-route-banner" role="status" aria-live="polite" hidden>
         <div class="walk-route-body">
           <div id="walk-route-options" class="walk-route-options" hidden></div>
@@ -200,5 +212,14 @@
   <script type="module" src="js/supabase.js"></script>
   <script type="module" src="js/map.js"></script>
   <script type="module" src="js/radar.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.warn("[PWA] Error registrando sw.js:", err);
+        });
+      });
+    }
+  </script>
 </body>
 </html>

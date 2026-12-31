@@ -39,6 +39,13 @@ const DRAWER_COPY = {
     fallback: "Could not load the preview here, but you can open the article directly.",
     close: "Close Wikipedia panel",
   },
+  vec: {
+    loading: "Cargamento sunto Wikipedia...",
+    readFull: "Łexi l'artìcoło conpleto ↗",
+    attribution: "Contegnù da Wikipedia (CC BY-SA).",
+    fallback: "Inposìbiłe cargar l'anteprima cuà, ma te połi vèrxar l'artìcoło direto.",
+    close: "Sara paneło Wikipedia",
+  },
 };
 
 function getDrawerCopy() {
@@ -46,15 +53,28 @@ function getDrawerCopy() {
   return DRAWER_COPY[lang] || DRAWER_COPY.es;
 }
 
-export function resolveLocalizedWikiUrl(item) {
+export function getCandidateWikiUrls(item) {
   const lang = getCurrentLang();
-  const raw =
+  const ordered =
     lang === "es"
-      ? item?.wikipedia_es || item?.wikipedia_it || item?.wikipedia_en
+      ? [item?.wikipedia_es, item?.wikipedia_it, item?.wikipedia_en]
       : lang === "en"
-        ? item?.wikipedia_en || item?.wikipedia_it || item?.wikipedia_es
-        : item?.wikipedia_it || item?.wikipedia_en || item?.wikipedia_es;
-  return normalizeExternalUrl(raw);
+        ? [item?.wikipedia_en, item?.wikipedia_it, item?.wikipedia_es]
+        : [item?.wikipedia_it, item?.wikipedia_en, item?.wikipedia_es];
+  const seen = new Set();
+  const out = [];
+  for (const raw of ordered) {
+    const url = normalizeExternalUrl(raw);
+    if (url && !seen.has(url)) {
+      seen.add(url);
+      out.push(url);
+    }
+  }
+  return out;
+}
+
+export function resolveLocalizedWikiUrl(item) {
+  return getCandidateWikiUrls(item)[0] || null;
 }
 
 function parseWikipediaUrl(wikiUrl) {
@@ -235,9 +255,18 @@ export async function openWikiDrawer(item) {
   drawerEl.classList.add("is-open");
   drawerEl.setAttribute("aria-hidden", "false");
 
-  const summary = await fetchWikiSummary(wikiUrl);
-  if (loadSeq !== activeLoadSeq) {
-    return;
+  const candidates = getCandidateWikiUrls(item);
+  let summary = null;
+  let resolvedUrl = wikiUrl;
+  for (const candidate of candidates) {
+    summary = await fetchWikiSummary(candidate);
+    if (loadSeq !== activeLoadSeq) {
+      return;
+    }
+    if (summary) {
+      resolvedUrl = summary.pageUrl || candidate;
+      break;
+    }
   }
 
   bodyEl.innerHTML = "";
@@ -252,9 +281,11 @@ export async function openWikiDrawer(item) {
     fallbackMsg.textContent = copy.fallback;
 
     bodyEl.append(fallbackTitle, fallbackMsg);
-    renderExternalButton(wikiUrl, copy.readFull);
+    renderExternalButton(resolvedUrl, copy.readFull);
     return;
   }
+
+  renderExternalButton(resolvedUrl, copy.readFull);
 
   if (summary.thumbnailUrl) {
     const img = document.createElement("img");

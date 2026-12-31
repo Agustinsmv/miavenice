@@ -1,19 +1,35 @@
-const CACHE_NAME = "miavenice-pwa-v8";
+const CACHE_NAME = "miavenice-pwa-v9";
 const TILE_CACHE_NAME = "miavenice-tiles-v1";
-const MAX_TILE_ENTRIES = 160;
+const MAX_TILE_ENTRIES = 220;
 
 const PRECACHE_URLS = [
+  "./index.html",
+  "./mareas.html",
+  "./vaporetto.html",
   "./servicios.html",
+  "./alojamientos.html",
+  "./guias.html",
   "./manifest.json",
   "./css/styles.css",
   "./css/mobile.css",
-  "./js/servicios.js",
   "./js/config.js",
   "./js/i18n.js",
+  "./js/helpModal.js",
+  "./js/supabase.js",
+  "./js/map.js",
+  "./js/radar.js",
+  "./js/mareas.js",
+  "./js/vaporetto.js",
+  "./js/vaporettoHorarios.js",
+  "./js/servicios.js",
+  "./js/alojamientos.js",
+  "./js/guias.js",
   "./assets/favicon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./data/servicios_venecia.json",
+  "./data/cotas_venecia.json",
+  "./data/vaporetto_horarios.json",
 ];
 
 self.addEventListener("install", (event) => {
@@ -118,7 +134,10 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
 
   if (url.origin === self.location.origin) {
-    if (url.pathname.endsWith("/data/servicios_venecia.json")) {
+    if (
+      url.pathname.includes("/data/") &&
+      (url.pathname.endsWith(".json") || url.pathname.endsWith(".geojson"))
+    ) {
       event.respondWith(handleStaleWhileRevalidate(request));
       return;
     }

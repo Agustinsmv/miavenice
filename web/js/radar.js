@@ -7,13 +7,18 @@
 
 import { MAP_DEFAULTS, RADAR_DEFAULTS } from "./config.js";
 import { applyTranslations, getCurrentLang, t } from "./i18n.js";
+import "./helpModal.js";
 import { renderAppBadgeHtml, resolveIconKeyForItem } from "./icons.js";
 import {
+  buildBookingSearchUrl,
+  buildGoogleMapsSearchUrl,
   buscarLugaresCercanos,
   buscarLugaresPorNombre,
+  ensureAirbnbReviewsLoaded,
   fetchAlertasSciopero,
   fetchLugaresMapaCompleto,
   fetchMareasTiempoReal,
+  getExternalLinkLabel,
   normalizeExternalUrl,
 } from "./supabase.js";
 import {
@@ -603,7 +608,7 @@ export async function loadTideStatus() {
     const station = latest.estacion || latest.stazione || t("status.tideStation");
     let metaText = latest.tendencia ? `${station} · ${latest.tendencia}` : station;
     if (Number.isFinite(numLevel) && numLevel >= 80 && (floodSummary.affected > 0 || floodSummary.borderline > 0)) {
-      metaText += ` · ⚠ ${floodSummary.affected} zonas afectadas`;
+      metaText += ` · ⚠ ${floodSummary.affected} ${t("lodging.affectedZones")}`;
     }
     metaEl.textContent = metaText;
   }
@@ -890,11 +895,36 @@ export function renderRadarResults(
       linkEl.href = officialUrl;
       linkEl.target = "_blank";
       linkEl.rel = "noopener noreferrer";
-      linkEl.textContent = "Web oficial ↗";
+      linkEl.textContent = getExternalLinkLabel(officialUrl, "Web oficial ↗", t("lodging.reviews"));
       linkEl.addEventListener("click", (ev) => {
         ev.stopPropagation();
       });
       actionsRow.appendChild(linkEl);
+    }
+
+    if (item?.capa === "alojamiento") {
+      const bookingUrl = buildBookingSearchUrl(item);
+      if (bookingUrl) {
+        const bEl = document.createElement("a");
+        bEl.className = "results-item-btn";
+        bEl.href = bookingUrl;
+        bEl.target = "_blank";
+        bEl.rel = "noopener noreferrer";
+        bEl.textContent = "Booking ↗";
+        bEl.addEventListener("click", (ev) => ev.stopPropagation());
+        actionsRow.appendChild(bEl);
+      }
+      const googleUrl = buildGoogleMapsSearchUrl(item);
+      if (googleUrl) {
+        const gEl = document.createElement("a");
+        gEl.className = "results-item-btn";
+        gEl.href = googleUrl;
+        gEl.target = "_blank";
+        gEl.rel = "noopener noreferrer";
+        gEl.textContent = "Google ↗";
+        gEl.addEventListener("click", (ev) => ev.stopPropagation());
+        actionsRow.appendChild(gEl);
+      }
     }
 
     if (wikiUrl) {
@@ -980,6 +1010,33 @@ export function renderRadarResults(
   }
 }
 
+function resolveCapasForQuery(filtroCapas) {
+  if (!Array.isArray(filtroCapas) || !filtroCapas.includes("museos")) {
+    return filtroCapas;
+  }
+  const set = new Set(filtroCapas.filter((c) => c !== "museos"));
+  set.add("patrimonio");
+  return Array.from(set);
+}
+
+function postFilterMuseumRows(rows, filtroCapas) {
+  if (!Array.isArray(rows)) return [];
+  const wantsMuseos = Array.isArray(filtroCapas) && filtroCapas.includes("museos");
+  const wantsPatrimonio = Array.isArray(filtroCapas) && filtroCapas.includes("patrimonio");
+  return rows
+    .filter((r) => {
+      if (!wantsMuseos || wantsPatrimonio) return true;
+      if (r.capa !== "patrimonio") return true;
+      return String(r.subtipo || "").toLowerCase().includes("museo");
+    })
+    .map((r) => {
+      if (r.capa === "patrimonio" && String(r.subtipo || "").toLowerCase().includes("museo")) {
+        return wantsMuseos || !Array.isArray(filtroCapas) ? { ...r, capa: "museos" } : r;
+      }
+      return r;
+    });
+}
+
 /**
  * Ejecuta el radar alrededor de (lat, lon) y actualiza lista + capa de mapa.
  */
@@ -1002,9 +1059,14 @@ export async function runRadarSearch({
     lastFullMapActive = fullMap;
     syncFullMapButton();
 
+    if (!Array.isArray(filtroCapas) || filtroCapas.includes("alojamiento")) {
+      await ensureAirbnbReviewsLoaded();
+    }
+
+    const queryCapas = resolveCapasForQuery(filtroCapas);
     const { data, isDemo } = fullMap
       ? await fetchLugaresMapaCompleto({
-          capas: filtroCapas,
+          capas: queryCapas,
           subtipo: activeSubtipoFilter,
           publico: filtroPublico,
           lat,
@@ -1014,11 +1076,11 @@ export async function runRadarSearch({
           lat,
           lon,
           radioMetros,
-          filtroCapas,
+          filtroCapas: queryCapas,
           filtroPublico,
         });
     updateDataModeBadge("radar", isDemo);
-    const rawRows = Array.isArray(data) ? data : [];
+    const rawRows = postFilterMuseumRows(Array.isArray(data) ? data : [], filtroCapas);
     lastResults =
       !fullMap && activeSubtipoFilter
         ? rawRows.filter((r) => String(r.subtipo || "") === activeSubtipoFilter)
@@ -1155,6 +1217,89 @@ function bindMapToolbar() {
   });
 }
 
+function isInsideVeniceLagoon(lat, lon) {
+  return (
+    Number.isFinite(lat) &&
+    Number.isFinite(lon) &&
+    lat >= 45.18 &&
+    lat <= 45.60 &&
+    lon >= 12.15 &&
+    lon <= 12.60
+  );
+}
+
+function showGeoOutsideBanner() {
+  const banner = document.getElementById("geo-outside-banner");
+  if (banner) banner.hidden = false;
+}
+
+function hideGeoOutsideBanner() {
+  const banner = document.getElementById("geo-outside-banner");
+  if (banner) banner.hidden = true;
+}
+
+function bindGeoOutsideBanner() {
+  const rialtoBtn = document.getElementById("geo-rialto-btn");
+  const pickBtn = document.getElementById("geo-pick-btn");
+
+  rialtoBtn?.addEventListener("click", () => {
+    try {
+      sessionStorage.setItem("mv_geo_prompt_done", "1");
+    } catch {}
+    hideGeoOutsideBanner();
+    recenterRialto();
+    runRadarSearch({ ...DEFAULT_POINT, radioMetros: getSliderRadius() });
+  });
+
+  pickBtn?.addEventListener("click", () => {
+    try {
+      sessionStorage.setItem("mv_geo_prompt_done", "1");
+    } catch {}
+    const map = getMap();
+    if (!map) return;
+    hideGeoOutsideBanner();
+    map.getCanvas().style.cursor = "crosshair";
+    map.once("click", (e) => {
+      map.getCanvas().style.cursor = "";
+      const coords = { lat: e.lngLat.lat, lon: e.lngLat.lng };
+      activeSearchTarget = null;
+      activeFocusItem = null;
+      flyToPoint(coords.lon, coords.lat, MAP_DEFAULTS.zoom);
+      runRadarSearch({ ...coords, radioMetros: getSliderRadius() });
+    });
+  });
+}
+
+function checkInitialVeniceGeolocation() {
+  try {
+    if (sessionStorage.getItem("mv_geo_prompt_done") === "1") return;
+  } catch {}
+  if (!navigator.geolocation) {
+    showGeoOutsideBanner();
+    return;
+  }
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      const lat = pos.coords.latitude;
+      const lon = pos.coords.longitude;
+      if (isInsideVeniceLagoon(lat, lon)) {
+        try {
+          sessionStorage.setItem("mv_geo_prompt_done", "1");
+        } catch {}
+        hideGeoOutsideBanner();
+        flyToPoint(lon, lat, MAP_DEFAULTS.zoom);
+        runRadarSearch({ lat, lon, radioMetros: getSliderRadius() });
+      } else {
+        showGeoOutsideBanner();
+      }
+    },
+    () => {
+      showGeoOutsideBanner();
+    },
+    { timeout: 5000, maximumAge: 60000 }
+  );
+}
+
 function bindRadarControls() {
   const slider = document.getElementById("radar-radius");
   const valueLabel = document.getElementById("radar-radius-value");
@@ -1190,13 +1335,21 @@ function bindRadarControls() {
       navigator.geolocation.getCurrentPosition(
         (pos) => {
           const coords = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-          flyToPoint(coords.lon, coords.lat, MAP_DEFAULTS.zoom);
-          runRadarSearch({ ...coords, radioMetros });
+          if (isInsideVeniceLagoon(coords.lat, coords.lon)) {
+            hideGeoOutsideBanner();
+            flyToPoint(coords.lon, coords.lat, MAP_DEFAULTS.zoom);
+            runRadarSearch({ ...coords, radioMetros });
+          } else {
+            recenterRialto();
+            runRadarSearch({ ...DEFAULT_POINT, radioMetros });
+            showGeoOutsideBanner();
+          }
         },
         () => {
           console.info(t("radar.geoFallback"));
           recenterRialto();
           runRadarSearch({ ...DEFAULT_POINT, radioMetros });
+          showGeoOutsideBanner();
         },
         { timeout: 6000 }
       );
@@ -1931,7 +2084,7 @@ export async function initRadarApp({ fixedCapa = null, includeStatusCards = true
     document.body.dataset.profile =
       fixedCapa === "alojamiento" ? "alojamiento" : activePublicoFilter;
   }
-  applyTranslations("es");
+  applyTranslations(getCurrentLang());
   initMap("map");
   bindMobileViewTabs();
   bindLanguageSwitcher();
@@ -2031,10 +2184,14 @@ export async function initRadarApp({ fixedCapa = null, includeStatusCards = true
   }
 
   const urlParams = new URLSearchParams(window.location.search);
-  const oLat = Number(urlParams.get("origin_lat"));
-  const oLon = Number(urlParams.get("origin_lon"));
-  const dLat = Number(urlParams.get("dest_lat"));
-  const dLon = Number(urlParams.get("dest_lon"));
+  const rawOLat = urlParams.get("origin_lat");
+  const rawOLon = urlParams.get("origin_lon");
+  const rawDLat = urlParams.get("dest_lat");
+  const rawDLon = urlParams.get("dest_lon");
+  const oLat = rawOLat !== null && rawOLat !== "" ? Number(rawOLat) : NaN;
+  const oLon = rawOLon !== null && rawOLon !== "" ? Number(rawOLon) : NaN;
+  const dLat = rawDLat !== null && rawDLat !== "" ? Number(rawDLat) : NaN;
+  const dLon = rawDLon !== null && rawDLon !== "" ? Number(rawDLon) : NaN;
   const dName = urlParams.get("dest_name") || "";
   const dId = urlParams.get("dest_id") || null;
 
@@ -2042,6 +2199,11 @@ export async function initRadarApp({ fixedCapa = null, includeStatusCards = true
     Number.isFinite(oLat) && Number.isFinite(oLon)
       ? { lat: oLat, lon: oLon }
       : DEFAULT_POINT;
+
+  if (!Number.isFinite(dLat) || !Number.isFinite(dLon)) {
+    bindGeoOutsideBanner();
+    checkInitialVeniceGeolocation();
+  }
 
   await runRadarSearch({
     ...startPoint,

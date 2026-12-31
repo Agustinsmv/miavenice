@@ -107,6 +107,61 @@ export function normalizeExternalUrl(raw) {
   return null;
 }
 
+let airbnbReviewsCache = null;
+let airbnbReviewsPromise = null;
+
+export function ensureAirbnbReviewsLoaded() {
+  if (airbnbReviewsCache) return Promise.resolve(airbnbReviewsCache);
+  if (airbnbReviewsPromise) return airbnbReviewsPromise;
+  airbnbReviewsPromise = fetch("./data/airbnb_reviews.json")
+    .then((r) => (r.ok ? r.json() : {}))
+    .then((data) => {
+      airbnbReviewsCache = data && typeof data === "object" ? data : {};
+      return airbnbReviewsCache;
+    })
+    .catch(() => {
+      airbnbReviewsCache = {};
+      return airbnbReviewsCache;
+    });
+  return airbnbReviewsPromise;
+}
+
+export function getAirbnbReviewsCount(url) {
+  if (!airbnbReviewsCache || !url) return null;
+  const match = String(url).match(/airbnb\.[^/]+\/rooms\/(\d+)/i);
+  if (!match) return null;
+  const count = airbnbReviewsCache[match[1]];
+  return typeof count === "number" && count > 0 ? count : null;
+}
+
+export function getExternalLinkLabel(url, defaultLabel = "Web oficial ↗", reviewsWord = null) {
+  const normalized = normalizeExternalUrl(url);
+  if (!normalized) return defaultLabel;
+  try {
+    const host = new URL(normalized).hostname.toLowerCase();
+    if (host.includes("airbnb.")) {
+      const count = reviewsWord ? getAirbnbReviewsCount(normalized) : null;
+      return count ? `Airbnb (${count} ${reviewsWord}) ↗` : "Airbnb ↗";
+    }
+    if (host.includes("booking.")) return "Booking ↗";
+  } catch {}
+  return defaultLabel;
+}
+
+export function buildBookingSearchUrl(item) {
+  const name = String(item?.nombre || "").trim();
+  if (!name) return null;
+  const place = item?.isla && !/venezia/i.test(item.isla) ? item.isla : "Venezia";
+  return `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(`${name} ${place}`)}`;
+}
+
+export function buildGoogleMapsSearchUrl(item) {
+  const name = String(item?.nombre || "").trim();
+  if (!name) return null;
+  const place = item?.isla && !/venezia/i.test(item.isla) ? item.isla : "Venezia";
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} ${place}`)}`;
+}
+
 export function isPlaceholderKey() {
   return (
     !SUPABASE_PUBLISHABLE_KEY ||

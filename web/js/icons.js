@@ -111,6 +111,13 @@ export const CAPA_ICON_SPECS = {
     fg: "#ffffff",
     svg: '<path d="M4 20h16"/><path d="M5.5 20V8.5L12 5l6.5 3.5V20"/><path d="M9 12.5v2M12 12.5v2M15 12.5v2"/><path d="M10.5 20v-3.5h3V20"/>'
   },
+  museos: {
+    labelKey: "layers.museos",
+    bg: "#6b3fa0",
+    border: "#f6f1fc",
+    fg: "#ffffff",
+    svg: '<path d="M3 20h18"/><path d="M4 9l8-5 8 5H4z"/><path d="M6.5 9v8M10 9v8M14 9v8M17.5 9v8"/><path d="M4.5 17h15"/>'
+  },
   teatri: {
     labelKey: "layers.teatri",
     bg: "#9e2a4b",

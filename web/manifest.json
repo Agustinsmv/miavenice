@@ -1,7 +1,8 @@
 {
-  "name": "MiaVenice — Servicios útiles",
+  "name": "MiaVenice — Guía Cívica y Movilidad",
   "short_name": "MiaVenice",
-  "start_url": "./servicios.html",
+  "description": "Guía cívica, mareas, vaporettos, servicios y patrimonio de Venecia.",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",

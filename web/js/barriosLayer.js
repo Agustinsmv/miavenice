@@ -3,6 +3,8 @@
  * con carga lazy desde `./data/venecia_barrios.geojson`.
  */
 
+import { getCurrentLang } from "./i18n.js";
+
 const BARRIOS_SOURCE_ID = "barrios-polygons-source";
 const BARRIOS_FILL_LAYER_ID = "barrios-polygons-fill";
 const BARRIOS_LINE_LAYER_ID = "barrios-polygons-line";
@@ -54,13 +56,31 @@ function bindEvents(map) {
     const feat = e.features?.[0];
     if (!feat) return;
     const p = feat.properties || {};
+    const lang = getCurrentLang();
+    const typeLabel = p.es_historico
+      ? lang === "it"
+        ? "Sestiere / Centro storico"
+        : lang === "vec"
+          ? "Sestiere / Sentro stòrico"
+          : lang === "en"
+            ? "Sestiere / Historic center"
+            : "Sestiere / Centro histórico"
+      : lang === "it"
+        ? "Isola / Territorio lagunare"
+        : lang === "vec"
+          ? "Ìxoła / Teritòrio łagunare"
+          : lang === "en"
+            ? "Island / Lagoon area"
+            : "Isla / Territorio lagunar";
+    const srcPrefix = lang === "it" || lang === "vec" ? "Fonte" : lang === "en" ? "Source" : "Fuente";
+
     new maplibregl.Popup({ closeButton: true, maxWidth: "240px" })
       .setLngLat(e.lngLat)
       .setHTML(`
         <div class="marea-popup">
           <strong>${escapeHtml(p.nombre || "Sestiere / Isla")}</strong>
-          <div class="marea-popup-meta">${p.es_historico ? "Sestiere / Centro histórico" : "Isla / Territorio lagunar"}</div>
-          <div class="marea-popup-meta">Fuente: ${escapeHtml(p.fuente || "OpenStreetMap")}</div>
+          <div class="marea-popup-meta">${typeLabel}</div>
+          <div class="marea-popup-meta">${srcPrefix}: ${escapeHtml(p.fuente || "OpenStreetMap")}</div>
         </div>
       `)
       .addTo(map);

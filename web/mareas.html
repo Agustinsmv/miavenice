@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MiaVenice — Mareas y Simulador de Acqua Alta</title>
   <meta name="description" content="Estaciones de marea CPSM en tiempo real y simulador orientativo de cotas de acqua alta en Venecia.">
+  <meta name="theme-color" content="#8B1E24">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
   <!-- Leaflet -->
@@ -20,7 +23,7 @@
       <div class="brand">
         <span class="brand-mark" aria-hidden="true">MV</span>
         <div>
-          <h1 class="brand-title">MiaVenice</h1>
+          <h1 class="brand-title notranslate" translate="no">MiaVenice</h1>
           <p class="brand-subtitle" data-i18n="mareas.subtitle">Estaciones de marea CPSM y simulador de acqua alta</p>
         </div>
       </div>
@@ -31,10 +34,11 @@
         <a class="header-link" href="vaporetto.html" data-i18n="nav.vaporetto">Vaporetto</a>
         <a class="header-link" href="servicios.html" data-i18n="nav.services">Servicios</a>
         <a class="header-link" href="alojamientos.html" data-i18n="nav.lodgingShort">Alojamientos</a>
-        <nav class="lang-switcher" aria-label="Idioma">
+        <nav class="lang-switcher notranslate" translate="no" aria-label="Idioma">
           <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
           <button type="button" class="lang-btn" data-lang="it">IT</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="vec" title="Vèneto">VEC</button>
         </nav>
       </div>
     </div>
@@ -128,5 +132,14 @@
   </main>
 
   <script type="module" src="js/mareas.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.warn("[PWA] Error registrando sw.js:", err);
+        });
+      });
+    }
+  </script>
 </body>
 </html>

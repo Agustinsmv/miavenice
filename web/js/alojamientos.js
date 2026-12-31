@@ -4,7 +4,9 @@
  */
 
 import { MAP_DEFAULTS, SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "./config.js";
-import { applyTranslations, getCurrentLang } from "./i18n.js";
+import { applyTranslations, getCurrentLang, t } from "./i18n.js";
+import { buildBookingSearchUrl, buildGoogleMapsSearchUrl, ensureAirbnbReviewsLoaded, getExternalLinkLabel } from "./supabase.js";
+import "./helpModal.js";
 
 const DEFAULT_POS = {
   lat: MAP_DEFAULTS.center[1],
@@ -13,12 +15,17 @@ const DEFAULT_POS = {
 const RADIUS_METERS = 100;
 
 const SUBTIPO_SPECS = {
-  Hotel: { label: "Hoteles", color: "#1F4E5F", short: "H" },
-  Hostal: { label: "Hostales", color: "#5B4B8A", short: "Hs" },
-  Apartamento: { label: "Apartamentos", color: "#9C4221", short: "Ap" },
-  "B&B / Casa de huéspedes": { label: "B&B / Huéspedes", color: "#8B1E24", short: "B&B" },
-  Camping: { label: "Camping", color: "#2F6B4F", short: "C" },
+  Hotel: { key: "lodging.type.Hotel", color: "#1F4E5F", short: "H" },
+  Hostal: { key: "lodging.type.Hostal", color: "#5B4B8A", short: "Hs" },
+  Apartamento: { key: "lodging.type.Apartamento", color: "#9C4221", short: "Ap" },
+  "B&B / Casa de huéspedes": { key: "lodging.type.BB", color: "#8B1E24", short: "B&B" },
+  Camping: { key: "lodging.type.Camping", color: "#2F6B4F", short: "C" },
 };
+
+function getSubtipoLabel(key) {
+  const spec = SUBTIPO_SPECS[key];
+  return spec ? t(spec.key) : key;
+}
 
 const HISTORIC_SESTIERI = new Set([
   "san marco",
@@ -202,7 +209,7 @@ function renderCategoryChips() {
       return `
         <button type="button" class="layer-chip${active ? " is-active" : ""}" data-subtipo="${escapeHtml(key)}" aria-pressed="${active}" style="${style}">
           <span class="aloj-chip-dot" style="${dotStyle}"></span>
-          <span>${escapeHtml(spec.label)} (${count})</span>
+          <span>${escapeHtml(getSubtipoLabel(key))} (${count})</span>
         </button>
       `;
     })
@@ -227,8 +234,21 @@ function buildPopupHtml(item) {
 
   const links = [];
   if (item.enlace_reserva && String(item.enlace_reserva).startsWith("http")) {
+    const label = getExternalLinkLabel(item.enlace_reserva, "Web ↗", t("lodging.reviews"));
     links.push(
-      `<a class="aloj-pop-btn" href="${escapeHtml(item.enlace_reserva)}" target="_blank" rel="noopener noreferrer">Web ↗</a>`
+      `<a class="aloj-pop-btn" href="${escapeHtml(item.enlace_reserva)}" target="_blank" rel="noopener noreferrer">${label}</a>`
+    );
+  }
+  const bookingUrl = buildBookingSearchUrl(item);
+  if (bookingUrl) {
+    links.push(
+      `<a class="aloj-pop-btn" href="${escapeHtml(bookingUrl)}" target="_blank" rel="noopener noreferrer">Booking ↗</a>`
+    );
+  }
+  const googleUrl = buildGoogleMapsSearchUrl(item);
+  if (googleUrl) {
+    links.push(
+      `<a class="aloj-pop-btn" href="${escapeHtml(googleUrl)}" target="_blank" rel="noopener noreferrer">Google ↗</a>`
     );
   }
   if (item.telefono) {
@@ -255,13 +275,13 @@ function buildPopupHtml(item) {
     <div class="marea-popup" data-aloj-id="${escapeHtml(item.id)}">
       <strong>${escapeHtml(item.nombre || "Alojamiento")}</strong>
       <div class="marea-popup-meta">
-        <span style="display:inline-block;padding:1px 6px;border-radius:999px;background:${spec.color};color:#fff;font-weight:700;font-size:0.68rem;">${escapeHtml(item.subtipoNorm)}</span>
+        <span style="display:inline-block;padding:1px 6px;border-radius:999px;background:${spec.color};color:#fff;font-weight:700;font-size:0.68rem;">${escapeHtml(getSubtipoLabel(item.subtipoNorm))}</span>
         ${item.sestiere_oficial ? " · " + escapeHtml(item.sestiere_oficial) : ""}${dist}
       </div>
       ${item.direccion ? `<div class="marea-popup-meta">${escapeHtml(item.direccion)}</div>` : ""}
       ${censoLine}
       <div class="aloj-pop-actions">
-        <button type="button" class="aloj-pop-btn aloj-pop-route-btn" data-route-id="${escapeHtml(item.id)}">¿Cómo llegar?</button>
+        <button type="button" class="aloj-pop-btn aloj-pop-route-btn" data-route-id="${escapeHtml(item.id)}">${escapeHtml(t("lodging.directions"))}</button>
         ${links.join("")}
       </div>
     </div>
@@ -381,7 +401,7 @@ function renderSearchDropdown(items) {
     .slice(0, 12);
 
   if (!ranked.length) {
-    resultsEl.innerHTML = `<div class="aloj-search-empty">Sin coincidencias</div>`;
+    resultsEl.innerHTML = `<div class="aloj-search-empty">${escapeHtml(t("lodging.noMatches"))}</div>`;
     resultsEl.hidden = false;
     return;
   }
@@ -394,7 +414,7 @@ function renderSearchDropdown(items) {
           <span class="aloj-search-dot" style="background:${spec.color}"></span>
           <span class="aloj-search-text">
             <strong>${escapeHtml(item.nombre)}</strong>
-            <small>${escapeHtml(item.subtipoNorm)}${item.sestiere_oficial ? " · " + escapeHtml(item.sestiere_oficial) : ""}</small>
+            <small>${escapeHtml(getSubtipoLabel(item.subtipoNorm))}${item.sestiere_oficial ? " · " + escapeHtml(item.sestiere_oficial) : ""}</small>
           </span>
         </button>
       `;
@@ -456,7 +476,7 @@ function renderRadiusOverlay() {
 
   if (badge) {
     badge.hidden = false;
-    badge.textContent = `Radio 100 m (${userPos.lat.toFixed(4)}, ${userPos.lon.toFixed(4)})`;
+    badge.textContent = `${t("lodging.radiusLabel")} (${userPos.lat.toFixed(4)}, ${userPos.lon.toFixed(4)})`;
   }
 }
 
@@ -614,7 +634,11 @@ async function boot() {
   if (countEl) countEl.textContent = "Cargando...";
 
   try {
-    allAlojamientos = await fetchAllAlojamientos();
+    const [loaded] = await Promise.all([
+      fetchAllAlojamientos(),
+      ensureAirbnbReviewsLoaded(),
+    ]);
+    allAlojamientos = loaded;
     renderAll();
   } catch (err) {
     console.error("[alojamientos] Error cargando alojamientos:", err);

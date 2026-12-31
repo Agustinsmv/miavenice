@@ -3,7 +3,8 @@
  */
 
 import { MAP_DEFAULTS } from "./config.js";
-import { applyTranslations, t } from "./i18n.js";
+import { applyTranslations, getCurrentLang, t } from "./i18n.js";
+import "./helpModal.js";
 
 const DEFAULT_ACTIVE_CATS = ["farmacias", "fuentes", "banos", "reciclaje"];
 const USER_POS_STORAGE_KEY = "miavenice_servicios_user_pos";
@@ -888,7 +889,7 @@ function bindControls() {
 }
 
 async function initServiciosPage() {
-  applyTranslations("es");
+  applyTranslations(getCurrentLang());
   initLeafletMap();
   readInitialFiltersFromUrl();
   bindControls();

@@ -4,7 +4,8 @@
  */
 
 import { MAP_DEFAULTS } from "./config.js";
-import { applyTranslations, t } from "./i18n.js";
+import { applyTranslations, getCurrentLang, t } from "./i18n.js";
+import "./helpModal.js";
 import { getGtfsRoutes, getGtfsStops } from "./supabase.js";
 import { buildNextDeparturesNode } from "./vaporettoHorarios.js";
 
@@ -629,7 +630,7 @@ async function fetchNeighborsJson() {
 }
 
 async function initVaporettoPage() {
-  applyTranslations("es");
+  applyTranslations(getCurrentLang());
   bindLanguageSwitcher();
   initLeafletMap();
   leafletMap?.closePopup();
