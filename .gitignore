@@ -20,3 +20,7 @@ Nueva carpeta/
 # Artefactos de Python
 __pycache__/
 *.pyc
+
+# Fotos originales en bruto (se suben solo las versiones optimizadas venecia-*.jpg)
+IMG*
+PANO*

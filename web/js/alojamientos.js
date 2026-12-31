@@ -300,7 +300,7 @@ function openIntermodalRouteToAlojamiento(item) {
   if (item.id != null) {
     qs.set("dest_id", String(item.id));
   }
-  window.location.href = `index.html?${qs.toString()}`;
+  window.location.href = `mapa.html?${qs.toString()}`;
 }
 
 let markersById = new Map();

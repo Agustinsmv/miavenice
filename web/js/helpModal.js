@@ -41,6 +41,65 @@ const UI_LABELS = {
 };
 
 const HELP_CONTENT = {
+  welcome: {
+    es: {
+      title: "Bienvenida y Selector de Perfil",
+      consult: [
+        "Dos modos adaptados a tus necesidades: Turista (monumentos, museos, alojamientos, guías) y Noialtri (supermercados, mercados, servicios públicos, asociaciones y patrimonio menudo).",
+        "Accesos directos a Mareas, Vaporetto, Servicios útiles, Alojamientos y Guías oficiales.",
+      ],
+      do: [
+        "Elige tu idioma (ES, IT, EN, VEC) y pulsa «Entrar como Turista» o «Entrar como Noialtri».",
+        "En cualquier página podrás pulsar «Inicio / Perfil» en la cabecera para volver aquí y cambiar de perfil.",
+      ],
+      get: [
+        "Un mapa limpio con solo las capas útiles para tu perfil, sin ruido innecesario.",
+      ],
+    },
+    it: {
+      title: "Benvenuto e Scelta del Profilo",
+      consult: [
+        "Due modalità dedicate: Turista (monumenti, musei, alloggi, guide) e Noialtri (supermercati, mercati, servizi pubblici, associazioni e patrimonio diffuso).",
+        "Accessi rapidi a Maree, Vaporetto, Servizi utili, Alloggi e Guide ufficiali.",
+      ],
+      do: [
+        "Scegli la lingua (ES, IT, EN, VEC) e premi «Entra come Turista» o «Entra come Noialtri».",
+        "In qualsiasi pagina puoi premere «Home / Profilo» nella barra superiore per cambiare profilo.",
+      ],
+      get: [
+        "Una mappa ordinata con i livelli più adatti al tuo profilo.",
+      ],
+    },
+    en: {
+      title: "Welcome & Profile Selector",
+      consult: [
+        "Two tailored modes: Tourist (landmarks, museums, stays, guides) and Noialtri (supermarkets, markets, public services, associations and hidden local heritage).",
+        "Quick shortcuts to Tides, Vaporetto, Useful Services, Lodging and Official Guides.",
+      ],
+      do: [
+        "Pick your language (ES, IT, EN, VEC) and click «Enter as Tourist» or «Enter as Noialtri».",
+        "Use «Home / Profile» in the top bar of any page to return here and switch profiles anytime.",
+      ],
+      get: [
+        "A clean map showing the layers most relevant to your profile.",
+      ],
+    },
+    vec: {
+      title: "Benvegnùo e Sielta del Profiło",
+      consult: [
+        "Do modalità dedicà: Turista (monumenti, muxèi, ałogi, guide) e Noialtri (supermarcà, marcà, servìsi pùblichi, asosiasion e patrimònio menùo).",
+        "Acesi ràpidi a Maree, Vaporetto, Servìsi ùtiłi, Ałogi e Guide ufìçiałi.",
+      ],
+      do: [
+        "Çerni ła to łéngua (ES, IT, EN, VEC) e struca «Entra cofà Turista» o «Entra cofà Noialtri».",
+        "In calsiasi pàjina te połi strucar «Inìsio / Profiło» in alto par tornar cuà e canbiar profiło.",
+      ],
+      get: [
+        "Na mapa ordenà co i łivełi pì giusti par el to profiło.",
+      ],
+    },
+  },
+
   index: {
     es: {
       title: "Mapa Cívico y Radar de Venecia",

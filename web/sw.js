@@ -4,6 +4,7 @@ const MAX_TILE_ENTRIES = 220;
 
 const PRECACHE_URLS = [
   "./index.html",
+  "./mapa.html",
   "./mareas.html",
   "./vaporetto.html",
   "./servicios.html",

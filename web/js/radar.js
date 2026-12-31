@@ -98,13 +98,14 @@ const SUBLAYER_SPECS = {
     { value: "Camping", label: "Camping", icon: "aloj_camping" },
   ],
   comercio_turismo: [
-    { value: null, label: "Todos", icon: null },
-    { value: "Mercados", label: "Mercados", icon: null },
-    { value: "Artesanía y cristal", label: "Artesanía y cristal", icon: null },
-    { value: "Alimentación", label: "Alimentación", icon: null },
-    { value: "Tiendas y compras", label: "Tiendas y compras", icon: null },
-    { value: "Info turística", label: "Info turística", icon: null },
-    { value: "Servicios de barrio", label: "Servicios de barrio", icon: null },
+    { value: null, labelKey: "sublayer.all", icon: null },
+    { value: "Supermercados", labelKey: "sublayer.Supermercados", icon: null },
+    { value: "Alimentación", labelKey: "sublayer.Alimentacion", icon: null },
+    { value: "Mercados", labelKey: "sublayer.Mercados", icon: null },
+    { value: "Artesanía y cristal", labelKey: "sublayer.Artesania", icon: null },
+    { value: "Tiendas y compras", labelKey: "sublayer.Tiendas", icon: null },
+    { value: "Info turística", labelKey: "sublayer.InfoTuristica", icon: null },
+    { value: "Servicios de barrio", labelKey: "sublayer.ServiciosBarrio", icon: null },
   ],
 };
 
@@ -146,7 +147,7 @@ function renderSublayerFilter() {
       btn.appendChild(iconWrap);
     }
     const lbl = document.createElement("span");
-    lbl.textContent = spec.label;
+    lbl.textContent = spec.labelKey ? t(spec.labelKey) : spec.label;
     btn.appendChild(lbl);
 
     btn.addEventListener("click", () => {
@@ -1877,15 +1878,48 @@ function syncLayerChipStates() {
   });
 }
 
+const TOURIST_ONLY_CAPAS = new Set(["alojamiento"]);
+const NOIALTRI_ONLY_CAPAS = new Set([
+  "asociaciones",
+  "servicios_publicos",
+  "ocio_local",
+  "noialtri",
+  "pozos",
+  "patere",
+  "altars",
+  "tassini_palacios",
+  "corti",
+  "scuole",
+  "campanili",
+  "squeri",
+  "relojes",
+]);
+
 function syncVenetianLayerChips() {
   const showVenetian = activePublicoFilter === "venecianos";
   const layerChips = document.querySelectorAll("#layer-filter .layer-chip[data-capa]");
 
   layerChips.forEach((chip) => {
-    if (chip.dataset.venetianOnly === "true") {
-      chip.hidden = !showVenetian;
-      if (!showVenetian && chip.dataset.capa) {
-        activeLayerFilters.delete(chip.dataset.capa);
+    const capa = chip.dataset.capa || "";
+    const isNoialtriOnly = chip.dataset.venetianOnly === "true" || NOIALTRI_ONLY_CAPAS.has(capa);
+    const isTouristOnly = TOURIST_ONLY_CAPAS.has(capa);
+
+    let hidden = false;
+    if (showVenetian && isTouristOnly) hidden = true;
+    if (!showVenetian && isNoialtriOnly) hidden = true;
+
+    chip.hidden = hidden;
+    if (hidden && capa) {
+      activeLayerFilters.delete(capa);
+      if (capa === "tassini_palacios") {
+        isTassiniPalaciosLayerActive = false;
+        setTassiniPalaciosLayerVisible(getMap(), false);
+      } else if (capa === "patere") {
+        isPatereLayerActive = false;
+        setPatereLayerVisible(getMap(), false);
+      } else if (capa === "altars") {
+        isAltarsLayerActive = false;
+        setAltarsLayerVisible(getMap(), false);
       }
     }
   });
@@ -1914,15 +1948,25 @@ function bindProfileFilter() {
     return;
   }
 
+  buttons.forEach((b) =>
+    b.classList.toggle("is-active", (b.dataset.publico || "todos") === activePublicoFilter)
+  );
   syncProfileUI();
   syncVenetianLayerChips();
 
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
       activePublicoFilter = btn.dataset.publico || "todos";
+      try {
+        localStorage.setItem(
+          "miavenice_profile",
+          activePublicoFilter === "venecianos" ? "noialtri" : "turista"
+        );
+      } catch {}
       buttons.forEach((b) => b.classList.toggle("is-active", b === btn));
       syncProfileUI();
       syncVenetianLayerChips();
+      renderSublayerFilter();
       runRadarSearch({
         lat: activePoint.lat,
         lon: activePoint.lon,
@@ -2079,7 +2123,29 @@ export async function initRadarApp({ fixedCapa = null, includeStatusCards = true
     activeLayerFilters.add("patrimonio");
     activeLayerFilters.add("puentes");
   }
-  activePublicoFilter = fixedCapa === "alojamiento" ? null : "todos";
+  const urlParams = new URLSearchParams(window.location.search);
+  const urlPerfil = (urlParams.get("perfil") || "").toLowerCase();
+  let savedPerfil = "";
+  try {
+    savedPerfil = (localStorage.getItem("miavenice_profile") || "").toLowerCase();
+  } catch {}
+  const resolvedPerfil = urlPerfil === "noialtri" || urlPerfil === "turista"
+    ? urlPerfil
+    : savedPerfil === "noialtri" || savedPerfil === "turista"
+      ? savedPerfil
+      : "turista";
+  if (urlPerfil === "noialtri" || urlPerfil === "turista") {
+    try {
+      localStorage.setItem("miavenice_profile", resolvedPerfil);
+    } catch {}
+  }
+
+  activePublicoFilter =
+    fixedCapa === "alojamiento"
+      ? null
+      : resolvedPerfil === "noialtri"
+        ? "venecianos"
+        : "todos";
   if (document.body) {
     document.body.dataset.profile =
       fixedCapa === "alojamiento" ? "alojamiento" : activePublicoFilter;
@@ -2183,7 +2249,6 @@ export async function initRadarApp({ fixedCapa = null, includeStatusCards = true
     loadAlertsStatus();
   }
 
-  const urlParams = new URLSearchParams(window.location.search);
   const rawOLat = urlParams.get("origin_lat");
   const rawOLon = urlParams.get("origin_lon");
   const rawDLat = urlParams.get("dest_lat");
