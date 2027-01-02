@@ -1390,6 +1390,62 @@ function bindRadarControls() {
   }
 }
 
+let civiciCache = null;
+let civiciPromise = null;
+
+function ensureCiviciLoaded() {
+  if (civiciCache) return Promise.resolve(civiciCache);
+  if (civiciPromise) return civiciPromise;
+  civiciPromise = fetch("./data/civici_venezia.json")
+    .then((r) => (r.ok ? r.json() : {}))
+    .then((data) => {
+      civiciCache = data && typeof data === "object" ? data : {};
+      return civiciCache;
+    })
+    .catch(() => {
+      civiciCache = {};
+      return civiciCache;
+    });
+  return civiciPromise;
+}
+
+async function searchCivici(query, limit = 6) {
+  const raw = String(query || "").trim();
+  const numMatch = raw.match(/\b(\d+[a-zA-Z]?)\b/);
+  if (!numMatch) return [];
+  const numQ = numMatch[1].toUpperCase();
+  const textPart = raw
+    .replace(numMatch[0], " ")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+  const terms = textPart.split(/\s+/).filter((w) => w.length >= 2);
+  if (terms.length === 0) return [];
+
+  const data = await ensureCiviciLoaded();
+  const exact = [];
+  const prefix = [];
+  for (const [via, list] of Object.entries(data)) {
+    const viaNorm = via
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+    if (!terms.every((t) => viaNorm.includes(t))) continue;
+    for (const [civ, lat, lon] of list) {
+      const cUpper = String(civ).toUpperCase();
+      if (cUpper === numQ) {
+        exact.push({ via, civ, lat, lon });
+      } else if (cUpper.startsWith(numQ)) {
+        prefix.push({ via, civ, lat, lon });
+      }
+      if (exact.length >= limit) break;
+    }
+    if (exact.length >= limit) break;
+  }
+  return [...exact, ...prefix].slice(0, limit);
+}
+
 function bindStreetSearch() {
   const input = document.getElementById("street-search-input");
   const resultsEl = document.getElementById("street-search-results");
@@ -1426,8 +1482,9 @@ function bindStreetSearch() {
       `&viewbox=12.28,45.47,12.40,45.40&bounded=1&q=${encodeURIComponent(query)}`;
 
     try {
-      const [dbSettled, osmSettled] = await Promise.allSettled([
+      const [dbSettled, civiciSettled, osmSettled] = await Promise.allSettled([
         buscarLugaresPorNombre(query, 6),
+        searchCivici(query, 6),
         fetch(url, {
           signal: activeController.signal,
           headers: { Accept: "application/json" },
@@ -1438,12 +1495,16 @@ function bindStreetSearch() {
         dbSettled.status === "fulfilled" && Array.isArray(dbSettled.value)
           ? dbSettled.value
           : [];
+      const civiciItems =
+        civiciSettled.status === "fulfilled" && Array.isArray(civiciSettled.value)
+          ? civiciSettled.value
+          : [];
       const osmItems =
         osmSettled.status === "fulfilled" && Array.isArray(osmSettled.value)
           ? osmSettled.value
           : [];
 
-      if (dbItems.length === 0 && osmItems.length === 0) {
+      if (dbItems.length === 0 && civiciItems.length === 0 && osmItems.length === 0) {
         renderMessage(t("search.empty"));
         return;
       }
@@ -1496,6 +1557,32 @@ function bindStreetSearch() {
             });
             flyToPoint(coords.lon, coords.lat, MAP_DEFAULTS.zoom);
             openResultPopupById(item.id);
+          });
+          resultsEl.appendChild(li);
+        }
+      }
+
+      if (civiciItems.length > 0) {
+        const hdr = document.createElement("li");
+        hdr.className = "street-search-section";
+        hdr.textContent = "Civici / Portales";
+        resultsEl.appendChild(hdr);
+
+        for (const item of civiciItems) {
+          const li = document.createElement("li");
+          li.className = "street-search-item";
+          li.textContent = `${item.via} · ${item.civ}`;
+          li.addEventListener("click", () => {
+            input.value = `${item.via} ${item.civ}`;
+            hideResults();
+            activeSearchTarget = null;
+            activeFocusItem = null;
+            flyToPoint(item.lon, item.lat, MAP_DEFAULTS.zoom);
+            runRadarSearch({
+              lat: item.lat,
+              lon: item.lon,
+              radioMetros: getSliderRadius(),
+            });
           });
           resultsEl.appendChild(li);
         }

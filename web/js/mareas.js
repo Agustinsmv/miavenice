@@ -24,8 +24,11 @@ const state = {
   map: null,
   stationsLayer: null,
   zonesLayer: null,
+  streetLayer: null,
+  streetCanvas: null,
   stations: [],
   zones: [],
+  streetPts: [],
   liveSaluteCm: 22,
   simCm: 22,
   zoneMarkers: new Map(),
@@ -413,6 +416,7 @@ function renderZones() {
   });
 
   if (countEl) countEl.textContent = `${affectedCount}/${sorted.length}`;
+  renderStreetPoints();
   if (listEl) {
     listEl.innerHTML = listItems.join("");
     listEl.querySelectorAll(".marea-zone-row").forEach((btn) => {
@@ -510,8 +514,82 @@ function initMap() {
     }
   ).addTo(state.map);
 
+  state.streetCanvas = L.canvas({ padding: 0.5 });
+  state.streetLayer = L.layerGroup().addTo(state.map);
   state.zonesLayer = L.layerGroup().addTo(state.map);
   state.stationsLayer = L.layerGroup().addTo(state.map);
+
+  let moveTimer = null;
+  state.map.on("moveend zoomend", () => {
+    clearTimeout(moveTimer);
+    moveTimer = setTimeout(renderStreetPoints, 90);
+  });
+}
+
+function renderStreetPoints() {
+  if (!state.streetLayer || !state.map) return;
+  state.streetLayer.clearLayers();
+  const show = document.getElementById("chk-street-pts")?.checked !== false;
+  if (!show || !state.streetPts.length) return;
+
+  const tideCm = state.simCm;
+  const zoom = state.map.getZoom();
+  let visible = state.streetPts;
+  try {
+    const bounds = state.map.getBounds().pad(0.15);
+    visible = state.streetPts.filter(([lat, lon]) => bounds.contains([lat, lon]));
+  } catch {}
+
+  const flood = [];
+  const warn = [];
+  const dry = [];
+  for (const pt of visible) {
+    const margin = pt[2] - tideCm;
+    if (margin <= 0) flood.push(pt);
+    else if (margin <= 15) warn.push(pt);
+    else if (zoom >= 16) dry.push(pt);
+  }
+
+  const MAX_PTS = 700;
+  const pick = [];
+  const pushSample = (arr, limit) => {
+    if (arr.length <= limit) {
+      pick.push(...arr);
+      return;
+    }
+    const step = arr.length / limit;
+    for (let i = 0; i < limit; i += 1) pick.push(arr[Math.floor(i * step)]);
+  };
+
+  pushSample(flood, MAX_PTS);
+  if (pick.length < MAX_PTS) pushSample(warn, MAX_PTS - pick.length);
+  if (pick.length < MAX_PTS) pushSample(dry, MAX_PTS - pick.length);
+
+  for (const [lat, lon, zmps] of pick) {
+    const res = zoneStatus(zmps, tideCm);
+    const marker = L.circleMarker([lat, lon], {
+      renderer: state.streetCanvas,
+      radius: res.status === "dry" ? 3 : 4.5,
+      color: res.color,
+      weight: 1,
+      fillColor: res.fill,
+      fillOpacity: res.status === "dry" ? 0.55 : 0.88,
+    });
+    const marginTxt =
+      res.margin <= 0
+        ? `<span class="marea-tag is-flood">${getMareaTxt("floodTag", Math.abs(res.margin))}</span>`
+        : res.margin <= 15
+          ? `<span class="marea-tag is-warn">${getMareaTxt("warnTag", res.margin)}</span>`
+          : `<span class="marea-tag is-dry">${getMareaTxt("dryTag", res.margin)}</span>`;
+    marker.bindPopup(`
+      <div class="marea-popup">
+        <strong>PT_QUO (${lat.toFixed(5)}, ${lon.toFixed(5)})</strong>
+        <div>${getMareaTxt("estElev")}: <b>+${zmps} cm</b> ZMPS</div>
+        <div>${getMareaTxt("simLabel")} (${tideCm >= 0 ? "+" : ""}${tideCm} cm): ${marginTxt}</div>
+      </div>
+    `);
+    marker.addTo(state.streetLayer);
+  }
 }
 
 function bindEvents() {
@@ -530,6 +608,7 @@ function bindEvents() {
 
   document.getElementById("chk-stations")?.addEventListener("change", renderStations);
   document.getElementById("chk-zones")?.addEventListener("change", renderZones);
+  document.getElementById("chk-street-pts")?.addEventListener("change", renderStreetPoints);
 
   document.querySelectorAll(".lang-btn[data-lang]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -548,9 +627,16 @@ async function boot() {
   bindEvents();
 
   try {
-    const [stations, zones] = await Promise.all([fetchAllStations(), fetchZones()]);
+    const [stations, zones, streetPts] = await Promise.all([
+      fetchAllStations(),
+      fetchZones(),
+      fetch("./data/cotas_calles_venezia.json")
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => []),
+    ]);
     state.stations = stations;
     state.zones = zones;
+    state.streetPts = Array.isArray(streetPts) ? streetPts : [];
     updateLiveHeader();
     renderStations();
     updateSimValue(state.liveSaluteCm);
