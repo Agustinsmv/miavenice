@@ -10,6 +10,76 @@ import { getGtfsRoutes, getGtfsStops } from "./supabase.js";
 const GRAPH_URL = "./data/venice_walk_graph.json";
 const NEIGHBORS_URL = "./data/vaporetto_neighbors.json";
 const SHAPES_URL = "./data/vaporetto_shapes.json";
+const COTAS_URL = "./data/cotas_calles_venezia.json";
+
+let cotasPromise = null;
+let cotasGrid = null;
+
+async function ensureCotasGridLoaded() {
+  if (cotasGrid) return cotasGrid;
+  if (!cotasPromise) {
+    cotasPromise = fetch(COTAS_URL)
+      .then((r) => (r.ok ? r.json() : []))
+      .then((pts) => {
+        const grid = new Map();
+        for (const pt of Array.isArray(pts) ? pts : []) {
+          const [lat, lon, zmps] = pt;
+          const key = `${Math.floor(lat * 1000)}:${Math.floor(lon * 700)}`;
+          if (!grid.has(key)) grid.set(key, []);
+          grid.get(key).push([lat, lon, zmps]);
+        }
+        cotasGrid = grid;
+        return cotasGrid;
+      })
+      .catch(() => {
+        cotasGrid = new Map();
+        return cotasGrid;
+      });
+  }
+  return cotasPromise;
+}
+
+export async function evaluateRouteDryness(walkCoordsList, liveTideCm) {
+  if (!Number.isFinite(liveTideCm) || !Array.isArray(walkCoordsList) || !walkCoordsList.length) {
+    return null;
+  }
+  const grid = await ensureCotasGridLoaded();
+  if (!grid || grid.size === 0) return null;
+
+  let minCotaCm = Infinity;
+  for (const coords of walkCoordsList) {
+    if (!Array.isArray(coords)) continue;
+    const step = Math.max(1, Math.floor(coords.length / 45));
+    for (let i = 0; i < coords.length; i += step) {
+      const [lon, lat] = coords[i];
+      const gx = Math.floor(lat * 1000);
+      const gy = Math.floor(lon * 700);
+      let bestD = 999999;
+      let bestZ = null;
+      for (let dx = -1; dx <= 1; dx += 1) {
+        for (let dy = -1; dy <= 1; dy += 1) {
+          const cell = grid.get(`${gx + dx}:${gy + dy}`);
+          if (!cell) continue;
+          for (const [plat, plon, pzmps] of cell) {
+            const d = haversineMeters(lat, lon, plat, plon);
+            if (d < bestD) {
+              bestD = d;
+              bestZ = pzmps;
+            }
+          }
+        }
+      }
+      if (bestZ !== null && bestD <= 45 && bestZ < minCotaCm) {
+        minCotaCm = bestZ;
+      }
+    }
+  }
+
+  if (!Number.isFinite(minCotaCm)) return null;
+  const marginCm = Math.round(minCotaCm - liveTideCm);
+  const status = marginCm <= 0 ? "flood" : marginCm <= 15 ? "warn" : "dry";
+  return { minCotaCm, marginCm, status };
+}
 
 const ROUTE_SOURCE_ID = "miavenice-walk-route-source";
 const ROUTE_CASING_LAYER_ID = "miavenice-walk-route-casing";

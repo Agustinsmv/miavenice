@@ -53,6 +53,7 @@ import { setBarriosLayerVisible } from "./barriosLayer.js";
 import {
   clearWalkingRouteOnMap,
   drawRouteOnMap,
+  evaluateRouteDryness,
   findRouteOptions,
 } from "./walkRouter.js";
 import { setPatereLayerVisible, refreshOpenPaterePopup } from "./patereLayer.js";
@@ -308,6 +309,7 @@ function displayRouteOptions(destName, opts, item = null) {
       draw();
     }
     if (textEl) {
+      let baseText = "";
       if (opt.mode === "vaporetto") {
         const legsText = opt.legs
           .map((l) => {
@@ -317,9 +319,24 @@ function displayRouteOptions(destName, opts, item = null) {
             return `Vaporetto L${l.routeShortName}: ${stopsSeq}`;
           })
           .join(" · ");
-        textEl.textContent = `${destName} · ~${opt.minutes} min · ${t("route.walkShort")} ${opt.walkToDist} m → ${legsText} → ${t("route.walkShort")} ${opt.walkFromDist} m`;
+        baseText = `${destName} · ~${opt.minutes} min · ${t("route.walkShort")} ${opt.walkToDist} m → ${legsText} → ${t("route.walkShort")} ${opt.walkFromDist} m`;
       } else {
-        textEl.textContent = `${destName} · ${opt.distanceMeters} m · ~${opt.minutes} min · ${opt.bridges} ${t("route.bridges")}`;
+        baseText = `${destName} · ${opt.distanceMeters} m · ~${opt.minutes} min · ${opt.bridges} ${t("route.bridges")}`;
+      }
+      textEl.textContent = baseText;
+
+      if (Number.isFinite(lastLiveTideCm)) {
+        const walkList = opt.mode === "vaporetto" ? opt.walkCoordsList : [opt.coords];
+        evaluateRouteDryness(walkList, lastLiveTideCm).then((dryInfo) => {
+          if (!dryInfo || textEl.textContent !== baseText) return;
+          if (dryInfo.status === "flood") {
+            textEl.textContent = `${baseText} · ${t("route.tideFlood")} (+${dryInfo.minCotaCm} cm)`;
+          } else if (dryInfo.status === "warn") {
+            textEl.textContent = `${baseText} · ${t("route.tideWarn")} (+${dryInfo.minCotaCm} cm)`;
+          } else if (lastLiveTideCm >= 70) {
+            textEl.textContent = `${baseText} · ${t("route.tideDry")} (+${dryInfo.minCotaCm} cm)`;
+          }
+        });
       }
     }
   };
@@ -481,6 +498,7 @@ function getEffectivePublico() {
   return activePublicoFilter;
 }
 let lastTidesData = [];
+let lastLiveTideCm = null;
 let lastAlertsData = [];
 let lastModalTrigger = null;
 const sourceState = {
@@ -583,6 +601,7 @@ export async function loadTideStatus() {
 
   const rawLevel = latest.nivel_cm ?? latest.valore ?? latest.altura_cm;
   const numLevel = Number(rawLevel);
+  lastLiveTideCm = Number.isFinite(numLevel) ? numLevel : null;
   const tideCard = document.getElementById("tide-status");
   if (tideCard) {
     tideCard.classList.remove("is-tide-warn", "is-tide-high", "is-tide-extreme");
