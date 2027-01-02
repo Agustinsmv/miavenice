@@ -1,4 +1,4 @@
-const CACHE_NAME = "miavenice-pwa-v9";
+const CACHE_NAME = "miavenice-pwa-v10";
 const TILE_CACHE_NAME = "miavenice-tiles-v1";
 const MAX_TILE_ENTRIES = 220;
 

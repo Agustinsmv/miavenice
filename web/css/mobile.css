@@ -8,6 +8,10 @@
     background-color: #F5F0E6;
   }
 
+  .app-layout {
+    padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  }
+
   body[data-page="servicios"] {
     display: flex;
     flex-direction: column;
@@ -220,10 +224,11 @@
     max-width: 100%;
   }
 
-  #servicios-map {
+  #servicios-map,
+  #aloj-map {
     width: 100%;
     height: 100%;
-    min-height: 260px;
+    min-height: 300px;
   }
 
   /* Barra de resumen de ruta */
@@ -387,8 +392,8 @@
 
   .app-layout.mobile-view-map .map-container,
   .app-layout.mobile-view-map #map {
-    height: 62dvh;
-    min-height: 360px;
+    height: 48dvh;
+    min-height: 290px;
   }
 
   .app-layout.mobile-view-list .map-container {

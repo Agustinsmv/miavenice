@@ -120,31 +120,48 @@ function normalizeSubtipo(raw) {
   return "Apartamento";
 }
 
+async function fetchAlojamientosPage(offset, pageSize) {
+  const params = new URLSearchParams({
+    select: "id,nombre,subtipo,sestiere_oficial,direccion,latitud,longitud,enlace_reserva,telefono,email,notas_historicas",
+    capa: "eq.alojamiento",
+    order: "id.asc",
+    limit: String(pageSize),
+    offset: String(offset),
+  });
+  const resp = await fetch(`${SUPABASE_URL}/rest/v1/lugares?${params.toString()}`, {
+    headers: {
+      apikey: SUPABASE_PUBLISHABLE_KEY,
+      Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
+    },
+  });
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  const batch = await resp.json();
+  return Array.isArray(batch) ? batch : [];
+}
+
 async function fetchAllAlojamientos() {
   const rows = [];
   let offset = 0;
   const pageSize = 1000;
+  const concurrency = 5;
 
   while (true) {
-    const params = new URLSearchParams({
-      select: "id,nombre,subtipo,sestiere_oficial,direccion,latitud,longitud,enlace_reserva,telefono,email,notas_historicas",
-      capa: "eq.alojamiento",
-      order: "id.asc",
-      limit: String(pageSize),
-      offset: String(offset),
-    });
-    const resp = await fetch(`${SUPABASE_URL}/rest/v1/lugares?${params.toString()}`, {
-      headers: {
-        apikey: SUPABASE_PUBLISHABLE_KEY,
-        Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
-      },
-    });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const batch = await resp.json();
-    if (!Array.isArray(batch) || batch.length === 0) break;
-    rows.push(...batch);
-    if (batch.length < pageSize) break;
-    offset += pageSize;
+    const offsets = Array.from({ length: concurrency }, (_, i) => offset + i * pageSize);
+    const batches = await Promise.all(offsets.map((off) => fetchAlojamientosPage(off, pageSize)));
+    let finished = false;
+    for (const batch of batches) {
+      if (batch.length === 0) {
+        finished = true;
+        break;
+      }
+      rows.push(...batch);
+      if (batch.length < pageSize) {
+        finished = true;
+        break;
+      }
+    }
+    if (finished) break;
+    offset += concurrency * pageSize;
   }
 
   return rows
@@ -303,7 +320,40 @@ function openIntermodalRouteToAlojamiento(item) {
   window.location.href = `mapa.html?${qs.toString()}`;
 }
 
+const MAX_RENDERED_MARKERS = 800;
 let markersById = new Map();
+let lastFilteredItems = [];
+
+function sampleForViewport(items) {
+  let visible = items;
+  if (!isRadius100Active && leafletMap) {
+    try {
+      const bounds = leafletMap.getBounds().pad(0.18);
+      visible = items.filter((it) => bounds.contains([it.lat, it.lon]));
+    } catch {}
+  }
+  if (visible.length <= MAX_RENDERED_MARKERS) return visible;
+
+  // Priorizar hoteles, hostales y campings y muestrear uniformemente apartamentos/B&B en vistas generales
+  const priority = [];
+  const rest = [];
+  for (const it of visible) {
+    if (it.subtipoNorm === "Hotel" || it.subtipoNorm === "Hostal" || it.subtipoNorm === "Camping") {
+      priority.push(it);
+    } else {
+      rest.push(it);
+    }
+  }
+  const out = priority.slice(0, MAX_RENDERED_MARKERS);
+  const remaining = MAX_RENDERED_MARKERS - out.length;
+  if (remaining > 0 && rest.length > 0) {
+    const step = rest.length / remaining;
+    for (let i = 0; i < remaining; i += 1) {
+      out.push(rest[Math.floor(i * step)]);
+    }
+  }
+  return out;
+}
 
 function renderMapMarkers(items) {
   if (!markersLayerGroup || !window.L) return;
@@ -313,7 +363,9 @@ function renderMapMarkers(items) {
   const emptyEl = document.getElementById("aloj-empty");
   if (emptyEl) emptyEl.hidden = items.length > 0;
 
-  for (const item of items) {
+  const toDraw = sampleForViewport(items);
+
+  for (const item of toDraw) {
     const spec = SUBTIPO_SPECS[item.subtipoNorm] || SUBTIPO_SPECS.Apartamento;
     const marker = window.L.circleMarker([item.lat, item.lon], {
       renderer: canvasRenderer,
@@ -483,6 +535,7 @@ function renderRadiusOverlay() {
 function renderAll() {
   renderCategoryChips();
   const items = getFilteredItems();
+  lastFilteredItems = items;
   const countEl = document.getElementById("aloj-count");
   if (countEl) countEl.textContent = String(items.length);
   renderRadiusOverlay();
@@ -511,6 +564,16 @@ function initMap() {
   });
 
   canvasRenderer = window.L.canvas({ padding: 0.5 });
+
+  let moveTimer = null;
+  leafletMap.on("moveend zoomend", () => {
+    if (isRadius100Active || !lastFilteredItems.length) return;
+    clearTimeout(moveTimer);
+    moveTimer = setTimeout(() => {
+      renderMapMarkers(lastFilteredItems);
+    }, 90);
+  });
+  setTimeout(() => leafletMap?.invalidateSize(), 150);
 
   window.L.tileLayer(
     "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",

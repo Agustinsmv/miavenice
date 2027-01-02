@@ -743,7 +743,12 @@ export function renderRadarResults(
     return;
   }
 
-  for (const item of items) {
+  const LIST_PAGE_SIZE = 100;
+  let renderedCount = 0;
+
+  const renderBatch = (start, end) => {
+    const slice = items.slice(start, end);
+    for (const item of slice) {
     const li = document.createElement("li");
     li.className = "results-item";
     if (item.id !== undefined && item.id !== null) {
@@ -1008,7 +1013,34 @@ export function renderRadarResults(
     li.addEventListener("click", focusOnPlace);
 
     listElement.appendChild(li);
-  }
+    }
+  };
+
+  const appendLoadMore = () => {
+    const existing = listElement.querySelector(".results-load-more");
+    if (existing) existing.remove();
+    if (renderedCount >= items.length) return;
+    const moreLi = document.createElement("li");
+    moreLi.className = "results-load-more";
+    const moreBtn = document.createElement("button");
+    moreBtn.type = "button";
+    moreBtn.className = "btn-secondary";
+    moreBtn.style.width = "100%";
+    const rem = items.length - renderedCount;
+    moreBtn.textContent = `+ ${Math.min(LIST_PAGE_SIZE, rem)} (${rem})`;
+    moreBtn.addEventListener("click", () => {
+      const nextEnd = Math.min(items.length, renderedCount + LIST_PAGE_SIZE);
+      renderBatch(renderedCount, nextEnd);
+      renderedCount = nextEnd;
+      appendLoadMore();
+    });
+    moreLi.appendChild(moreBtn);
+    listElement.appendChild(moreLi);
+  };
+
+  renderedCount = Math.min(items.length, LIST_PAGE_SIZE);
+  renderBatch(0, renderedCount);
+  appendLoadMore();
 }
 
 function resolveCapasForQuery(filtroCapas) {
